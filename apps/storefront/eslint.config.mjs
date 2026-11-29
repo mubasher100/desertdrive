@@ -15,5 +15,5 @@ export default defineConfig([
       "react-hooks/set-state-in-effect": "warn",
     },
   },
-  globalIgnores([".next/**", ".open-next/**", ".wrangler/**", "node_modules/**", "cloudflare-env.d.ts"]),
+  globalIgnores([".next/**", ".open-next/**", ".wrangler/**", "node_modules/**", "public/vendor/**", "cloudflare-env.d.ts"]),
 ])

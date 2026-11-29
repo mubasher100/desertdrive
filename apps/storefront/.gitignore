@@ -60,3 +60,6 @@ dump.rdb
 # Playwright
 test-results/
 playwright-report/
+
+# copied from node_modules at build (scripts/copy-map-worker.mjs)
+/public/vendor/

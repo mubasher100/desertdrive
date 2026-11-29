@@ -88,6 +88,11 @@ export async function expectNoSidewaysScroll(page: Page) {
 
 /** WCAG 2.1 AA, as axe-core reads it. Serious and critical only — those block a customer. */
 export async function expectAccessible(page: Page) {
+  // Next streams a dynamic page's <title> in just after the body. Scanned in
+  // that gap, axe reports "document-title" for a page that is about to have
+  // one — about one run in six on a fast machine (29 Nov 2026). A page that
+  // never gets a title still fails here, with a clearer message.
+  await expect(page).toHaveTitle(/\S/)
   const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze()
   const blocking = violations.filter((v) => v.impact === "serious" || v.impact === "critical")
   expect(blocking.map((v) => `${v.id}: ${v.help} (${v.nodes.length})`)).toEqual([])
