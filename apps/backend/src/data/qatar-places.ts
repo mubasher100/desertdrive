@@ -139,6 +139,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5866043288",
+    "name_en": "A1",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "(Sharg Zone) - Aslata",
+    "lat": 25.289612,
+    "lng": 51.542778
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7924579485",
     "name_en": "aba el heran",
     "name_ar": null,
@@ -739,6 +749,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "214977639",
+    "name_en": "Al Jazeera Petrol Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Ain Gardens",
+    "lat": 25.242727,
+    "lng": 51.462685
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4836986921",
+    "name_en": "al jazi compind",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Unaiza",
+    "lat": 25.32724,
+    "lng": 51.513412
+  },
+  {
+    "osm_type": "way",
     "osm_id": "256296835",
     "name_en": "Al Kaban Youth Centre",
     "name_ar": null,
@@ -1188,6 +1218,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.60919
   },
   {
+    "osm_type": "node",
+    "osm_id": "4417686489",
+    "name_en": "al saniya mobile center",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Sadd",
+    "lat": 25.281796,
+    "lng": 51.500896
+  },
+  {
     "osm_type": "way",
     "osm_id": "1030536904",
     "name_en": "Al Seleen Petrol Station",
@@ -1336,6 +1376,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.235521,
     "lng": 51.49988
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "82916782",
+    "name_en": "Al Yarmouk Petrol Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Kulaib",
+    "lat": 25.311611,
+    "lng": 51.496967
   },
   {
     "osm_type": "way",
@@ -1728,6 +1778,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.466385
   },
   {
+    "osm_type": "node",
+    "osm_id": "4508807391",
+    "name_en": "Baab al Rayyan",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "New Al Rayyan",
+    "lat": 25.287355,
+    "lng": 51.443565
+  },
+  {
     "osm_type": "way",
     "osm_id": "492139576",
     "name_en": "Baby Garden Nursery",
@@ -1816,6 +1876,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.284557,
     "lng": 51.535355
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4464694689",
+    "name_en": "Barwa Bank",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "West Bay",
+    "lat": 25.32568,
+    "lng": 51.531105
   },
   {
     "osm_type": "node",
@@ -2118,6 +2188,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.550365
   },
   {
+    "osm_type": "node",
+    "osm_id": "4652739992",
+    "name_en": "Celeberation Hall",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Wajba",
+    "lat": 25.33161,
+    "lng": 51.358788
+  },
+  {
     "osm_type": "way",
     "osm_id": "1049820428",
     "name_en": "CEP/Engineering",
@@ -2156,6 +2236,46 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Mansoura",
     "lat": 25.263168,
     "lng": 51.534298
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569458893",
+    "name_en": "Cinema Screen 1",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barwa City",
+    "lat": 25.188,
+    "lng": 51.463043
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569961592",
+    "name_en": "Cinema Screen 2",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barwa City",
+    "lat": 25.18541,
+    "lng": 51.464893
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569960591",
+    "name_en": "Cinema Screen 3",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barwa City",
+    "lat": 25.184397,
+    "lng": 51.46305
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569979091",
+    "name_en": "Cinema Screen 4",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barwa City",
+    "lat": 25.18694,
+    "lng": 51.461266
   },
   {
     "osm_type": "node",
@@ -2208,6 +2328,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.511353
   },
   {
+    "osm_type": "node",
+    "osm_id": "4484203193",
+    "name_en": "City Exchange",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Old Al Ghanim",
+    "lat": 25.280361,
+    "lng": 51.536495
+  },
+  {
     "osm_type": "way",
     "osm_id": "249574773",
     "name_en": "City Petrol Station",
@@ -2236,6 +2366,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.286337,
     "lng": 51.524937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5866047085",
+    "name_en": "Club7",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Bin Mahmoud",
+    "lat": 25.279951,
+    "lng": 51.5074
   },
   {
     "osm_type": "node",
@@ -2276,6 +2416,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Waab",
     "lat": 25.25214,
     "lng": 51.475243
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4362281291",
+    "name_en": "commercial bank",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Nasr",
+    "lat": 25.269136,
+    "lng": 51.506546
   },
   {
     "osm_type": "node",
@@ -2368,6 +2518,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.55057
   },
   {
+    "osm_type": "node",
+    "osm_id": "5799944157",
+    "name_en": "Commercial Bank",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.195429,
+    "lng": 51.43101
+  },
+  {
     "osm_type": "way",
     "osm_id": "379708742",
     "name_en": "Commercial Bank of Qatar",
@@ -2418,6 +2578,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.52255
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635852330",
+    "name_en": "Court of Appeal St#2",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.209532,
+    "lng": 51.41984
+  },
+  {
     "osm_type": "relation",
     "osm_id": "13952833",
     "name_en": "Criminal Evidence and Information Department Tracing Section",
@@ -2436,6 +2606,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.215843,
     "lng": 51.4106
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1115262645",
+    "name_en": "Dalla Driving Academy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barwa City",
+    "lat": 25.194286,
+    "lng": 51.477673
   },
   {
     "osm_type": "node",
@@ -2536,6 +2716,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Salal Muhammad",
     "lat": 25.397615,
     "lng": 51.42542
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6754224785",
+    "name_en": "Doha - Marsa Ferry Terminal",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Marsa Arabia",
+    "lat": 25.36793,
+    "lng": 51.54363
   },
   {
     "osm_type": "node",
@@ -2758,6 +2948,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.5216
   },
   {
+    "osm_type": "node",
+    "osm_id": "7717724185",
+    "name_en": "Doha festival City",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Duhail",
+    "lat": 25.386457,
+    "lng": 51.439438
+  },
+  {
     "osm_type": "way",
     "osm_id": "224408427",
     "name_en": "Doha Festival City and Ikea car parking",
@@ -2796,6 +2996,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "منطقة العمادي",
     "lat": 25.264915,
     "lng": 51.54523
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6841505823",
+    "name_en": "Doha Souq Mall",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Nasr",
+    "lat": 25.273726,
+    "lng": 51.497486
   },
   {
     "osm_type": "way",
@@ -3138,6 +3348,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.522186
   },
   {
+    "osm_type": "node",
+    "osm_id": "4411406842",
+    "name_en": "euro dollar rent a car",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Bidda",
+    "lat": 25.288605,
+    "lng": 51.522648
+  },
+  {
     "osm_type": "way",
     "osm_id": "485179020",
     "name_en": "Europcar",
@@ -3159,6 +3379,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4477477493",
+    "name_en": "Excellence Education Training Center",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Nuaija",
+    "lat": 25.252342,
+    "lng": 51.5331
+  },
+  {
+    "osm_type": "node",
     "osm_id": "2926962926",
     "name_en": "Exit Only from Underground parking",
     "name_ar": null,
@@ -3166,6 +3396,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.331512,
     "lng": 51.462837
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4755260026",
+    "name_en": "Ezdan 30",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Wukair",
+    "lat": 25.149323,
+    "lng": 51.562366
   },
   {
     "osm_type": "node",
@@ -3309,6 +3549,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14405366501",
+    "name_en": "Family Park",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Ghuwayriya",
+    "lat": 25.835915,
+    "lng": 51.257042
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833126233",
     "name_en": "Family Restaurant",
     "name_ar": null,
@@ -3326,6 +3576,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.289042,
     "lng": 51.535034
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4547688693",
+    "name_en": "faris residence",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Umm Lekhba",
+    "lat": 25.337078,
+    "lng": 51.472794
   },
   {
     "osm_type": "node",
@@ -3366,6 +3626,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.262861,
     "lng": 51.482655
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11533985781",
+    "name_en": "Fire Police Department",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Souq Waqif",
+    "lat": 25.286667,
+    "lng": 51.533203
   },
   {
     "osm_type": "node",
@@ -3456,6 +3726,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.222569,
     "lng": 51.474255
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5151191522",
+    "name_en": "gass",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Mansoura",
+    "lat": 25.265615,
+    "lng": 51.52686
   },
   {
     "osm_type": "node",
@@ -3819,6 +4099,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4486473889",
+    "name_en": "Home",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Mehairja",
+    "lat": 25.268175,
+    "lng": 51.45914
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635846933",
     "name_en": "Home Qatar 1Al Yuwabi street",
     "name_ar": null,
@@ -4108,6 +4398,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.428383
   },
   {
+    "osm_type": "node",
+    "osm_id": "6812810586",
+    "name_en": "jabrco rent a car",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Thumama",
+    "lat": 25.210173,
+    "lng": 51.575596
+  },
+  {
     "osm_type": "way",
     "osm_id": "135723722",
     "name_en": "Jarir Bookstore Parking",
@@ -4216,6 +4516,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "West Bay",
     "lat": 25.328571,
     "lng": 51.531548
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "248399327",
+    "name_en": "Khalifa Town Petrol Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Umm Lekhba",
+    "lat": 25.33572,
+    "lng": 51.47545
   },
   {
     "osm_type": "node",
@@ -4379,6 +4689,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635846931",
+    "name_en": "Leap Ahead Nursey",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.365376,
+    "lng": 51.435333
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837079300",
     "name_en": "Limousine Al Asema",
     "name_ar": null,
@@ -4406,6 +4726,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wakrah",
     "lat": 25.148333,
     "lng": 51.609
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635856521",
+    "name_en": "Little Learness British School",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Ain Khaled",
+    "lat": 25.209824,
+    "lng": 51.47579
   },
   {
     "osm_type": "node",
@@ -4479,6 +4809,46 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8116943717",
+    "name_en": "Madam Mastoora new office",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.28429,
+    "lng": 51.535084
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4405623692",
+    "name_en": "Madina Dentel Center (Aspire)",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Mehairja",
+    "lat": 25.269785,
+    "lng": 51.442135
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4728437090",
+    "name_en": "Madina Dentel Center (Aspire)",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Mehairja",
+    "lat": 25.269524,
+    "lng": 51.442047
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4405623690",
+    "name_en": "Madina dentel center Al-Laqtha",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Old Al Rayyan",
+    "lat": 25.319654,
+    "lng": 51.454815
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4305565689",
     "name_en": "Madinat Khalifa Police Station",
     "name_ar": null,
@@ -4518,6 +4888,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.529953
   },
   {
+    "osm_type": "node",
+    "osm_id": "4689376290",
+    "name_en": "MAMA AYIDHA",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Madinat Khalifa North",
+    "lat": 25.327919,
+    "lng": 51.47773
+  },
+  {
     "osm_type": "way",
     "osm_id": "723857112",
     "name_en": "Manhattan DFAC",
@@ -4536,6 +4916,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Hilal",
     "lat": 25.252516,
     "lng": 51.54399
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4931639221",
+    "name_en": "marble",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Jelaiah",
+    "lat": 25.35142,
+    "lng": 51.495975
   },
   {
     "osm_type": "node",
@@ -4899,6 +5289,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302399328",
+    "name_en": "New Industrial gate from salwa",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Abu Nakhla",
+    "lat": 25.168425,
+    "lng": 51.401775
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4827342202",
     "name_en": "New Rayyan Pharmacy",
     "name_ar": null,
@@ -4946,6 +5346,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Hilal",
     "lat": 25.2613,
     "lng": 51.5461
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5866043086",
+    "name_en": "Noir lounge & club",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "West Bay",
+    "lat": 25.328081,
+    "lng": 51.532963
   },
   {
     "osm_type": "node",
@@ -5209,6 +5619,86 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4825764535",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "New Al Rayyan",
+    "lat": 25.292587,
+    "lng": 51.420692
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4818548683",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Ain Gardens",
+    "lat": 25.240864,
+    "lng": 51.4592
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4833207676",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Muaither",
+    "lat": 25.280035,
+    "lng": 51.41305
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "490613736",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Baaya",
+    "lat": 25.258617,
+    "lng": 51.41829
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4807742430",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Old Airport",
+    "lat": 25.252596,
+    "lng": 51.557724
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4807862937",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Thumama",
+    "lat": 25.242893,
+    "lng": 51.56931
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4804198182",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Hilal",
+    "lat": 25.266294,
+    "lng": 51.551926
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4829220577",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Madinat Khalifa North",
+    "lat": 25.330433,
+    "lng": 51.468437
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4829352297",
     "name_en": "Pharmacy & More",
     "name_ar": null,
@@ -5216,6 +5706,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Lavander Village (Main Gate)",
     "lat": 25.356363,
     "lng": 51.439278
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14398818901",
+    "name_en": "Places for picnic",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Madinat ash Shamal",
+    "lat": 26.135254,
+    "lng": 51.187256
   },
   {
     "osm_type": "way",
@@ -5246,6 +5746,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Abu Nakhla",
     "lat": 25.17866,
     "lng": 51.362225
+  },
+  {
+    "osm_type": "relation",
+    "osm_id": "13952836",
+    "name_en": "Police College Complex",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Abu Nakhla",
+    "lat": 25.175213,
+    "lng": 51.3605
   },
   {
     "osm_type": "relation",
@@ -5339,6 +5849,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "165487294",
+    "name_en": "Qatar Development Bank",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.28125,
+    "lng": 51.53565
+  },
+  {
+    "osm_type": "way",
     "osm_id": "337869669",
     "name_en": "Qatar Gas Parking",
     "name_ar": null,
@@ -5346,6 +5866,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dafna",
     "lat": 25.32151,
     "lng": 51.526264
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4598290993",
+    "name_en": "Qatar Gas RAL",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Ras Laffan",
+    "lat": 25.91641,
+    "lng": 51.550896
   },
   {
     "osm_type": "way",
@@ -5999,6 +6529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5486397921",
+    "name_en": "QNB",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Dukhan",
+    "lat": 25.41972,
+    "lng": 50.79269
+  },
+  {
+    "osm_type": "node",
     "osm_id": "2468490034",
     "name_en": "QNB Branch",
     "name_ar": null,
@@ -6019,6 +6559,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "490776376",
+    "name_en": "QNB University Branch",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Tarfa",
+    "lat": 25.377222,
+    "lng": 51.49106
+  },
+  {
+    "osm_type": "way",
     "osm_id": "224737847",
     "name_en": "QNCC Parking Garage",
     "name_ar": null,
@@ -6026,6 +6576,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Education City",
     "lat": 25.321236,
     "lng": 51.43333
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10140247218",
+    "name_en": "QNL metro station north gate",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Old Al Rayyan",
+    "lat": 25.320478,
+    "lng": 51.441364
   },
   {
     "osm_type": "node",
@@ -6159,6 +6719,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1044515924",
+    "name_en": "Riffa compound, wedding hall",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Wajba",
+    "lat": 25.331516,
+    "lng": 51.35784
+  },
+  {
+    "osm_type": "way",
     "osm_id": "489624274",
     "name_en": "Riyal Kindergarten",
     "name_ar": null,
@@ -6166,6 +6736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.199766,
     "lng": 51.46005
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5213709625",
+    "name_en": "RJH256",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Salwa",
+    "lat": 24.724346,
+    "lng": 50.76242
   },
   {
     "osm_type": "node",
@@ -6389,6 +6969,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4463865590",
+    "name_en": "Shantiniketan Kindergarten",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275331,
+    "lng": 51.529617
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10713186830",
     "name_en": "Shoprite",
     "name_ar": "شوب رايت",
@@ -6496,6 +7086,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.238377,
     "lng": 51.500008
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4450503591",
+    "name_en": "Star Pluz W.L.L.",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.28316,
+    "lng": 51.548336
   },
   {
     "osm_type": "node",
@@ -6629,6 +7229,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8250826217",
+    "name_en": "Tankar water",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Wukair",
+    "lat": 25.154045,
+    "lng": 51.56811
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4436934261",
     "name_en": "tatek boulfoul",
     "name_ar": null,
@@ -6736,6 +7346,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.2528,
     "lng": 51.53744
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "251387780",
+    "name_en": "The Pearl",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "The Pearl-Qatar",
+    "lat": 25.369907,
+    "lng": 51.552776
   },
   {
     "osm_type": "way",
@@ -6868,6 +7488,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.32729
   },
   {
+    "osm_type": "node",
+    "osm_id": "4951239721",
+    "name_en": "um salal fish market",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Umm Salal Muhammad",
+    "lat": 25.437649,
+    "lng": 51.39251
+  },
+  {
     "osm_type": "way",
     "osm_id": "490965888",
     "name_en": "Umm Al-Anad Independent Kindergarten for Girls",
@@ -6949,6 +7579,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1041470843",
+    "name_en": "United Driving School",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Ain Gardens",
+    "lat": 25.246298,
+    "lng": 51.47167
+  },
+  {
+    "osm_type": "way",
     "osm_id": "491245773",
     "name_en": "University Petrol Station",
     "name_ar": "محطة بترول الجامعة",
@@ -7009,6 +7649,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4567717591",
+    "name_en": "VibeSound production studio",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Qetaifan Island South 1",
+    "lat": 25.424416,
+    "lng": 51.472874
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635891824",
     "name_en": "Villa 53",
     "name_ar": "Villa 53",
@@ -7016,6 +7666,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.220602,
     "lng": 51.472717
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4213211089",
+    "name_en": "villa 84",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Wukair",
+    "lat": 25.166098,
+    "lng": 51.57402
   },
   {
     "osm_type": "way",
@@ -7508,6 +8168,146 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.02464
   },
   {
+    "osm_type": "node",
+    "osm_id": "5352282223",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Old Al Rayyan",
+    "lat": 25.297894,
+    "lng": 51.446453
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032368300",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "New Al Rayyan",
+    "lat": 25.300203,
+    "lng": 51.405952
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032399058",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Muaither",
+    "lat": 25.284937,
+    "lng": 51.40802
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1034313408",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Aziziya",
+    "lat": 25.241806,
+    "lng": 51.445534
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032399050",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Muaither North",
+    "lat": 25.2645,
+    "lng": 51.40415
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1036868424",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Thumama",
+    "lat": 25.23827,
+    "lng": 51.562225
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1028139116",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Qetaifan Island South 1",
+    "lat": 25.437756,
+    "lng": 51.4515
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1029701687",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Abu Nakhla",
+    "lat": 25.188698,
+    "lng": 51.37131
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1316676044",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.248688,
+    "lng": 51.373997
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1038295474",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.228073,
+    "lng": 51.381535
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1031340073",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.24876,
+    "lng": 51.373615
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1027128316",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Jassasiya",
+    "lat": 25.92578,
+    "lng": 51.4332
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1027128315",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Jassasiya",
+    "lat": 25.924835,
+    "lng": 51.434963
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032958930",
+    "name_en": "Woqod",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Al Otouriya",
+    "lat": 25.42566,
+    "lng": 51.16541
+  },
+  {
     "osm_type": "way",
     "osm_id": "875587986",
     "name_en": "WOQOD",
@@ -7538,6 +8338,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.396633
   },
   {
+    "osm_type": "way",
+    "osm_id": "1036677889",
+    "name_en": "WOQOD",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.281448,
+    "lng": 51.53646
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1038335813",
+    "name_en": "WOQOD",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.231537,
+    "lng": 51.384956
+  },
+  {
     "osm_type": "node",
     "osm_id": "3507998564",
     "name_en": "Woqod Car Wash",
@@ -7546,6 +8366,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Qarn",
     "lat": 25.553244,
     "lng": 51.448196
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8190550017",
+    "name_en": "Woqod Fuel Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Qetaifan Island South 2",
+    "lat": 25.39741,
+    "lng": 51.508377
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032371122",
+    "name_en": "Woqod Fuel Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Qetaifan Island South 2",
+    "lat": 25.39742,
+    "lng": 51.508495
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1032371123",
+    "name_en": "Woqod Fuel Station",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Qetaifan Island South 2",
+    "lat": 25.397335,
+    "lng": 51.508125
   },
   {
     "osm_type": "way",
@@ -7636,6 +8486,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Salal Muhammad",
     "lat": 25.435562,
     "lng": 51.414696
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7468241991",
+    "name_en": "Woqod, new sailiya road",
+    "name_ar": null,
+    "kind": "amenity",
+    "context": "Fereej Al Manseer",
+    "lat": 25.231337,
+    "lng": 51.385693
   },
   {
     "osm_type": "node",
@@ -8183,7 +9043,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "21 Hight St.",
     "name_ar": null,
     "kind": "building",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.36108,
     "lng": 51.52333
   },
@@ -10199,6 +11059,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1049984095",
+    "name_en": "HMC Blood Donor Centre",
+    "name_ar": null,
+    "kind": "building",
+    "context": "Arumaila",
+    "lat": 25.291513,
+    "lng": 51.504753
+  },
+  {
+    "osm_type": "way",
     "osm_id": "153226866",
     "name_en": "Holiday Villa",
     "name_ar": null,
@@ -10649,6 +11519,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "245991686",
+    "name_en": "Masjid",
+    "name_ar": null,
+    "kind": "building",
+    "context": "Fereej Al Soudan",
+    "lat": 25.276196,
+    "lng": 51.478214
+  },
+  {
+    "osm_type": "way",
     "osm_id": "299539656",
     "name_en": "Melia",
     "name_ar": null,
@@ -10946,6 +11826,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Education City",
     "lat": 25.315556,
     "lng": 51.434402
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1049813439",
+    "name_en": "Physiotherapy Department",
+    "name_ar": null,
+    "kind": "building",
+    "context": "Fereej Bin Omran",
+    "lat": 25.29769,
+    "lng": 51.50042
   },
   {
     "osm_type": "way",
@@ -11821,11 +12711,11 @@ export const QATAR_PLACES: OsmPlace[] = [
     "osm_type": "way",
     "osm_id": "145740916",
     "name_en": "Somerset West Bay",
-    "name_ar": null,
+    "name_ar": "سمرست الخليج الغربي",
     "kind": "building",
     "context": "Al Dafna",
-    "lat": 25.32923,
-    "lng": 51.531063
+    "lat": 25.329365,
+    "lng": 51.531048
   },
   {
     "osm_type": "way",
@@ -12488,6 +13378,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.547016
   },
   {
+    "osm_type": "node",
+    "osm_id": "14157436001",
+    "name_en": "2010",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Simaisma",
+    "lat": 25.574848,
+    "lng": 51.477848
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157435801",
+    "name_en": "7000",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Umm Qarn",
+    "lat": 25.569221,
+    "lng": 51.45873
+  },
+  {
     "osm_type": "way",
     "osm_id": "250960099",
     "name_en": "Abi Ayub Al-Anseri Model Independent School for Boys",
@@ -12546,6 +13456,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Legtaifiya",
     "lat": 25.35692,
     "lng": 51.503983
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5273332221",
+    "name_en": "Al Andalus School",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Qetaifan Island South 1",
+    "lat": 25.459383,
+    "lng": 51.46486
   },
   {
     "osm_type": "way",
@@ -12718,6 +13638,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.477547
   },
   {
+    "osm_type": "node",
+    "osm_id": "4418490789",
+    "name_en": "Al-Rayah Driving school",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Al Messila",
+    "lat": 25.302547,
+    "lng": 51.485836
+  },
+  {
     "osm_type": "way",
     "osm_id": "246735938",
     "name_en": "Al-Yarmouk Independent Preparatory School For Boys",
@@ -12878,6 +13808,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.522957
   },
   {
+    "osm_type": "node",
+    "osm_id": "4791804123",
+    "name_en": "Birla school",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Barwa City",
+    "lat": 25.211517,
+    "lng": 51.52249
+  },
+  {
     "osm_type": "way",
     "osm_id": "322565239",
     "name_en": "Bright Future International School",
@@ -12896,6 +13836,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.249166,
     "lng": 51.498505
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4530254189",
+    "name_en": "British Council Qatar",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Al Sadd",
+    "lat": 25.279753,
+    "lng": 51.491467
   },
   {
     "osm_type": "way",
@@ -13036,6 +13986,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wukair",
     "lat": 25.149076,
     "lng": 51.53451
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942517",
+    "name_en": "Driving school qatar",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Mehairja",
+    "lat": 25.276438,
+    "lng": 51.445393
   },
   {
     "osm_type": "node",
@@ -13358,6 +14318,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.434414
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635846923",
+    "name_en": "Little Learners British Nursery",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Ain Khaled",
+    "lat": 25.210297,
+    "lng": 51.476917
+  },
+  {
     "osm_type": "way",
     "osm_id": "490998036",
     "name_en": "Loyola International School",
@@ -13414,8 +14384,18 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": "ماريا القبطية الاعدادية",
     "kind": "campus",
     "context": "Umm Salal Ali",
-    "lat": 25.449087,
-    "lng": 51.437893
+    "lat": 25.44835,
+    "lng": 51.437435
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1552747021",
+    "name_en": "Mariam bint omran Primary School For Girls",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Muaither North",
+    "lat": 25.264248,
+    "lng": 51.408966
   },
   {
     "osm_type": "way",
@@ -13489,6 +14469,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1552454264",
+    "name_en": "Muaither independent Primary girls school",
+    "name_ar": "مدرسة معيذر الابتدائية المستقلة للبنات",
+    "kind": "campus",
+    "context": "Muaither North",
+    "lat": 25.262714,
+    "lng": 51.40733
+  },
+  {
+    "osm_type": "way",
     "osm_id": "250959014",
     "name_en": "Musaiba Bent Kaab Independent Primary Girls School",
     "name_ar": null,
@@ -13536,6 +14526,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mehairja",
     "lat": 25.258076,
     "lng": 51.456467
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635857020",
+    "name_en": "Newton British School",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "New Al Rayyan",
+    "lat": 25.282997,
+    "lng": 51.444458
   },
   {
     "osm_type": "way",
@@ -13659,6 +14659,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "677390540",
+    "name_en": "Oryx International School",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Barwa City",
+    "lat": 25.189669,
+    "lng": 51.503754
+  },
+  {
+    "osm_type": "way",
     "osm_id": "243159243",
     "name_en": "Pak Shama School",
     "name_ar": null,
@@ -13726,6 +14736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Aljeriyan II",
     "lat": 25.303888,
     "lng": 51.478176
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14321935330",
+    "name_en": "Philippine School Doha",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Barwa City",
+    "lat": 25.21056,
+    "lng": 51.52118
   },
   {
     "osm_type": "way",
@@ -13826,6 +14846,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Education City",
     "lat": 25.323984,
     "lng": 51.436165
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4938864721",
+    "name_en": "Qatar-Finland International School",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Al Tarfa",
+    "lat": 25.404951,
+    "lng": 51.45942
   },
   {
     "osm_type": "way",
@@ -14066,6 +15096,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qetaifan Island South 1",
     "lat": 25.425585,
     "lng": 51.449356
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "489630605",
+    "name_en": "مدرسة أحمد منصور الابتدائية للبنين",
+    "name_ar": null,
+    "kind": "campus",
+    "context": "Legtaifiya",
+    "lat": 25.356794,
+    "lng": 51.5147
   },
   {
     "osm_type": "way",
@@ -14496,6 +15536,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Tarfa",
     "lat": 25.398405,
     "lng": 51.44785
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "321095660",
+    "name_en": "Al Egla Gardenss (QIPCO Compound)",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Abraj Quartier",
+    "lat": 25.384092,
+    "lng": 51.515076
   },
   {
     "osm_type": "way",
@@ -15054,8 +16104,8 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": "حدائق النصر",
     "kind": "compound",
     "context": "New Aslata",
-    "lat": 25.261063,
-    "lng": 51.505665
+    "lat": 25.261467,
+    "lng": 51.50565
   },
   {
     "osm_type": "way",
@@ -16459,6 +17509,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "323415921",
+    "name_en": "Ezdan Mall Al Wukair",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.17603,
+    "lng": 51.56735
+  },
+  {
+    "osm_type": "way",
     "osm_id": "323399594",
     "name_en": "Ezdan Village",
     "name_ar": null,
@@ -16486,6 +17546,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wukair",
     "lat": 25.14794,
     "lng": 51.554676
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "323412834",
+    "name_en": "Ezdan Village 10",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wakrah",
+    "lat": 25.169832,
+    "lng": 51.57456
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "323412809",
+    "name_en": "Ezdan Village 11",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.169506,
+    "lng": 51.571705
   },
   {
     "osm_type": "way",
@@ -16569,6 +17649,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "250878104",
+    "name_en": "Ezdan Village 3",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.166761,
+    "lng": 51.573273
+  },
+  {
+    "osm_type": "way",
     "osm_id": "323306571",
     "name_en": "Ezdan Village 30",
     "name_ar": null,
@@ -16629,6 +17719,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "250878039",
+    "name_en": "Ezdan Village 4",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Thumama",
+    "lat": 25.181217,
+    "lng": 51.563274
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "250878087",
+    "name_en": "Ezdan Village 5",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Thumama",
+    "lat": 25.181814,
+    "lng": 51.56692
+  },
+  {
+    "osm_type": "way",
     "osm_id": "251034730",
     "name_en": "Ezdan Village 54",
     "name_ar": null,
@@ -16636,6 +17746,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wakrah",
     "lat": 25.169722,
     "lng": 51.576546
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "323415902",
+    "name_en": "Ezdan Village 56",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.173088,
+    "lng": 51.56704
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "323415951",
+    "name_en": "Ezdan Village 6",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.177027,
+    "lng": 51.562572
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "251034921",
+    "name_en": "Ezdan Village 7",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.173065,
+    "lng": 51.564415
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "251035546",
+    "name_en": "Ezdan Village 8",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wakrah",
+    "lat": 25.17248,
+    "lng": 51.574574
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "323412823",
+    "name_en": "Ezdan Village 9",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Al Wukair",
+    "lat": 25.172174,
+    "lng": 51.571503
   },
   {
     "osm_type": "way",
@@ -16965,7 +18125,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "kind": "compound",
     "context": "Qetaifan Island South 1",
     "lat": 25.439571,
-    "lng": 51.451546
+    "lng": 51.45156
   },
   {
     "osm_type": "way",
@@ -17349,6 +18509,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1108069059",
+    "name_en": "Mesaimeer Service Centre",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Nuaija",
+    "lat": 25.234741,
+    "lng": 51.50966
+  },
+  {
+    "osm_type": "way",
     "osm_id": "491446049",
     "name_en": "Mesherb 4",
     "name_ar": null,
@@ -17426,6 +18596,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.249166,
     "lng": 51.48547
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1305250287",
+    "name_en": "Natural Gas Liquid Support Campus",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Qatalum Village",
+    "lat": 24.915215,
+    "lng": 51.546227
   },
   {
     "osm_type": "way",
@@ -17728,6 +18908,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.459553
   },
   {
+    "osm_type": "way",
+    "osm_id": "1305250292",
+    "name_en": "Qatar Fertiliser Company",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Qatalum Village",
+    "lat": 24.927048,
+    "lng": 51.540348
+  },
+  {
     "osm_type": "node",
     "osm_id": "2593233188",
     "name_en": "Qatar Fuel Additives Company",
@@ -17836,6 +19026,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dhakira",
     "lat": 25.798782,
     "lng": 51.59553
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "208697992",
+    "name_en": "Rasgas LNG Tank Farm",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Ras Laffan",
+    "lat": 25.917538,
+    "lng": 51.578835
   },
   {
     "osm_type": "way",
@@ -18249,6 +19449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "684122875",
+    "name_en": "Tramway Depot",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Education City",
+    "lat": 25.322157,
+    "lng": 51.411755
+  },
+  {
+    "osm_type": "way",
     "osm_id": "1117207528",
     "name_en": "Tulip Garden",
     "name_ar": null,
@@ -18329,6 +19539,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "886643778",
+    "name_en": "Water Security Mega Reservoirs",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Rawdat Rashed",
+    "lat": 25.241703,
+    "lng": 51.256657
+  },
+  {
+    "osm_type": "way",
     "osm_id": "323437948",
     "name_en": "Water Tank Farm",
     "name_ar": null,
@@ -18406,6 +19626,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "الجيبان",
     "lat": 24.682304,
     "lng": 50.723804
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "325356169",
+    "name_en": "ایران",
+    "name_ar": null,
+    "kind": "compound",
+    "context": "Dukhan",
+    "lat": 25.387411,
+    "lng": 50.76151
   },
   {
     "osm_type": "way",
@@ -19179,6 +20409,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14409747537",
+    "name_en": "LALAoUNIS",
+    "name_ar": null,
+    "kind": "district",
+    "context": null,
+    "lat": 25.361786,
+    "lng": 51.52365
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10971252643",
     "name_en": "Lavander Village (Main Gate)",
     "name_ar": null,
@@ -19739,6 +20979,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14157436002",
+    "name_en": "2010",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Simaisma",
+    "lat": 25.574846,
+    "lng": 51.474823
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4829220578",
     "name_en": "5 Star Dish",
     "name_ar": null,
@@ -19806,6 +21056,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Souq Waqif",
     "lat": 25.286076,
     "lng": 51.532173
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4464653795",
+    "name_en": "Absat Juice Stall",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.284964,
+    "lng": 51.537098
   },
   {
     "osm_type": "node",
@@ -19999,6 +21259,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445411690",
+    "name_en": "Al Borwas Restaurant (Juice Stall)",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27847,
+    "lng": 51.53435
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4803963031",
     "name_en": "Al Burge",
     "name_ar": null,
@@ -20006,6 +21276,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Souq Al-Haraj",
     "lat": 25.269386,
     "lng": 51.540382
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4464676091",
+    "name_en": "Al Dahleez Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278198,
+    "lng": 51.535877
   },
   {
     "osm_type": "node",
@@ -20019,6 +21299,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "7089986286",
+    "name_en": "Al Emma",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Jasra",
+    "lat": 25.288588,
+    "lng": 51.530502
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7089984486",
+    "name_en": "Al Enna",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Jasra",
+    "lat": 25.288603,
+    "lng": 51.530518
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4834989551",
     "name_en": "Al Fool Al Moomtaz",
     "name_ar": null,
@@ -20026,6 +21326,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.28204,
     "lng": 51.532063
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5070763822",
+    "name_en": "Al Fukhar Turkish Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Simaisma",
+    "lat": 25.573769,
+    "lng": 51.48345
   },
   {
     "osm_type": "node",
@@ -20106,6 +21416,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.276453,
     "lng": 51.52309
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5070763721",
+    "name_en": "Al Jazeera Kabab",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.28753,
+    "lng": 51.54772
   },
   {
     "osm_type": "node",
@@ -20299,6 +21619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445411692",
+    "name_en": "Al Naurah Pastry",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.306583,
+    "lng": 51.49815
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4820483755",
     "name_en": "Al Noor Fast Food",
     "name_ar": null,
@@ -20386,6 +21716,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.24989,
     "lng": 51.4521
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5070763722",
+    "name_en": "Al Ruwais Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Simaisma",
+    "lat": 25.573273,
+    "lng": 51.48754
   },
   {
     "osm_type": "node",
@@ -20576,6 +21916,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Omran",
     "lat": 25.304104,
     "lng": 51.49091
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445400892",
+    "name_en": "Al Yaser Juice Stall",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Mushaireb",
+    "lat": 25.280365,
+    "lng": 51.52942
   },
   {
     "osm_type": "way",
@@ -20798,16 +22148,6 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.52128
   },
   {
-    "osm_type": "node",
-    "osm_id": "4827418698",
-    "name_en": "American Grill",
-    "name_ar": null,
-    "kind": "food",
-    "context": "Al Dafna",
-    "lat": 25.329168,
-    "lng": 51.530792
-  },
-  {
     "osm_type": "way",
     "osm_id": "1135191109",
     "name_en": "Amora Pizza",
@@ -20906,6 +22246,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Wadi Al Sail",
     "lat": 25.306263,
     "lng": 51.498474
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445412090",
+    "name_en": "Ankara Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.30611,
+    "lng": 51.498363
   },
   {
     "osm_type": "node",
@@ -21049,6 +22399,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6813042085",
+    "name_en": "Aroma Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Hilal",
+    "lat": 25.2662,
+    "lng": 51.5521
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8450548159",
+    "name_en": "Arsan Cafe",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Madinat ash Shamal",
+    "lat": 26.143393,
+    "lng": 51.216244
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8465442074",
     "name_en": "Artist Cafe",
     "name_ar": null,
@@ -21116,6 +22486,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Khulaifat",
     "lat": 25.286896,
     "lng": 51.562763
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4428921090",
+    "name_en": "asian chef",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Ibn Dirham",
+    "lat": 25.269028,
+    "lng": 51.533657
   },
   {
     "osm_type": "node",
@@ -21189,6 +22569,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545589",
+    "name_en": "Assaha Lebanese Village",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.277025,
+    "lng": 51.537334
+  },
+  {
+    "osm_type": "node",
     "osm_id": "12927855601",
     "name_en": "Astor Grill",
     "name_ar": null,
@@ -21259,6 +22649,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4884097721",
+    "name_en": "Baan Thaï restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Baaya",
+    "lat": 25.261621,
+    "lng": 51.430676
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823877849",
     "name_en": "Bab Al Salam",
     "name_ar": null,
@@ -21286,6 +22686,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "West Bay",
     "lat": 25.326866,
     "lng": 51.53646
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6782745992",
+    "name_en": "Bahay Kubo Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.301489,
+    "lng": 51.50089
   },
   {
     "osm_type": "node",
@@ -21349,6 +22759,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450464591",
+    "name_en": "Banana Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.287289,
+    "lng": 51.547646
+  },
+  {
+    "osm_type": "node",
     "osm_id": "1744534458",
     "name_en": "Barath",
     "name_ar": null,
@@ -21403,9 +22823,19 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Bayt El Talleh",
     "name_ar": null,
     "kind": "food",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.363293,
     "lng": 51.52524
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10239604310",
+    "name_en": "Bayt Sharq",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Khulaifat",
+    "lat": 25.285025,
+    "lng": 51.553337
   },
   {
     "osm_type": "way",
@@ -21556,6 +22986,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.287992,
     "lng": 51.53789
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4630131390",
+    "name_en": "Blue fig",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Bin Mahmoud",
+    "lat": 25.285646,
+    "lng": 51.506603
   },
   {
     "osm_type": "node",
@@ -21886,6 +23326,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Waab",
     "lat": 25.250067,
     "lng": 51.476265
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5138821322",
+    "name_en": "Cafeteria Al Thuraya",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Simaisma",
+    "lat": 25.573584,
+    "lng": 51.486332
   },
   {
     "osm_type": "node",
@@ -22369,6 +23819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4464692192",
+    "name_en": "Cocktail 2000",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.28502,
+    "lng": 51.537098
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4450006475",
     "name_en": "Coffee Beanery",
     "name_ar": null,
@@ -22609,6 +24069,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5920825402",
+    "name_en": "Cue Cafe",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Qanat Quartier",
+    "lat": 25.375988,
+    "lng": 51.54307
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4235228192",
     "name_en": "CUPPA CAFE TEA",
     "name_ar": null,
@@ -22689,6 +24159,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5524059621",
+    "name_en": "Damasca One Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Souq Waqif",
+    "lat": 25.286827,
+    "lng": 51.533333
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833358264",
     "name_en": "Damascus Gate Restaurant",
     "name_ar": null,
@@ -22736,6 +24216,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Najma",
     "lat": 25.270737,
     "lng": 51.543728
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6395811485",
+    "name_en": "Day by Day",
+    "name_ar": null,
+    "kind": "food",
+    "context": "منطقة العمادي",
+    "lat": 25.266705,
+    "lng": 51.551373
   },
   {
     "osm_type": "way",
@@ -23118,6 +24608,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.500618
   },
   {
+    "osm_type": "node",
+    "osm_id": "14296302252",
+    "name_en": "Eleven Green - The Pearl",
+    "name_ar": null,
+    "kind": "food",
+    "context": "The Pearl-Qatar",
+    "lat": 25.369352,
+    "lng": 51.55064
+  },
+  {
     "osm_type": "way",
     "osm_id": "1039491241",
     "name_en": "Empire Coffee",
@@ -23136,6 +24636,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Onaiza",
     "lat": 25.318956,
     "lng": 51.521782
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445411691",
+    "name_en": "Energy Cafeteria",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276423,
+    "lng": 51.534374
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11875930969",
+    "name_en": "Era",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Mushaireb",
+    "lat": 25.285362,
+    "lng": 51.52799
   },
   {
     "osm_type": "node",
@@ -23244,8 +24764,8 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": null,
     "kind": "food",
     "context": "Qetaifan Island South 1",
-    "lat": 25.42905,
-    "lng": 51.45933
+    "lat": 25.429201,
+    "lng": 51.45927
   },
   {
     "osm_type": "node",
@@ -23296,6 +24816,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Katara",
     "lat": 25.350485,
     "lng": 51.530018
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "13539510115",
+    "name_en": "Fenyal",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Abraj Quartier",
+    "lat": 25.377304,
+    "lng": 51.536762
   },
   {
     "osm_type": "node",
@@ -23549,6 +25079,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545193",
+    "name_en": "Gayad Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275795,
+    "lng": 51.53126
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4327749099",
     "name_en": "Gayasi Restaurant",
     "name_ar": null,
@@ -23649,6 +25189,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4827418698",
+    "name_en": "Grab & Go",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Dafna",
+    "lat": 25.329168,
+    "lng": 51.530792
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6833456651",
     "name_en": "Grams",
     "name_ar": null,
@@ -23656,6 +25206,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mehairja",
     "lat": 25.260744,
     "lng": 51.44855
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4484232189",
+    "name_en": "Grand House Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.279966,
+    "lng": 51.536003
   },
   {
     "osm_type": "node",
@@ -23706,6 +25266,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.25396,
     "lng": 51.531136
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14383789601",
+    "name_en": "Great Indian Restaurant - Cheap Delicious Big",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Purple Island",
+    "lat": 25.68402,
+    "lng": 51.513817
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453543989",
+    "name_en": "Green Banana Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278622,
+    "lng": 51.53245
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453068289",
+    "name_en": "Green Chilli Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.283566,
+    "lng": 51.537518
   },
   {
     "osm_type": "node",
@@ -24069,6 +25659,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10239604309",
+    "name_en": "HuqqA Qatar",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Katara",
+    "lat": 25.350777,
+    "lng": 51.527546
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545192",
+    "name_en": "Hy Brite Cafeteria",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277264,
+    "lng": 51.531105
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837062126",
     "name_en": "Hyderabad Palace Restaurant",
     "name_ar": null,
@@ -24106,6 +25716,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Najma",
     "lat": 25.269438,
     "lng": 51.540947
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445412190",
+    "name_en": "Ideal Diet",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.306194,
+    "lng": 51.49832
   },
   {
     "osm_type": "node",
@@ -24179,6 +25799,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10239604209",
+    "name_en": "Ipanema",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Dafna",
+    "lat": 25.324465,
+    "lng": 51.52845
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4464694690",
     "name_en": "Iranian Desert Restaurant",
     "name_ar": null,
@@ -24226,6 +25856,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.265955,
     "lng": 51.410427
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4502633792",
+    "name_en": "Istanbul Sea Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.27704,
+    "lng": 51.540813
   },
   {
     "osm_type": "node",
@@ -24319,6 +25959,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4447752890",
+    "name_en": "Jadwa Cafeteria",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277645,
+    "lng": 51.535698
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4841982587",
     "name_en": "Java U",
     "name_ar": null,
@@ -24383,7 +26033,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Joe's cafe",
     "name_ar": null,
     "kind": "food",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.361479,
     "lng": 51.52295
   },
@@ -24429,6 +26079,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635852319",
+    "name_en": "Jollibee",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Airport",
+    "lat": 25.25322,
+    "lng": 51.559578
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4304371991",
     "name_en": "Jones The Grocer",
     "name_ar": null,
@@ -24436,6 +26096,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dafna",
     "lat": 25.32345,
     "lng": 51.52717
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4884097722",
+    "name_en": "Jones The Grocer",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Marsa Arabia",
+    "lat": 25.36345,
+    "lng": 51.543175
   },
   {
     "osm_type": "node",
@@ -24559,6 +26229,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "7120042685",
+    "name_en": "Kailash Prabat",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.280588,
+    "lng": 51.536846
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779876751",
     "name_en": "Kainan",
     "name_ar": null,
@@ -24638,6 +26318,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.534134
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635852332",
+    "name_en": "Karak Mqanes- Muaither",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Muaither North",
+    "lat": 25.266014,
+    "lng": 51.41062
+  },
+  {
     "osm_type": "way",
     "osm_id": "770445439",
     "name_en": "Karak Spicy",
@@ -24676,6 +26366,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Katara",
     "lat": 25.357769,
     "lng": 51.52578
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11874416170",
+    "name_en": "Kebab Al Taya’s",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Souq Waqif",
+    "lat": 25.28737,
+    "lng": 51.533783
   },
   {
     "osm_type": "node",
@@ -25258,6 +26958,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.49739
   },
   {
+    "osm_type": "way",
+    "osm_id": "255187740",
+    "name_en": "Layali al Qahira",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Souq Waqif",
+    "lat": 25.286455,
+    "lng": 51.531876
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4484183101",
+    "name_en": "Layali Doha Restaurant and Coffee Shop",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.280205,
+    "lng": 51.536182
+  },
+  {
     "osm_type": "node",
     "osm_id": "4779203930",
     "name_en": "Layall Aden Restaurant",
@@ -25549,6 +27269,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6416615085",
+    "name_en": "Maison de Sushi",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Dafna",
+    "lat": 25.31914,
+    "lng": 51.528095
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4804017077",
     "name_en": "Majestic Restaurant",
     "name_ar": null,
@@ -25746,6 +27476,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Hilal",
     "lat": 25.263535,
     "lng": 51.55569
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4455955190",
+    "name_en": "Mazza Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27547,
+    "lng": 51.53025
   },
   {
     "osm_type": "node",
@@ -25959,6 +27699,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "9499442076",
+    "name_en": "McDonald's",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Umm Salal Muhammad",
+    "lat": 25.409729,
+    "lng": 51.42025
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10728737540",
     "name_en": "McDonald’s",
     "name_ar": null,
@@ -26086,6 +27836,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.275063,
     "lng": 51.414207
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447719593",
+    "name_en": "Modern Restaurant and Juice Stall",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275904,
+    "lng": 51.535255
   },
   {
     "osm_type": "node",
@@ -26229,6 +27989,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450427291",
+    "name_en": "Mubarak Cafeteria and Juice Stall",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.283115,
+    "lng": 51.548054
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4838664943",
     "name_en": "Mubarak Juice Stall",
     "name_ar": null,
@@ -26256,6 +28026,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Kulaib",
     "lat": 25.31937,
     "lng": 51.493736
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4446993690",
+    "name_en": "Murshed Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277985,
+    "lng": 51.53406
   },
   {
     "osm_type": "node",
@@ -26389,6 +28169,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445367492",
+    "name_en": "Nando's",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Kulaib",
+    "lat": 25.310255,
+    "lng": 51.49619
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823312220",
     "name_en": "Nasco Cafeteria",
     "name_ar": null,
@@ -26466,6 +28256,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Rawdat Al Khail",
     "lat": 25.272337,
     "lng": 51.522625
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5308022421",
+    "name_en": "NEO Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Al Nasr",
+    "lat": 25.269672,
+    "lng": 51.505592
   },
   {
     "osm_type": "node",
@@ -26606,6 +28406,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.285868,
     "lng": 51.524635
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4450464592",
+    "name_en": "Niyamat Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275957,
+    "lng": 51.53726
   },
   {
     "osm_type": "node",
@@ -27059,6 +28869,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5191200626",
+    "name_en": "Parisa",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Khulaifat",
+    "lat": 25.28583,
+    "lng": 51.55559
+  },
+  {
+    "osm_type": "node",
     "osm_id": "2320021407",
     "name_en": "Patchi",
     "name_ar": null,
@@ -27066,6 +28886,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.284672,
     "lng": 51.505257
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10239604311",
+    "name_en": "Paul",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Porto Arabia",
+    "lat": 25.369951,
+    "lng": 51.540413
   },
   {
     "osm_type": "way",
@@ -27076,6 +28906,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Abu Nakhla",
     "lat": 25.124393,
     "lng": 51.337017
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4425431190",
+    "name_en": "Pearl of Beirut",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Purple Island",
+    "lat": 25.685686,
+    "lng": 51.514523
   },
   {
     "osm_type": "node",
@@ -27106,6 +28946,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Airport",
     "lat": 25.249945,
     "lng": 51.55333
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4502612693",
+    "name_en": "Petra Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.277456,
+    "lng": 51.54137
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445400893",
+    "name_en": "Petra Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.307505,
+    "lng": 51.497334
   },
   {
     "osm_type": "way",
@@ -27146,6 +29006,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.297628,
     "lng": 51.420044
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4949389423",
+    "name_en": "pizza hut",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Al Soudan",
+    "lat": 25.27295,
+    "lng": 51.493603
   },
   {
     "osm_type": "node",
@@ -27336,6 +29206,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.286669,
     "lng": 51.52762
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5479461122",
+    "name_en": "Pronto Billiardo",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Asiri",
+    "lat": 25.260197,
+    "lng": 51.491623
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5196415423",
+    "name_en": "Puerto gallera",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Ibn Dirham",
+    "lat": 25.26984,
+    "lng": 51.53348
   },
   {
     "osm_type": "node",
@@ -27649,6 +29539,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635857019",
+    "name_en": "Roots Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Marsa Arabia",
+    "lat": 25.36637,
+    "lng": 51.5457
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7645212685",
     "name_en": "Rosado cafe",
     "name_ar": "روزادو كافي",
@@ -27676,6 +29576,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.279928,
     "lng": 51.51846
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5196416122",
+    "name_en": "Rotana",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Thumama",
+    "lat": 25.210299,
+    "lng": 51.574886
   },
   {
     "osm_type": "node",
@@ -27899,6 +29809,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544089",
+    "name_en": "Sapphire Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278587,
+    "lng": 51.532673
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842333358",
     "name_en": "Sara Restaurant",
     "name_ar": null,
@@ -28109,6 +30029,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "11748336370",
+    "name_en": "Shawarma El Khebbez",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Mina District",
+    "lat": 25.300648,
+    "lng": 51.553177
+  },
+  {
+    "osm_type": "node",
     "osm_id": "9276777142",
     "name_en": "Shawarma Grill Restaurant",
     "name_ar": "شاورما جريل",
@@ -28119,6 +30049,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14320686715",
+    "name_en": "Shawarma Palace",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Abraj Quartier",
+    "lat": 25.391361,
+    "lng": 51.526142
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835692184",
     "name_en": "Shay Al Leziz Cafeteria",
     "name_ar": null,
@@ -28126,6 +30066,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.273315,
     "lng": 51.40798
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10904658621",
+    "name_en": "shay Al shooms",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Jasra",
+    "lat": 25.289461,
+    "lng": 51.53252
   },
   {
     "osm_type": "node",
@@ -28176,6 +30126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Souq Waqif",
     "lat": 25.289196,
     "lng": 51.53305
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635249126",
+    "name_en": "Shwaiat al khalij",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Ain Khaled",
+    "lat": 25.199472,
+    "lng": 51.451942
   },
   {
     "osm_type": "node",
@@ -28246,6 +30206,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.285818,
     "lng": 51.51511
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544589",
+    "name_en": "Siniyari Juice Stall",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276358,
+    "lng": 51.533257
   },
   {
     "osm_type": "node",
@@ -28649,6 +30619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4447657893",
+    "name_en": "Subway",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Unaiza",
+    "lat": 25.336323,
+    "lng": 51.50627
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8489939527",
     "name_en": "Subzero cafe",
     "name_ar": null,
@@ -28806,6 +30786,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Khulaifat",
     "lat": 25.286823,
     "lng": 51.562702
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14411819901",
+    "name_en": "Taj Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Qatalum Village",
+    "lat": 24.994322,
+    "lng": 51.54717
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5523978621",
+    "name_en": "Tajine Moroccan Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Souq Waqif",
+    "lat": 25.286766,
+    "lng": 51.532448
   },
   {
     "osm_type": "node",
@@ -28969,6 +30969,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4464691093",
+    "name_en": "Taxi Land Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Old Al Ghanim",
+    "lat": 25.284569,
+    "lng": 51.537163
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4538208990",
     "name_en": "Tea and jabati",
     "name_ar": "شاي ورقاق",
@@ -28986,6 +30996,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.282204,
     "lng": 51.496906
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5070751522",
+    "name_en": "Tea Day Cafeteria",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Simaisma",
+    "lat": 25.57377,
+    "lng": 51.48388
   },
   {
     "osm_type": "node",
@@ -29249,6 +31269,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14372556301",
+    "name_en": "Thalatheen",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.285696,
+    "lng": 51.54955
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453493594",
+    "name_en": "Tharavad Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27661,
+    "lng": 51.5366
+  },
+  {
+    "osm_type": "node",
     "osm_id": "1474065361",
     "name_en": "The Butcher Shop",
     "name_ar": null,
@@ -29336,6 +31376,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Porto Arabia",
     "lat": 25.374798,
     "lng": 51.54006
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4525794490",
+    "name_en": "The Manhattan FISH MARKET",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Fereej Bin Mahmoud",
+    "lat": 25.27426,
+    "lng": 51.51293
   },
   {
     "osm_type": "node",
@@ -29548,6 +31598,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.5198
   },
   {
+    "osm_type": "node",
+    "osm_id": "6225278185",
+    "name_en": "Turkey Restaurant",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Thumama",
+    "lat": 25.212137,
+    "lng": 51.5772
+  },
+  {
     "osm_type": "way",
     "osm_id": "485021570",
     "name_en": "Turkish Laayonak Restaurant",
@@ -29576,6 +31636,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Kulaib",
     "lat": 25.317522,
     "lng": 51.49781
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10704796205",
+    "name_en": "Umm Abdul Azeez (Traditional Food)",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Souq Waqif",
+    "lat": 25.287676,
+    "lng": 51.533344
   },
   {
     "osm_type": "node",
@@ -29808,6 +31878,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.49834
   },
   {
+    "osm_type": "node",
+    "osm_id": "4445412490",
+    "name_en": "White Tower Cafeteria",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Wadi Al Sail",
+    "lat": 25.306833,
+    "lng": 51.49809
+  },
+  {
     "osm_type": "way",
     "osm_id": "1135191107",
     "name_en": "Wings Coffee Roasters",
@@ -29816,6 +31896,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.29366,
     "lng": 51.51872
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4986696722",
+    "name_en": "Wow Burger",
+    "name_ar": null,
+    "kind": "food",
+    "context": "Al Tarfa",
+    "lat": 25.403349,
+    "lng": 51.44035
   },
   {
     "osm_type": "way",
@@ -30016,6 +32106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.280851,
     "lng": 51.531624
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5921352185",
+    "name_en": "Zaitoon",
+    "name_ar": null,
+    "kind": "food",
+    "context": "(Sharg Zone) - Aslata",
+    "lat": 25.286833,
+    "lng": 51.54099
   },
   {
     "osm_type": "node",
@@ -30288,6 +32388,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.479187
   },
   {
+    "osm_type": "node",
+    "osm_id": "8401380019",
+    "name_en": "Abu bakar siddiq hospital bu sidra",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Fereej Al Manseer",
+    "lat": 25.23907,
+    "lng": 51.429764
+  },
+  {
     "osm_type": "way",
     "osm_id": "729406119",
     "name_en": "ABU BAKER AL-SIDDIQ HC",
@@ -30346,6 +32456,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Wadi Al Sail",
     "lat": 25.307718,
     "lng": 51.500076
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4374203289",
+    "name_en": "Al Ahli Hospital Parking",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Wadi Al Sail",
+    "lat": 25.307589,
+    "lng": 51.498966
   },
   {
     "osm_type": "way",
@@ -30408,6 +32528,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.2673
   },
   {
+    "osm_type": "node",
+    "osm_id": "8116943818",
+    "name_en": "Al Hayat medical center",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Waab",
+    "lat": 25.265205,
+    "lng": 51.46615
+  },
+  {
     "osm_type": "way",
     "osm_id": "491364962",
     "name_en": "Al Hayat Medical Center",
@@ -30426,6 +32556,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.258642,
     "lng": 51.449806
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4855412122",
+    "name_en": "AL JAZEERA MEDICAL CENTER",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Baaya",
+    "lat": 25.25516,
+    "lng": 51.43065
   },
   {
     "osm_type": "way",
@@ -30529,6 +32669,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14340369701",
+    "name_en": "Al Sadd HC",
+    "name_ar": "مركز السد الصحي",
+    "kind": "hospital",
+    "context": "Al Sadd",
+    "lat": 25.282528,
+    "lng": 51.49386
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4827783046",
     "name_en": "Al Salam Medical Polyclinic",
     "name_ar": "مجمع عيادات السلام الطبي",
@@ -30559,6 +32709,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4709497889",
+    "name_en": "al Tahrir medical center",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Aziziya",
+    "lat": 25.241938,
+    "lng": 51.43084
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4841982582",
     "name_en": "Al Tai Medical Center",
     "name_ar": null,
@@ -30566,6 +32726,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.277538,
     "lng": 51.501316
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14232376395",
+    "name_en": "Al Ula Medical Center",
+    "name_ar": "مركز العلا الطبي",
+    "kind": "hospital",
+    "context": "Jelaiah",
+    "lat": 25.355152,
+    "lng": 51.479053
   },
   {
     "osm_type": "way",
@@ -30676,6 +32846,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Duhail",
     "lat": 25.346647,
     "lng": 51.464924
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635856726",
+    "name_en": "Alwaab Clinic",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Ain Gardens",
+    "lat": 25.249424,
+    "lng": 51.46481
   },
   {
     "osm_type": "node",
@@ -30919,6 +33099,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4449259990",
+    "name_en": "Dr. Aju Clinic",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Fereej Al Soudan",
+    "lat": 25.267595,
+    "lng": 51.492783
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4828046140",
     "name_en": "Dr. Amjuraan Ara Clinic",
     "name_ar": null,
@@ -30956,6 +33146,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.234646,
     "lng": 51.502087
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4855412023",
+    "name_en": "Dr. Hasan Al-Abdulla Medical center",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Hilal",
+    "lat": 25.258091,
+    "lng": 51.55259
   },
   {
     "osm_type": "way",
@@ -31068,6 +33268,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.486298
   },
   {
+    "osm_type": "node",
+    "osm_id": "4502392292",
+    "name_en": "Fetomaternal Centre",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Hazm Al Markhiya",
+    "lat": 25.33576,
+    "lng": 51.49273
+  },
+  {
     "osm_type": "way",
     "osm_id": "139107770",
     "name_en": "Focus Medical Centre",
@@ -31136,6 +33346,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.293642,
     "lng": 51.500637
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4791810022",
+    "name_en": "Hamed medical",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Tarfa",
+    "lat": 25.378305,
+    "lng": 51.462086
   },
   {
     "osm_type": "way",
@@ -31229,6 +33449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "1037780856",
+    "name_en": "Imara Medical Centre",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Barwa City",
+    "lat": 25.188982,
+    "lng": 51.466568
+  },
+  {
+    "osm_type": "way",
     "osm_id": "491644569",
     "name_en": "Janin Medical Center",
     "name_ar": null,
@@ -31236,6 +33466,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.27326,
     "lng": 51.49128
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6681653186",
+    "name_en": "kayyali medical center",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Fereej Kulaib",
+    "lat": 25.308483,
+    "lng": 51.487423
   },
   {
     "osm_type": "node",
@@ -31408,6 +33648,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.48736
   },
   {
+    "osm_type": "node",
+    "osm_id": "4923584421",
+    "name_en": "ministry of interior, medical service department",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Messila",
+    "lat": 25.306606,
+    "lng": 51.485756
+  },
+  {
     "osm_type": "way",
     "osm_id": "155156306",
     "name_en": "Ministry of Public Health",
@@ -31438,6 +33688,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.39447
   },
   {
+    "osm_type": "node",
+    "osm_id": "6081611785",
+    "name_en": "Naseem Al Rabeeh",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "منطقة العمادي",
+    "lat": 25.264452,
+    "lng": 51.542492
+  },
+  {
     "osm_type": "way",
     "osm_id": "485176748",
     "name_en": "Naseem Al Rabeeh Medical Centre",
@@ -31446,6 +33706,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "منطقة العمادي",
     "lat": 25.26418,
     "lng": 51.54308
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4810824327",
+    "name_en": "Naufar",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Barwa City",
+    "lat": 25.207071,
+    "lng": 51.525364
   },
   {
     "osm_type": "node",
@@ -31519,6 +33789,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4837373348",
+    "name_en": "Pharmacy",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Aziziya",
+    "lat": 25.239597,
+    "lng": 51.430527
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4472473889",
     "name_en": "Physiotherapy Center",
     "name_ar": null,
@@ -31566,6 +33846,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.36969,
     "lng": 51.55023
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10173079817",
+    "name_en": "Protection and Social Rehabilitation",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Aljeriyan I",
+    "lat": 25.307177,
+    "lng": 51.475437
   },
   {
     "osm_type": "node",
@@ -31638,6 +33928,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.473526
   },
   {
+    "osm_type": "way",
+    "osm_id": "488322481",
+    "name_en": "QP Center of Health and Wellness",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "New Aslata",
+    "lat": 25.264215,
+    "lng": 51.518887
+  },
+  {
     "osm_type": "node",
     "osm_id": "5486408223",
     "name_en": "QP Dukhan Medical Hospital",
@@ -31706,6 +34006,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Arumaila",
     "lat": 25.292887,
     "lng": 51.51268
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942518",
+    "name_en": "Sadd hospital children",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Al Sadd",
+    "lat": 25.281239,
+    "lng": 51.50648
   },
   {
     "osm_type": "node",
@@ -31819,6 +34129,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4938864821",
+    "name_en": "The International Physiotherapy Centre",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Hazm Al Markhiya",
+    "lat": 25.335636,
+    "lng": 51.49312
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635857026",
+    "name_en": "The Masters Medical Centre",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Duhail",
+    "lat": 25.375065,
+    "lng": 51.44401
+  },
+  {
+    "osm_type": "node",
     "osm_id": "12872919314",
     "name_en": "The Pearl International Hospital",
     "name_ar": null,
@@ -31856,6 +34186,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Lavander Village (Main Gate)",
     "lat": 25.342274,
     "lng": 51.44937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11879133669",
+    "name_en": "The view hospital",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "LALAoUNIS",
+    "lat": 25.367977,
+    "lng": 51.525925
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11886181269",
+    "name_en": "The View Hospital",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "LALAoUNIS",
+    "lat": 25.36785,
+    "lng": 51.52574
   },
   {
     "osm_type": "way",
@@ -31906,6 +34256,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.288288,
     "lng": 51.539528
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7706804985",
+    "name_en": "Wajba hospital",
+    "name_ar": null,
+    "kind": "hospital",
+    "context": "Muaither",
+    "lat": 25.282818,
+    "lng": 51.402485
   },
   {
     "osm_type": "node",
@@ -32049,6 +34409,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "11207604801",
+    "name_en": "2 makaan",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Manseer",
+    "lat": 25.235271,
+    "lng": 51.380558
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157435901",
+    "name_en": "2010",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Umm Qarn",
+    "lat": 25.568989,
+    "lng": 51.45793
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6840011685",
     "name_en": "2nd",
     "name_ar": null,
@@ -32189,6 +34569,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6487093185",
+    "name_en": "AAA Q Home",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Kulaib",
+    "lat": 25.310127,
+    "lng": 51.495625
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6487024485",
+    "name_en": "AAQ Home",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Kulaib",
+    "lat": 25.310444,
+    "lng": 51.49555
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6839672289",
     "name_en": "aarna",
     "name_ar": null,
@@ -32199,6 +34599,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14335634001",
+    "name_en": "Abraj Suites Hotel",
+    "name_ar": "فندق أجنحة أبراج",
+    "kind": "hotel",
+    "context": "Al Mansoura",
+    "lat": 25.267311,
+    "lng": 51.528267
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5209729621",
+    "name_en": "Abu Adam's House",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.165485,
+    "lng": 51.54824
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7611116387",
     "name_en": "Abu nakhla Medam ki bahan",
     "name_ar": null,
@@ -32206,6 +34626,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Abu Nakhla",
     "lat": 25.18882,
     "lng": 51.377487
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5581332626",
+    "name_en": "Accommodation",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Al Ghanim",
+    "lat": 25.28165,
+    "lng": 51.543056
   },
   {
     "osm_type": "node",
@@ -32229,6 +34659,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635857025",
+    "name_en": "Adonis",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Airport",
+    "lat": 25.249256,
+    "lng": 51.565063
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635249124",
     "name_en": "AF Brandon",
     "name_ar": null,
@@ -32239,6 +34679,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10598451005",
+    "name_en": "Ahmed tijan janko",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.342192,
+    "lng": 51.422146
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4224204190",
     "name_en": "Ain Khaled Accomodation",
     "name_ar": null,
@@ -32246,6 +34696,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barwa City",
     "lat": 25.208279,
     "lng": 51.478394
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8734475617",
+    "name_en": "Ain khalid",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Ain Khaled",
+    "lat": 25.217478,
+    "lng": 51.459133
   },
   {
     "osm_type": "node",
@@ -32306,6 +34766,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.273142,
     "lng": 51.535072
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5633486523",
+    "name_en": "Al Jabor Villas 2",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Airport",
+    "lat": 25.246418,
+    "lng": 51.56316
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5652229222",
+    "name_en": "al liwan residence",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Ibn Dirham",
+    "lat": 25.2729,
+    "lng": 51.534092
   },
   {
     "osm_type": "way",
@@ -32468,6 +34948,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.551193
   },
   {
+    "osm_type": "node",
+    "osm_id": "11979366270",
+    "name_en": "Alkharaitiyat Building Al Nouras",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.387516,
+    "lng": 51.424736
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635305519",
+    "name_en": "Alpha Fire Accommodation",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Mehairja",
+    "lat": 25.268967,
+    "lng": 51.463963
+  },
+  {
     "osm_type": "way",
     "osm_id": "460918603",
     "name_en": "AlRayyan Hotel Doha, Curio Collection by Hilton",
@@ -32498,6 +34998,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.55945
   },
   {
+    "osm_type": "node",
+    "osm_id": "10586359705",
+    "name_en": "Appartement Qatar",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Nasr",
+    "lat": 25.271458,
+    "lng": 51.503822
+  },
+  {
     "osm_type": "way",
     "osm_id": "240367003",
     "name_en": "Asherij Hotel",
@@ -32506,6 +35016,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.282227,
     "lng": 51.508
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8335741718",
+    "name_en": "At home my",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.12125,
+    "lng": 51.55354
   },
   {
     "osm_type": "node",
@@ -32529,6 +35049,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "11141997305",
+    "name_en": "Aziziya Room",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Aziziya",
+    "lat": 25.254599,
+    "lng": 51.44623
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4226484289",
     "name_en": "b pump place",
     "name_ar": null,
@@ -32536,6 +35066,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Madinat Khalifa North",
     "lat": 25.323252,
     "lng": 51.472527
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635846932",
+    "name_en": "B18",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Barwa City",
+    "lat": 25.19111,
+    "lng": 51.468456
   },
   {
     "osm_type": "node",
@@ -32568,6 +35108,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.474464
   },
   {
+    "osm_type": "node",
+    "osm_id": "5377113823",
+    "name_en": "bans",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Madinat Khalifa North",
+    "lat": 25.33168,
+    "lng": 51.465157
+  },
+  {
     "osm_type": "way",
     "osm_id": "694838176",
     "name_en": "Banyan Tree Doha at La Cigale Mushaireb",
@@ -32586,6 +35136,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.267303,
     "lng": 51.497547
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635305321",
+    "name_en": "Barwa Al Baraja",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Barwa City",
+    "lat": 25.164375,
+    "lng": 51.485916
   },
   {
     "osm_type": "node",
@@ -32639,6 +35199,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10548403609",
+    "name_en": "Bro Mike place",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "New Aslata",
+    "lat": 25.265213,
+    "lng": 51.51387
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7611116388",
     "name_en": "Buddi ki badi beti noora",
     "name_ar": null,
@@ -32684,8 +35254,18 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": null,
     "kind": "hotel",
     "context": "Simaisma",
-    "lat": 25.575182,
-    "lng": 51.48616
+    "lat": 25.57517,
+    "lng": 51.486008
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635249120",
+    "name_en": "CEG International",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Nuaija",
+    "lat": 25.257812,
+    "lng": 51.523865
   },
   {
     "osm_type": "node",
@@ -32718,6 +35298,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.519806
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635856725",
+    "name_en": "CFC mission",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Sadd",
+    "lat": 25.276958,
+    "lng": 51.503616
+  },
+  {
     "osm_type": "way",
     "osm_id": "1033916634",
     "name_en": "Cielo Hotel",
@@ -32726,6 +35316,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qetaifan Island South 2",
     "lat": 25.401236,
     "lng": 51.51276
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4965433621",
+    "name_en": "Colombo Restaurant",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Thumama",
+    "lat": 25.212132,
+    "lng": 51.575558
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4497971089",
+    "name_en": "Compound",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Airport",
+    "lat": 25.24823,
+    "lng": 51.554493
   },
   {
     "osm_type": "way",
@@ -32818,6 +35428,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.540127
   },
   {
+    "osm_type": "way",
+    "osm_id": "490133037",
+    "name_en": "Diamond Hotel 2",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.287287,
+    "lng": 51.54764
+  },
+  {
     "osm_type": "node",
     "osm_id": "4813050387",
     "name_en": "Doha Dynasty Hotel",
@@ -32826,6 +35446,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.283596,
     "lng": 51.53761
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4554284591",
+    "name_en": "Doha Dynasty Hotel",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Al Ghanim",
+    "lat": 25.284117,
+    "lng": 51.538055
   },
   {
     "osm_type": "way",
@@ -32846,6 +35476,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.27722,
     "lng": 51.516438
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5238719621",
+    "name_en": "Doha Jaded 110 CapitalOne",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276575,
+    "lng": 51.53458
   },
   {
     "osm_type": "way",
@@ -32909,6 +35549,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10763062905",
+    "name_en": "EGSS Camp",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Abu Nakhla",
+    "lat": 25.217913,
+    "lng": 51.307133
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "9946841817",
+    "name_en": "EliteA/ EliteB qatar airways",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Mushaireb",
+    "lat": 25.28134,
+    "lng": 51.52048
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10168998192",
     "name_en": "Embassy Suites by Hilton Doha Old Town",
     "name_ar": null,
@@ -32926,6 +35586,46 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al-Shahaniya",
     "lat": 25.404526,
     "lng": 51.194782
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6224603195",
+    "name_en": "ezdan 32",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.141157,
+    "lng": 51.562378
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6224619785",
+    "name_en": "ezdan 32",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.142155,
+    "lng": 51.56279
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4809826222",
+    "name_en": "Ezdan 37",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.149914,
+    "lng": 51.554565
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4810024022",
+    "name_en": "Ezdan 39",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.143543,
+    "lng": 51.553375
   },
   {
     "osm_type": "node",
@@ -32966,6 +35666,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qanat Quartier",
     "lat": 25.38884,
     "lng": 51.531467
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4420042390",
+    "name_en": "fasil alokandy flat",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Bin Omran",
+    "lat": 25.304832,
+    "lng": 51.496647
   },
   {
     "osm_type": "node",
@@ -33045,6 +35755,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "kind": "hotel",
     "context": "Fuwayrit",
     "lat": 26.01873,
+    "lng": 51.384045
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1571986218",
+    "name_en": "Fuwairit Kite Beach, Tapestry Collection by Hilton",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fuwayrit",
+    "lat": 26.018715,
     "lng": 51.384045
   },
   {
@@ -33219,6 +35939,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5814673055",
+    "name_en": "HATCO Labor Camp",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al-Shahaniya",
+    "lat": 25.34495,
+    "lng": 51.237503
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5814712753",
+    "name_en": "Hatco Villa",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.172703,
+    "lng": 51.553303
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635852337",
     "name_en": "HEMAYA",
     "name_ar": "HEMAYA",
@@ -33349,6 +36089,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "13608117901",
+    "name_en": "Home",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.34675,
+    "lng": 51.452972
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4232059889",
     "name_en": "home um slal",
     "name_ar": null,
@@ -33409,6 +36159,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4459768890",
+    "name_en": "House",
+    "name_ar": "House",
+    "kind": "hotel",
+    "context": "Ain Khaled",
+    "lat": 25.201845,
+    "lng": 51.452633
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7016950985",
     "name_en": "House No. 5",
     "name_ar": null,
@@ -33416,6 +36176,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.23996,
     "lng": 51.397877
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10273263509",
+    "name_en": "House Prospect",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Nuaija",
+    "lat": 25.237164,
+    "lng": 51.53912
   },
   {
     "osm_type": "node",
@@ -33466,6 +36236,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.267126,
     "lng": 51.507954
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569768689",
+    "name_en": "Ibrahim Qtel house",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278559,
+    "lng": 51.53637
   },
   {
     "osm_type": "node",
@@ -33648,6 +36428,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.571537
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635857919",
+    "name_en": "kuya Ariel",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Ain Khaled",
+    "lat": 25.228304,
+    "lng": 51.46271
+  },
+  {
     "osm_type": "way",
     "osm_id": "150364218",
     "name_en": "La Cigale Hotel",
@@ -33688,6 +36478,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.496456
   },
   {
+    "osm_type": "node",
+    "osm_id": "5609435821",
+    "name_en": "Le rose compound",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Al Ghanim",
+    "lat": 25.277191,
+    "lng": 51.538395
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "9661116405",
+    "name_en": "Le Royal Meridien",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Qetaifan Island South 2",
+    "lat": 25.406147,
+    "lng": 51.51893
+  },
+  {
     "osm_type": "way",
     "osm_id": "491649676",
     "name_en": "Liberty Suites",
@@ -33719,6 +36529,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6757433886",
+    "name_en": "Ma'am Cherry's Place",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Bin Omran",
+    "lat": 25.302244,
+    "lng": 51.493366
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942519",
+    "name_en": "Madam friend",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Manseer",
+    "lat": 25.236702,
+    "lng": 51.421932
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942320",
+    "name_en": "Madam ka naya ghar",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.121254,
+    "lng": 51.55355
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7611116485",
     "name_en": "Madam ki ma ka ghar",
     "name_ar": null,
@@ -33726,6 +36566,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Baaya",
     "lat": 25.257788,
     "lng": 51.42567
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8222269017",
+    "name_en": "Madam ki ma ka ghar wukair",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Wukair",
+    "lat": 25.116463,
+    "lng": 51.541073
   },
   {
     "osm_type": "node",
@@ -33748,6 +36598,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.529068
   },
   {
+    "osm_type": "node",
+    "osm_id": "8116943819",
+    "name_en": "Majra abu nakhla Saudi road",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Abu Nakhla",
+    "lat": 25.166353,
+    "lng": 51.2889
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942319",
+    "name_en": "Majra Qatar maal site",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al-Shahaniya",
+    "lat": 25.3902,
+    "lng": 51.27605
+  },
+  {
     "osm_type": "relation",
     "osm_id": "7570209",
     "name_en": "Mandarin Oriental",
@@ -33756,6 +36626,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.286217,
     "lng": 51.525948
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5652229221",
+    "name_en": "Mansoura 35",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Mansoura",
+    "lat": 25.264194,
+    "lng": 51.52823
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5652229321",
+    "name_en": "Mansoura 4A",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Mansoura",
+    "lat": 25.26628,
+    "lng": 51.53279
   },
   {
     "osm_type": "node",
@@ -33816,6 +36706,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.271154,
     "lng": 51.535828
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14221817301",
+    "name_en": "Marriott Marquis City Center Doha Hotel",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Dafna",
+    "lat": 25.324984,
+    "lng": 51.528122
   },
   {
     "osm_type": "node",
@@ -33979,6 +36879,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4460833092",
+    "name_en": "my house",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Abdul Aziz",
+    "lat": 25.279356,
+    "lng": 51.522087
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4497236490",
     "name_en": "My room",
     "name_ar": "My room",
@@ -33986,6 +36896,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Ain Gardens",
     "lat": 25.24247,
     "lng": 51.45914
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5849571589",
+    "name_en": "MY ROOM",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Rawdat Al Khail",
+    "lat": 25.272766,
+    "lng": 51.52604
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11386854269",
+    "name_en": "My Room Al Khor",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Khor",
+    "lat": 25.677088,
+    "lng": 51.496113
   },
   {
     "osm_type": "node",
@@ -34029,6 +36959,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635305518",
+    "name_en": "New Home Qatar",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Ain Gardens",
+    "lat": 25.238245,
+    "lng": 51.485535
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5754579325",
     "name_en": "New villa gue",
     "name_ar": null,
@@ -34046,6 +36986,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Aslata",
     "lat": 25.260248,
     "lng": 51.503567
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635852329",
+    "name_en": "Nooh new Accommodation",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Airport",
+    "lat": 25.249617,
+    "lng": 51.550587
   },
   {
     "osm_type": "node",
@@ -34083,7 +37033,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "pearl qatar",
     "name_ar": "pearl qatar",
     "kind": "hotel",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.373953,
     "lng": 51.518303
   },
@@ -34106,6 +37056,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Aslata",
     "lat": 25.287191,
     "lng": 51.543686
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7229481885",
+    "name_en": "Premier Inn Doha Airport",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "(Sharg Zone) - Al Khulaifat",
+    "lat": 25.281254,
+    "lng": 51.550552
   },
   {
     "osm_type": "node",
@@ -34146,6 +37106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.281807,
     "lng": 51.531876
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5479463121",
+    "name_en": "QICR Building",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Ibn Dirham",
+    "lat": 25.271175,
+    "lng": 51.530006
   },
   {
     "osm_type": "node",
@@ -34199,6 +37169,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4580854492",
+    "name_en": "ralph house",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Mansoura",
+    "lat": 25.266489,
+    "lng": 51.528393
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6839672186",
     "name_en": "ram daniel",
     "name_ar": null,
@@ -34226,6 +37206,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.280392,
     "lng": 51.53041
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942318",
+    "name_en": "Rameez shopping center",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Nasr",
+    "lat": 25.272198,
+    "lng": 51.508762
   },
   {
     "osm_type": "node",
@@ -34459,6 +37449,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4504049390",
+    "name_en": "Sharwa Hotel",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Waab",
+    "lat": 25.249273,
+    "lng": 51.475033
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8400125517",
+    "name_en": "Shaukat bhai",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Abu Nakhla",
+    "lat": 25.195704,
+    "lng": 51.363235
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6549850185",
+    "name_en": "Shaz Villa",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Manseer",
+    "lat": 25.229937,
+    "lng": 51.43234
+  },
+  {
+    "osm_type": "node",
     "osm_id": "11265410684",
     "name_en": "Shaza Hotel",
     "name_ar": null,
@@ -34516,6 +37536,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Mansoura",
     "lat": 25.266264,
     "lng": 51.532585
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4405623691",
+    "name_en": "Sri Lanka hotel",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Muaither North",
+    "lat": 25.267984,
+    "lng": 51.409264
   },
   {
     "osm_type": "way",
@@ -34606,6 +37636,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Aslata",
     "lat": 25.287477,
     "lng": 51.540165
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6573843186",
+    "name_en": "tha acc",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Thumama",
+    "lat": 25.231024,
+    "lng": 51.552456
   },
   {
     "osm_type": "way",
@@ -34719,6 +37759,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6779024085",
+    "name_en": "Tito Bobot's Accomodation",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Fereej Al Nasr",
+    "lat": 25.275589,
+    "lng": 51.50756
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7005884585",
     "name_en": "TRAC CAMP",
     "name_ar": null,
@@ -34729,6 +37779,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5581332627",
+    "name_en": "TRANSIND ACCOMMODATION",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Old Al Ghanim",
+    "lat": 25.28175,
+    "lng": 51.542797
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6839672185",
     "name_en": "trillo accomodation",
     "name_ar": null,
@@ -34736,6 +37796,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.223059,
     "lng": 51.445686
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4580884890",
+    "name_en": "truth building",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Umm Ghuwailina",
+    "lat": 25.277632,
+    "lng": 51.546837
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635857918",
+    "name_en": "UDC building",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "The Pearl-Qatar",
+    "lat": 25.369528,
+    "lng": 51.55148
   },
   {
     "osm_type": "node",
@@ -34776,6 +37856,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qetaifan Island South 2",
     "lat": 25.397707,
     "lng": 51.51766
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6840065585",
+    "name_en": "villa",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Ain Khaled",
+    "lat": 25.223341,
+    "lng": 51.4457
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6496203385",
+    "name_en": "VILLA 120",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.355997,
+    "lng": 51.441517
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4908988622",
+    "name_en": "Villa 84",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "New Aslata",
+    "lat": 25.262478,
+    "lng": 51.507484
   },
   {
     "osm_type": "node",
@@ -34879,6 +37989,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "7041978286",
+    "name_en": "WALTER’S ACCOMMODATION",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.352425,
+    "lng": 51.427254
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4236703400",
     "name_en": "Warwick hotel",
     "name_ar": null,
@@ -34976,6 +38096,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.291218,
     "lng": 51.497063
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4580706789",
+    "name_en": "Yusuf Ahmad Residence",
+    "name_ar": null,
+    "kind": "hotel",
+    "context": "Al Thumama",
+    "lat": 25.184254,
+    "lng": 51.575657
   },
   {
     "osm_type": "node",
@@ -35288,6 +38418,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.557426
   },
   {
+    "osm_type": "way",
+    "osm_id": "1567579131",
+    "name_en": "جزيرة صياد",
+    "name_ar": null,
+    "kind": "island",
+    "context": null,
+    "lat": 24.554115,
+    "lng": 51.48459
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14276479941",
+    "name_en": "جزيرة صياد",
+    "name_ar": null,
+    "kind": "island",
+    "context": null,
+    "lat": 24.553677,
+    "lng": 51.48538
+  },
+  {
     "osm_type": "node",
     "osm_id": "5932391385",
     "name_en": "1",
@@ -35296,6 +38446,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Airport",
     "lat": 25.2502,
     "lng": 51.56608
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879228",
+    "name_en": "19 nour",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Muaither North",
+    "lat": 25.253525,
+    "lng": 51.40045
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7070994885",
+    "name_en": "A1 Engineering",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Manseer",
+    "lat": 25.19723,
+    "lng": 51.43314
   },
   {
     "osm_type": "node",
@@ -35309,6 +38479,256 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591851922",
+    "name_en": "abdl mohsen",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.244068,
+    "lng": 51.457165
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878928",
+    "name_en": "abdul al alih",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.219675,
+    "lng": 51.469814
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861142",
+    "name_en": "abdul hakim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.225256,
+    "lng": 51.438683
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853327",
+    "name_en": "abdul moneam",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.251879,
+    "lng": 51.461834
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870121",
+    "name_en": "abdulaziz",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.215117,
+    "lng": 51.46805
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878926",
+    "name_en": "abdulaziz",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.244299,
+    "lng": 51.44461
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831356",
+    "name_en": "abdulaziz alansari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.205595,
+    "lng": 51.47792
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853138",
+    "name_en": "abdulaziz alhanoof",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.239801,
+    "lng": 51.47031
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853831",
+    "name_en": "abdulaziz haroon",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25281,
+    "lng": 51.445187
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870124",
+    "name_en": "abdulaziz mahmoud",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240799,
+    "lng": 51.452435
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851621",
+    "name_en": "abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21423,
+    "lng": 51.459404
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831339",
+    "name_en": "abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.244583,
+    "lng": 51.4506
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878942",
+    "name_en": "abdullah abdurahman",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248652,
+    "lng": 51.44799
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831351",
+    "name_en": "abdullah abu hindi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22697,
+    "lng": 51.471096
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832236",
+    "name_en": "abdullah al behary",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.243458,
+    "lng": 51.448635
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851623",
+    "name_en": "abdullah bin turki schol",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.244999,
+    "lng": 51.451797
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831323",
+    "name_en": "abdullah mubarak",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.219559,
+    "lng": 51.45753
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878922",
+    "name_en": "abdullah musa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.208485,
+    "lng": 51.452606
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5262362428",
+    "name_en": "abdulmalik",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.237642,
+    "lng": 51.44741
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851028",
+    "name_en": "abdulrahman",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.222591,
+    "lng": 51.458984
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831331",
+    "name_en": "abdulrahman ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.199339,
+    "lng": 51.456764
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853124",
+    "name_en": "abdulrahman salama",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.278261,
+    "lng": 51.49595
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878935",
+    "name_en": "abdulrakman mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.219967,
+    "lng": 51.464764
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831352",
+    "name_en": "abdurakman omir",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.197853,
+    "lng": 51.455715
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861332",
+    "name_en": "abeer",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.211727,
+    "lng": 51.44612
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4305867494",
     "name_en": "aboualhamed",
     "name_ar": null,
@@ -35316,6 +38736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.22559,
     "lng": 51.384254
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853622",
+    "name_en": "abu abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.243574,
+    "lng": 51.446613
   },
   {
     "osm_type": "node",
@@ -35349,6 +38779,46 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5586503724",
+    "name_en": "adam",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.24199,
+    "lng": 51.45311
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878925",
+    "name_en": "adel",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.27775,
+    "lng": 51.486534
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831345",
+    "name_en": "adel",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.285845,
+    "lng": 51.495815
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831333",
+    "name_en": "adel abu faisal",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.23837,
+    "lng": 51.472095
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5996041085",
     "name_en": "AEB accomodation",
     "name_ar": null,
@@ -35356,6 +38826,226 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.280975,
     "lng": 51.512863
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635857018",
+    "name_en": "af vibin accommodation",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Mansoura",
+    "lat": 25.26659,
+    "lng": 51.53116
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635852321",
+    "name_en": "Af Vincent Accommodation",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Mansoura",
+    "lat": 25.264614,
+    "lng": 51.5298
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851923",
+    "name_en": "afeef",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.250845,
+    "lng": 51.443447
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861130",
+    "name_en": "afeef",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.24617,
+    "lng": 51.455162
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851927",
+    "name_en": "afshi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.258083,
+    "lng": 51.461567
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854324",
+    "name_en": "ahmad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.20781,
+    "lng": 51.47498
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868929",
+    "name_en": "ahmad alasi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22225,
+    "lng": 51.461178
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832233",
+    "name_en": "ahmad alluwari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.242758,
+    "lng": 51.450565
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853145",
+    "name_en": "ahmad essam",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.23631,
+    "lng": 51.44016
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861129",
+    "name_en": "ahmad fox",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24955,
+    "lng": 51.454773
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878525",
+    "name_en": "ahmad hassan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.265461,
+    "lng": 51.48022
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853132",
+    "name_en": "ahmad larm",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.211294,
+    "lng": 51.493584
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853721",
+    "name_en": "ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.217216,
+    "lng": 51.471813
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831338",
+    "name_en": "ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.267231,
+    "lng": 51.488514
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853324",
+    "name_en": "ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.250584,
+    "lng": 51.442856
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868925",
+    "name_en": "ahmed ala",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.278969,
+    "lng": 51.498978
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851022",
+    "name_en": "ahmed almarri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.253105,
+    "lng": 51.441933
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852923",
+    "name_en": "ahmed fazaa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.232779,
+    "lng": 51.452427
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5264837021",
+    "name_en": "ahmed mohamed al hamadi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24369,
+    "lng": 51.447475
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861427",
+    "name_en": "ahmed sugal",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230427,
+    "lng": 51.44646
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878930",
+    "name_en": "aisha",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22426,
+    "lng": 51.46807
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852825",
+    "name_en": "aisha",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.266392,
+    "lng": 51.491344
   },
   {
     "osm_type": "node",
@@ -35399,6 +39089,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5304869427",
+    "name_en": "al ain 3 complex",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230911,
+    "lng": 51.457207
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878521",
+    "name_en": "al ain comp1",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.23746,
+    "lng": 51.463356
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4568188700",
     "name_en": "al amir street",
     "name_ar": null,
@@ -35406,6 +39116,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.272554,
     "lng": 51.491302
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14230771001",
+    "name_en": "Al Areen Tower",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Dafna",
+    "lat": 25.325344,
+    "lng": 51.524525
   },
   {
     "osm_type": "node",
@@ -35436,6 +39156,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.290195,
     "lng": 51.51977
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853329",
+    "name_en": "al dana medical",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.253355,
+    "lng": 51.477726
   },
   {
     "osm_type": "node",
@@ -35609,6 +39339,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591876826",
+    "name_en": "al merqab 6",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.222336,
+    "lng": 51.461487
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304873322",
+    "name_en": "al rayyan bldg",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.289814,
+    "lng": 51.504345
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635858017",
     "name_en": "Al Rayyan Palace",
     "name_ar": null,
@@ -35619,6 +39369,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10748237306",
+    "name_en": "Al reen UNESCO bioreserve",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.97852,
+    "lng": 51.024673
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4252247044",
     "name_en": "Al Saliya",
     "name_ar": null,
@@ -35626,6 +39386,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.24426,
     "lng": 51.37879
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8178575118",
+    "name_en": "Al Thakira Mangroves",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Dhakira",
+    "lat": 25.7421,
+    "lng": 51.557858
   },
   {
     "osm_type": "way",
@@ -35688,6 +39458,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.6173
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591861127",
+    "name_en": "al zour comp",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.276749,
+    "lng": 51.494957
+  },
+  {
     "osm_type": "relation",
     "osm_id": "15005697",
     "name_en": "Al Zubara Fort",
@@ -35728,6 +39508,76 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.55019
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591876827",
+    "name_en": "ali abdulla",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.237558,
+    "lng": 51.46373
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853126",
+    "name_en": "ali al ghanim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.238,
+    "lng": 51.44466
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861124",
+    "name_en": "ali al haidous",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230513,
+    "lng": 51.453766
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861426",
+    "name_en": "ali almari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.209677,
+    "lng": 51.450245
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852222",
+    "name_en": "ali nasser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.197403,
+    "lng": 51.458855
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854330",
+    "name_en": "ali younes",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.285475,
+    "lng": 51.501465
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853836",
+    "name_en": "aljazi alali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230278,
+    "lng": 51.466278
+  },
+  {
     "osm_type": "way",
     "osm_id": "1515262044",
     "name_en": "Aljumaliya Heritage Site1",
@@ -35749,6 +39599,46 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591853325",
+    "name_en": "aman al hamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230892,
+    "lng": 51.45007
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831334",
+    "name_en": "ameen mekki",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.262371,
+    "lng": 51.473827
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853529",
+    "name_en": "amna al naser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.269388,
+    "lng": 51.49852
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854322",
+    "name_en": "andrei dilem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.265741,
+    "lng": 51.47521
+  },
+  {
+    "osm_type": "node",
     "osm_id": "13969005503",
     "name_en": "Angry Birds World Qatar",
     "name_ar": null,
@@ -35756,6 +39646,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Duhail",
     "lat": 25.382364,
     "lng": 51.442818
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853143",
+    "name_en": "anoud alamri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.246191,
+    "lng": 51.445267
   },
   {
     "osm_type": "way",
@@ -35776,6 +39676,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.258463,
     "lng": 51.4888
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5343932021",
+    "name_en": "Aqua Park",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": null,
+    "lat": 24.860773,
+    "lng": 51.514946
   },
   {
     "osm_type": "way",
@@ -35799,6 +39709,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5226853824",
+    "name_en": "asaad abier",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.2661,
+    "lng": 51.45883
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10303050702",
     "name_en": "ASD Globe",
     "name_ar": null,
@@ -35806,6 +39726,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.263462,
     "lng": 51.480915
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861330",
+    "name_en": "ashraf",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.28869,
+    "lng": 51.49614
   },
   {
     "osm_type": "node",
@@ -35838,6 +39768,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.535812
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591879522",
+    "name_en": "audrey ureta",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.227797,
+    "lng": 51.45673
+  },
+  {
     "osm_type": "way",
     "osm_id": "466181478",
     "name_en": "Aviary zoo [Al Khor park]",
@@ -35846,6 +39786,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Khor Camp",
     "lat": 25.650595,
     "lng": 51.42316
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304869424",
+    "name_en": "aysha almalki",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.209175,
+    "lng": 51.47647
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853123",
+    "name_en": "ayyat ayyoub",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.253742,
+    "lng": 51.446648
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876829",
+    "name_en": "azooz alreashily",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Asiri",
+    "lat": 25.259691,
+    "lng": 51.48763
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861340",
+    "name_en": "badar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.224396,
+    "lng": 51.468616
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852421",
+    "name_en": "bader",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.237648,
+    "lng": 51.4578
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286443622",
+    "name_en": "bakhet al naemi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24567,
+    "lng": 51.439205
   },
   {
     "osm_type": "node",
@@ -35888,6 +39888,76 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.41319
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591851624",
+    "name_en": "basma abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.27631,
+    "lng": 51.49547
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304873223",
+    "name_en": "batina, busaina alsulaity",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.250584,
+    "lng": 51.466812
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14396501001",
+    "name_en": "Beautiful beach",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Madinat ash Shamal",
+    "lat": 26.13922,
+    "lng": 51.194576
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14398818701",
+    "name_en": "Beautiful retro car",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Madinat ash Shamal",
+    "lat": 26.141657,
+    "lng": 51.216316
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832234",
+    "name_en": "belal alani",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.283497,
+    "lng": 51.503105
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876824",
+    "name_en": "ben baladad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "New Aslata",
+    "lat": 25.261393,
+    "lng": 51.516895
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852829",
+    "name_en": "ben wild",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240486,
+    "lng": 51.455196
+  },
+  {
     "osm_type": "way",
     "osm_id": "524170024",
     "name_en": "Bin Jelmood House",
@@ -35926,6 +39996,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Salal Muhammad",
     "lat": 25.43135,
     "lng": 51.390377
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4618435590",
+    "name_en": "Bu fessila KM",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Umm Salal Muhammad",
+    "lat": 25.431452,
+    "lng": 51.390144
   },
   {
     "osm_type": "node",
@@ -35989,6 +40069,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591832225",
+    "name_en": "charlie millar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.255293,
+    "lng": 51.462814
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852834",
+    "name_en": "chic lady tailor shop",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.26521,
+    "lng": 51.465626
+  },
+  {
+    "osm_type": "node",
     "osm_id": "1474146067",
     "name_en": "Circusland",
     "name_ar": null,
@@ -35996,6 +40096,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Lekhba",
     "lat": 25.334705,
     "lng": 51.465923
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "769149389",
+    "name_en": "Clock Tower",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Bidda",
+    "lat": 25.290052,
+    "lng": 51.528976
   },
   {
     "osm_type": "node",
@@ -36008,6 +40118,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.618446
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591854329",
+    "name_en": "commercial bank",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.253307,
+    "lng": 51.47767
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4362282089",
+    "name_en": "commercial bank",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.290699,
+    "lng": 51.502476
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4362276090",
+    "name_en": "commercial bank",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Arumaila",
+    "lat": 25.292316,
+    "lng": 51.503857
+  },
+  {
     "osm_type": "way",
     "osm_id": "524170022",
     "name_en": "Company House",
@@ -36016,6 +40156,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Jasra",
     "lat": 25.287245,
     "lng": 51.529163
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304870425",
+    "name_en": "complex 46",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.231297,
+    "lng": 51.457783
   },
   {
     "osm_type": "node",
@@ -36039,6 +40189,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591831327",
+    "name_en": "dana",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.224943,
+    "lng": 51.456554
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879521",
+    "name_en": "dana",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.240583,
+    "lng": 51.43937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861147",
+    "name_en": "dany",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.27634,
+    "lng": 51.493534
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5283918921",
     "name_en": "Darb Al Saai",
     "name_ar": "درب الساعي",
@@ -36046,6 +40226,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.283112,
     "lng": 51.489277
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861430",
+    "name_en": "david andrews",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.214384,
+    "lng": 51.4663
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868933",
+    "name_en": "deema ali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24997,
+    "lng": 51.443222
   },
   {
     "osm_type": "node",
@@ -36129,6 +40329,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10223721417",
+    "name_en": "Dow boat",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Bidda",
+    "lat": 25.293036,
+    "lng": 51.52902
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4316198294",
     "name_en": "dragon mart",
     "name_ar": null,
@@ -36156,6 +40366,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.243364,
     "lng": 51.43401
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572539",
+    "name_en": "duha alashar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25233,
+    "lng": 51.44319
   },
   {
     "osm_type": "node",
@@ -36228,6 +40448,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.527054
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591852925",
+    "name_en": "emmie nagy",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.249174,
+    "lng": 51.45757
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879530",
+    "name_en": "esdan mall",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Gharrafa",
+    "lat": 25.333187,
+    "lng": 51.46152
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879224",
+    "name_en": "eslam",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25436,
+    "lng": 51.453636
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878527",
+    "name_en": "esmail",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.259514,
+    "lng": 51.461983
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371523",
+    "name_en": "Everest Steel works",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Manseer",
+    "lat": 25.200676,
+    "lng": 51.427097
+  },
+  {
     "osm_type": "way",
     "osm_id": "1035288253",
     "name_en": "Ezab Al KHURAIB",
@@ -36269,6 +40539,46 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635856718",
+    "name_en": "Ezerbaijani Beach",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Jassasiya",
+    "lat": 25.975681,
+    "lng": 51.40095
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854327",
+    "name_en": "fahad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Manseer",
+    "lat": 25.223547,
+    "lng": 51.438232
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5586503723",
+    "name_en": "fahad al nasser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.269499,
+    "lng": 51.49899
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831341",
+    "name_en": "fahad alamri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.246796,
+    "lng": 51.445187
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635305320",
     "name_en": "Fahad Bin Ali Palace",
     "name_ar": null,
@@ -36276,6 +40586,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Bidda",
     "lat": 25.288845,
     "lng": 51.52641
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879123",
+    "name_en": "fahed abu",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.229183,
+    "lng": 51.446762
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572541",
+    "name_en": "faisal",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.209389,
+    "lng": 51.489883
   },
   {
     "osm_type": "node",
@@ -36289,6 +40619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591876921",
+    "name_en": "farha",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21477,
+    "lng": 51.47168
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4314722889",
     "name_en": "farm",
     "name_ar": null,
@@ -36296,6 +40636,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Abu Nakhla",
     "lat": 25.170532,
     "lng": 51.289265
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878529",
+    "name_en": "fatima",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.223131,
+    "lng": 51.45869
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870323",
+    "name_en": "fatima",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248787,
+    "lng": 51.445602
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555126",
+    "name_en": "fatima al qahtani",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.253712,
+    "lng": 51.442616
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853835",
+    "name_en": "fatima, mohamad alhamadi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.255089,
+    "lng": 51.453472
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831332",
+    "name_en": "fatma alothman",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.266106,
+    "lng": 51.45974
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878938",
+    "name_en": "fatoom netfa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.221788,
+    "lng": 51.45993
   },
   {
     "osm_type": "node",
@@ -36429,6 +40829,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591879822",
+    "name_en": "ganda,rochelle",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.362024,
+    "lng": 51.42645
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7191001454",
     "name_en": "Gates to the Sea, 2019",
     "name_ar": null,
@@ -36436,6 +40846,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
     "lat": 25.286715,
     "lng": 51.549305
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861334",
+    "name_en": "gelo mark longjas",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.271172,
+    "lng": 51.483994
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853827",
+    "name_en": "george",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.247751,
+    "lng": 51.46001
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853129",
+    "name_en": "ghada alshaikh",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.26564,
+    "lng": 51.475212
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851031",
+    "name_en": "ghanem al ghanem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248316,
+    "lng": 51.44381
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853131",
+    "name_en": "ghanim alali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248863,
+    "lng": 51.442432
   },
   {
     "osm_type": "node",
@@ -36469,6 +40929,76 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5286853521",
+    "name_en": "green village comp",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.266378,
+    "lng": 51.465816
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4368228594",
+    "name_en": "guha check point",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Rawdat Rashed",
+    "lat": 25.167011,
+    "lng": 51.205997
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4368622492",
+    "name_en": "guha first off road point",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Rawdat Rashed",
+    "lat": 25.16788,
+    "lng": 51.20102
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4368120296",
+    "name_en": "guha point",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Rawdat Rashed",
+    "lat": 25.167753,
+    "lng": 51.21565
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7079362785",
+    "name_en": "gulf light",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.192307,
+    "lng": 51.444084
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304869425",
+    "name_en": "hadi jaber",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25278,
+    "lng": 51.456448
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831346",
+    "name_en": "halim eid tareq barakat",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.266424,
+    "lng": 51.46453
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4335099625",
     "name_en": "Halul offshore",
     "name_ar": null,
@@ -36476,6 +41006,46 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.20863,
     "lng": 51.44538
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861337",
+    "name_en": "hamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.233969,
+    "lng": 51.442047
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851034",
+    "name_en": "hamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Manseer",
+    "lat": 25.229948,
+    "lng": 51.433357
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878936",
+    "name_en": "hamad al ahbabi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.253387,
+    "lng": 51.44099
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853122",
+    "name_en": "hamad al mansouri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.204401,
+    "lng": 51.46171
   },
   {
     "osm_type": "node",
@@ -36509,6 +41079,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5304868922",
+    "name_en": "hamda khalifa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22869,
+    "lng": 51.445057
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10772367205",
     "name_en": "hand made aquarium",
     "name_ar": null,
@@ -36516,6 +41096,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Mansoura",
     "lat": 25.265932,
     "lng": 51.52908
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861141",
+    "name_en": "haseeb abduraheem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24792,
+    "lng": 51.453773
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861423",
+    "name_en": "hassan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.226164,
+    "lng": 51.47282
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831353",
+    "name_en": "hassan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.250723,
+    "lng": 51.46704
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851023",
+    "name_en": "hassan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.236168,
+    "lng": 51.457485
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5258660821",
+    "name_en": "hassan almalki",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.251333,
+    "lng": 51.46491
   },
   {
     "osm_type": "node",
@@ -36529,6 +41159,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5365555025",
+    "name_en": "haya al suwidi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.276035,
+    "lng": 51.47871
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870123",
+    "name_en": "hazen",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.25394,
+    "lng": 51.440056
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4856954822",
     "name_en": "Hbk contracting co. Wll",
     "name_ar": "Hbk contracting co. Wll",
@@ -36536,6 +41186,46 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.280323,
     "lng": 51.522415
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861435",
+    "name_en": "heidi olivier",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.280605,
+    "lng": 51.502182
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852826",
+    "name_en": "hind mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.198467,
+    "lng": 51.455303
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304870621",
+    "name_en": "hisham ali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.249512,
+    "lng": 51.457336
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4362266991",
+    "name_en": "hospital mama",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Messila",
+    "lat": 25.307432,
+    "lng": 51.4886
   },
   {
     "osm_type": "way",
@@ -36546,6 +41236,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Salwa",
     "lat": 24.796793,
     "lng": 50.74397
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852821",
+    "name_en": "hussain",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.267939,
+    "lng": 51.474552
   },
   {
     "osm_type": "node",
@@ -36569,6 +41269,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591852832",
+    "name_en": "ibrahim alsulaiti",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.217686,
+    "lng": 51.485725
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572536",
+    "name_en": "ibrahim katami",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.274576,
+    "lng": 51.50036
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7179257765",
     "name_en": "Imam Mohammed Bin Abdul Wahab Mosque Private Entrance",
     "name_ar": null,
@@ -36576,6 +41296,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Lejbailat",
     "lat": 25.318394,
     "lng": 51.509285
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10748237406",
+    "name_en": "Info about masjid that was once here",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.97484,
+    "lng": 51.027092
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10748237506",
+    "name_en": "Info about the southern quarter, and end of the boardwalk",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.973164,
+    "lng": 51.025303
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10748237405",
+    "name_en": "Info on old homes that are buried here",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.97453,
+    "lng": 51.026104
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4929863221",
+    "name_en": "Infotech Trading & Contracting W.L.L",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Thumama",
+    "lat": 25.212362,
+    "lng": 51.576836
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831344",
+    "name_en": "injud",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.214418,
+    "lng": 51.468395
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851024",
+    "name_en": "iqra primary school",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.253214,
+    "lng": 51.43734
   },
   {
     "osm_type": "node",
@@ -36589,6 +41369,86 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5226853832",
+    "name_en": "jaber",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.207687,
+    "lng": 51.45527
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852931",
+    "name_en": "jaber khalifa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21331,
+    "lng": 51.44639
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851033",
+    "name_en": "jad philip",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.289028,
+    "lng": 51.503693
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304870426",
+    "name_en": "jasmina",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.286125,
+    "lng": 51.503757
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876922",
+    "name_en": "jassem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.222557,
+    "lng": 51.47206
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878939",
+    "name_en": "jassem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220028,
+    "lng": 51.46657
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870327",
+    "name_en": "jassim al hamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.288008,
+    "lng": 51.49617
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853830",
+    "name_en": "jassim al suwaidi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.244545,
+    "lng": 51.440456
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4362281789",
     "name_en": "jawasad",
     "name_ar": null,
@@ -36599,6 +41459,66 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591852929",
+    "name_en": "jeanloca",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240635,
+    "lng": 51.461376
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852828",
+    "name_en": "jecka",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.28893,
+    "lng": 51.50526
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853128",
+    "name_en": "jehad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.239702,
+    "lng": 51.453186
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635846930",
+    "name_en": "Jet ski site",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Dhakira",
+    "lat": 25.744585,
+    "lng": 51.559612
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879821",
+    "name_en": "joe",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.27162,
+    "lng": 51.508854
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831322",
+    "name_en": "johar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.223768,
+    "lng": 51.45746
+  },
+  {
+    "osm_type": "node",
     "osm_id": "1362837378",
     "name_en": "Jungle Zone",
     "name_ar": "جنغل زون",
@@ -36606,6 +41526,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Baaya",
     "lat": 25.25579,
     "lng": 51.43687
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876828",
+    "name_en": "junior nursery",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.252981,
+    "lng": 51.4366
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4461355592",
+    "name_en": "Kader",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.395088,
+    "lng": 51.43092
   },
   {
     "osm_type": "node",
@@ -36669,6 +41609,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591853127",
+    "name_en": "kamal ibrahim dr farad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.269402,
+    "lng": 51.471474
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4773763526",
     "name_en": "Katara Cultural Village",
     "name_ar": "الحي الثقافي كتارا",
@@ -36696,6 +41646,116 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Costa Malaz",
     "lat": 25.375574,
     "lng": 51.549725
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831350",
+    "name_en": "khaled",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22807,
+    "lng": 51.48644
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852922",
+    "name_en": "khaled",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.268414,
+    "lng": 51.454514
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870222",
+    "name_en": "khaled al ghanem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24317,
+    "lng": 51.43949
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879221",
+    "name_en": "khaled al kholaifi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.21548,
+    "lng": 51.489666
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555128",
+    "name_en": "khaled al nasser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21775,
+    "lng": 51.481113
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879621",
+    "name_en": "khaled aldousari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.280365,
+    "lng": 51.461903
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861425",
+    "name_en": "khaled zena",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220058,
+    "lng": 51.466957
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852221",
+    "name_en": "khalid almohanadi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24506,
+    "lng": 51.43893
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853524",
+    "name_en": "khalifa ansari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.218733,
+    "lng": 51.473637
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572537",
+    "name_en": "khalifa salem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220806,
+    "lng": 51.45681
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11979366269",
+    "name_en": "Kharaitiyat Building Al Nouras",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.386,
+    "lng": 51.425934
   },
   {
     "osm_type": "node",
@@ -36729,6 +41789,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591861135",
+    "name_en": "laila nour",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.283321,
+    "lng": 51.504242
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4846623227",
     "name_en": "Laluvsko",
     "name_ar": "لالوفسكو",
@@ -36739,6 +41809,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14396501101",
+    "name_en": "Lamantin",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Madinat ash Shamal",
+    "lat": 26.138863,
+    "lng": 51.192715
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853322",
+    "name_en": "lana",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.270258,
+    "lng": 51.469517
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878934",
+    "name_en": "lea",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.243275,
+    "lng": 51.45449
+  },
+  {
+    "osm_type": "node",
     "osm_id": "12928007001",
     "name_en": "Lightning Stairs",
     "name_ar": null,
@@ -36746,6 +41846,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Katara",
     "lat": 25.360907,
     "lng": 51.529293
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853522",
+    "name_en": "lorman dela cuesta",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.199678,
+    "lng": 51.467995
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555130",
+    "name_en": "lotte toft",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.238792,
+    "lng": 51.460022
   },
   {
     "osm_type": "node",
@@ -36789,6 +41909,56 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5226760022",
+    "name_en": "magie abbas",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.228502,
+    "lng": 51.460674
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878933",
+    "name_en": "mahmoud magdy",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.26812,
+    "lng": 51.453926
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5271002227",
+    "name_en": "mahoud",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.28811,
+    "lng": 51.497917
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832223",
+    "name_en": "mahra hussain",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.237722,
+    "lng": 51.471855
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861424",
+    "name_en": "majed darwish",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.241188,
+    "lng": 51.464153
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4314723489",
     "name_en": "mama sister home",
     "name_ar": null,
@@ -36809,6 +41979,56 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591861132",
+    "name_en": "mariam",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.237732,
+    "lng": 51.469616
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861327",
+    "name_en": "mariam abbas",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.269205,
+    "lng": 51.452442
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854328",
+    "name_en": "mariam marri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.217497,
+    "lng": 51.467476
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861336",
+    "name_en": "mark cherfan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.2283,
+    "lng": 51.471405
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870221",
+    "name_en": "maroon",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.287655,
+    "lng": 51.49991
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4773733641",
     "name_en": "Marsa Canal",
     "name_ar": "Marsa Canal",
@@ -36816,6 +42036,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Costa Malaz",
     "lat": 25.373024,
     "lng": 51.54733
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851926",
+    "name_en": "maryam abu rima",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248764,
+    "lng": 51.45416
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876623",
+    "name_en": "mashael alobaidly",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25579,
+    "lng": 51.448826
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8432010117",
+    "name_en": "Mastoora office",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Hilal",
+    "lat": 25.265852,
+    "lng": 51.5548
   },
   {
     "osm_type": "way",
@@ -36838,6 +42088,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.5516
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591831337",
+    "name_en": "mays baydoun",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248968,
+    "lng": 51.456112
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853826",
+    "name_en": "melody qanitnit",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22036,
+    "lng": 51.469284
+  },
+  {
     "osm_type": "way",
     "osm_id": "1281219270",
     "name_en": "Meryal Waterpark",
@@ -36846,6 +42116,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qetaifan Island North",
     "lat": 25.431887,
     "lng": 51.53255
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870321",
+    "name_en": "mia siangio",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.27157,
+    "lng": 51.50037
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861422",
+    "name_en": "michael",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.207672,
+    "lng": 51.445183
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591844325",
+    "name_en": "michael",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.230797,
+    "lng": 51.445877
   },
   {
     "osm_type": "node",
@@ -36878,6 +42178,366 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.552094
   },
   {
+    "osm_type": "node",
+    "osm_id": "10748319805",
+    "name_en": "Ministry of the interior, cyber security",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Wadi Al Sail",
+    "lat": 25.307379,
+    "lng": 51.504196
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851622",
+    "name_en": "moatazim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.25284,
+    "lng": 51.437508
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861329",
+    "name_en": "moath kasem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.229998,
+    "lng": 51.44566
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851921",
+    "name_en": "mohamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220707,
+    "lng": 51.47815
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851925",
+    "name_en": "mohamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25057,
+    "lng": 51.445587
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5262362429",
+    "name_en": "mohamad ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.238958,
+    "lng": 51.46089
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861140",
+    "name_en": "mohamad al ansari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25044,
+    "lng": 51.45651
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851030",
+    "name_en": "mohamad albinai",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.250711,
+    "lng": 51.464703
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852930",
+    "name_en": "mohamad ali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.195637,
+    "lng": 51.45756
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870324",
+    "name_en": "mohamad alnansuri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.251072,
+    "lng": 51.449783
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861138",
+    "name_en": "mohamad ibrahim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240122,
+    "lng": 51.465843
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861131",
+    "name_en": "mohamad jaber",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24713,
+    "lng": 51.45125
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853321",
+    "name_en": "mohamad khalifa alsubaey",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.265854,
+    "lng": 51.455032
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852928",
+    "name_en": "mohamad sulaity",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.269377,
+    "lng": 51.497032
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853829",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248753,
+    "lng": 51.445675
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870125",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.236767,
+    "lng": 51.449642
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286836343",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.247787,
+    "lng": 51.466434
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861323",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.232527,
+    "lng": 51.44048
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5264837121",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24211,
+    "lng": 51.44703
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304870423",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.23418,
+    "lng": 51.45016
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853136",
+    "name_en": "mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.260054,
+    "lng": 51.480576
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878522",
+    "name_en": "mohamed abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.255888,
+    "lng": 51.44588
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853834",
+    "name_en": "mohamed abdulrahman",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.252031,
+    "lng": 51.45506
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832235",
+    "name_en": "mohamed abdurahem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24936,
+    "lng": 51.451218
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852926",
+    "name_en": "mohamed abu amara",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.262125,
+    "lng": 51.469517
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861431",
+    "name_en": "mohamed al dousari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.247362,
+    "lng": 51.43857
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832228",
+    "name_en": "mohamed al jaber",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.223757,
+    "lng": 51.45679
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854321",
+    "name_en": "mohamed al ovaidly",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.249273,
+    "lng": 51.449562
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853134",
+    "name_en": "mohamed al qasmi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240234,
+    "lng": 51.465992
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852822",
+    "name_en": "mohamed al sayed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.239431,
+    "lng": 51.471382
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555127",
+    "name_en": "mohamed ali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.209177,
+    "lng": 51.448513
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878924",
+    "name_en": "mohamed almadeed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248106,
+    "lng": 51.44127
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854323",
+    "name_en": "mohamed dabbor",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.271076,
+    "lng": 51.49195
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851021",
+    "name_en": "mohamed khalid nirabye",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.236412,
+    "lng": 51.43727
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861326",
+    "name_en": "mohamed mustafa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.246817,
+    "lng": 51.450893
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868931",
+    "name_en": "mohammed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21045,
+    "lng": 51.46955
+  },
+  {
     "osm_type": "relation",
     "osm_id": "7570130",
     "name_en": "Mohammed Bin Jassim House",
@@ -36886,6 +42546,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Jasra",
     "lat": 25.286411,
     "lng": 51.529648
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879122",
+    "name_en": "mohammed shehab",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.235727,
+    "lng": 51.439823
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879121",
+    "name_en": "monic",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.255882,
+    "lng": 51.442146
   },
   {
     "osm_type": "node",
@@ -36898,6 +42578,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.525543
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591831348",
+    "name_en": "mostafa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.277061,
+    "lng": 51.494194
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5264836921",
+    "name_en": "moudi comp",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.262693,
+    "lng": 51.46828
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853525",
+    "name_en": "mr ghassan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.24035,
+    "lng": 51.473053
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851029",
+    "name_en": "mr saad khulaife",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.216661,
+    "lng": 51.45637
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853323",
+    "name_en": "mr sarah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.239729,
+    "lng": 51.471256
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861134",
+    "name_en": "ms assel",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22374,
+    "lng": 51.444042
+  },
+  {
     "osm_type": "way",
     "osm_id": "155113669",
     "name_en": "Msheireb Enrichment Centre",
@@ -36906,6 +42646,46 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dafna",
     "lat": 25.316021,
     "lng": 51.531544
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879222",
+    "name_en": "mubarak",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.211329,
+    "lng": 51.484066
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878321",
+    "name_en": "mubarak al mansouri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Baaya",
+    "lat": 25.250183,
+    "lng": 51.430378
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853823",
+    "name_en": "mubarak ibrahim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.228329,
+    "lng": 51.46077
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832230",
+    "name_en": "mubarak mohamed almeri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.240412,
+    "lng": 51.432
   },
   {
     "osm_type": "node",
@@ -36969,6 +42749,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591851026",
+    "name_en": "muzmin",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.244753,
+    "lng": 51.45791
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6109460687",
     "name_en": "my camp",
     "name_ar": null,
@@ -36989,6 +42779,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5125813521",
+    "name_en": "my room",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Wukair",
+    "lat": 25.16481,
+    "lng": 51.534904
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4758309053",
     "name_en": "My room",
     "name_ar": "My room",
@@ -36996,6 +42796,126 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Aljeriyan I",
     "lat": 25.310627,
     "lng": 51.471172
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572538",
+    "name_en": "nabili",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.240952,
+    "lng": 51.434628
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868934",
+    "name_en": "nadia",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.28451,
+    "lng": 51.49847
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853135",
+    "name_en": "nails salon",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.255749,
+    "lng": 51.481525
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854326",
+    "name_en": "najeeb",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21836,
+    "lng": 51.439487
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852932",
+    "name_en": "najwa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.232021,
+    "lng": 51.453743
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852830",
+    "name_en": "nasser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.270643,
+    "lng": 51.48101
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853144",
+    "name_en": "nasser al emadi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.231434,
+    "lng": 51.4519
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832231",
+    "name_en": "nasser al hil",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.222622,
+    "lng": 51.475212
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365572535",
+    "name_en": "nasser al mihshady",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.267874,
+    "lng": 51.4562
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831347",
+    "name_en": "nasser al suwaide",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.2745,
+    "lng": 51.475437
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555027",
+    "name_en": "nasser alnaime",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.246944,
+    "lng": 51.43839
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555129",
+    "name_en": "nasser muftah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.241802,
+    "lng": 51.463566
   },
   {
     "osm_type": "way",
@@ -37008,14 +42928,114 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.5492
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591861133",
+    "name_en": "nidal",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.228647,
+    "lng": 51.467323
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853528",
+    "name_en": "nisran said",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.286287,
+    "lng": 51.500275
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876821",
+    "name_en": "noel",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.254412,
+    "lng": 51.47944
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831340",
+    "name_en": "noor",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.26584,
+    "lng": 51.456123
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14272297032",
+    "name_en": "North Sedra Farm",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Sinan",
+    "lat": 25.97813,
+    "lng": 51.30333
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14398818801",
+    "name_en": "Old Police Station",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Madinat ash Shamal",
+    "lat": 26.14334,
+    "lng": 51.216206
+  },
+  {
     "osm_type": "relation",
     "osm_id": "10669429",
     "name_en": "OliOli Doha Children's Museum",
     "name_ar": null,
     "kind": "landmark",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.361843,
     "lng": 51.524334
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831329",
+    "name_en": "omar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.245468,
+    "lng": 51.445583
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853328",
+    "name_en": "omar al hamady",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.210371,
+    "lng": 51.46958
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555125",
+    "name_en": "omar mohamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.207859,
+    "lng": 51.463894
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853121",
+    "name_en": "omfaris al ahbabi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.250618,
+    "lng": 51.438084
   },
   {
     "osm_type": "way",
@@ -37066,6 +43086,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Jasra",
     "lat": 25.291456,
     "lng": 51.533676
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878923",
+    "name_en": "peter",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.27896,
+    "lng": 51.49834
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "772368595",
+    "name_en": "Piano Stairs",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Qanat Quartier",
+    "lat": 25.376398,
+    "lng": 51.544228
   },
   {
     "osm_type": "way",
@@ -37499,6 +43539,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4397918893",
+    "name_en": "Purple Island",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Purple Island",
+    "lat": 25.686628,
+    "lng": 51.554585
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4333472690",
     "name_en": "PushPull Jn",
     "name_ar": null,
@@ -37506,6 +43556,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Lavander Village (Main Gate)",
     "lat": 25.37972,
     "lng": 51.426907
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5012648521",
+    "name_en": "PushPull Jn 2",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.248247,
+    "lng": 51.445812
   },
   {
     "osm_type": "node",
@@ -37579,6 +43639,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "676681001",
+    "name_en": "Qatar Fertiliser Company",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Qatalum Village",
+    "lat": 24.919859,
+    "lng": 51.566044
+  },
+  {
+    "osm_type": "way",
     "osm_id": "134009013",
     "name_en": "Qatar International Adventures - Inland Sea Camp",
     "name_ar": null,
@@ -37598,6 +43668,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.549335
   },
   {
+    "osm_type": "way",
+    "osm_id": "676681000",
+    "name_en": "Qatar Petroleum - Oil Refinery",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Qatalum Village",
+    "lat": 24.910738,
+    "lng": 51.55897
+  },
+  {
     "osm_type": "relation",
     "osm_id": "13418324",
     "name_en": "Qatar Primary Materials Company",
@@ -37606,6 +43686,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qatalum Village",
     "lat": 24.979973,
     "lng": 51.59131
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5690505228",
+    "name_en": "Qatar Weaponry Museum",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Madinat Khalifa South",
+    "lat": 25.316168,
+    "lng": 51.465572
   },
   {
     "osm_type": "way",
@@ -37648,6 +43738,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.517956
   },
   {
+    "osm_type": "node",
+    "osm_id": "4518652589",
+    "name_en": "Qtec Group",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Abu Nakhla",
+    "lat": 25.169203,
+    "lng": 51.411503
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861136",
+    "name_en": "rachelle",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.266441,
+    "lng": 51.49516
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555026",
+    "name_en": "radhi alsulaity",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.226665,
+    "lng": 51.466938
+  },
+  {
     "osm_type": "way",
     "osm_id": "524170047",
     "name_en": "Radwani house",
@@ -37656,6 +43776,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Jasra",
     "lat": 25.28735,
     "lng": 51.52967
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852827",
+    "name_en": "rami wakileh",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.260954,
+    "lng": 51.458862
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878937",
+    "name_en": "rana al wadani",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.198238,
+    "lng": 51.455906
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870223",
+    "name_en": "rania mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.2781,
+    "lng": 51.500538
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852924",
+    "name_en": "rania wajeeh",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.280064,
+    "lng": 51.501663
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878021",
+    "name_en": "ranya touma",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.268913,
+    "lng": 51.46591
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10226527917",
+    "name_en": "Ras Abu Aboud Stadium",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "(Sharg Zone) - Al Khulaifat",
+    "lat": 25.288874,
+    "lng": 51.56662
   },
   {
     "osm_type": "way",
@@ -37678,6 +43858,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.541683
   },
   {
+    "osm_type": "node",
+    "osm_id": "5365572540",
+    "name_en": "rashed almari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.23826,
+    "lng": 51.4379
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854331",
+    "name_en": "rashid",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.232351,
+    "lng": 51.46531
+  },
+  {
     "osm_type": "way",
     "osm_id": "239185896",
     "name_en": "Red Water Tower",
@@ -37686,6 +43886,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Arumaila",
     "lat": 25.293556,
     "lng": 51.50991
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854325",
+    "name_en": "reem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.219797,
+    "lng": 51.44048
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853141",
+    "name_en": "reem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.218952,
+    "lng": 51.47709
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831354",
+    "name_en": "relly brando",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.284882,
+    "lng": 51.50432
   },
   {
     "osm_type": "node",
@@ -37699,6 +43929,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591861146",
+    "name_en": "revira garden",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Duhail",
+    "lat": 25.348743,
+    "lng": 51.468483
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853621",
+    "name_en": "Rg molines",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.28689,
+    "lng": 51.492832
+  },
+  {
+    "osm_type": "node",
     "osm_id": "7181566374",
     "name_en": "Ronmuralist",
     "name_ar": null,
@@ -37706,6 +43956,66 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Katara",
     "lat": 25.354523,
     "lng": 51.52498
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851025",
+    "name_en": "roqaya ali",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.234257,
+    "lng": 51.438217
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876924",
+    "name_en": "rouda",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.23353,
+    "lng": 51.439945
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10748231206",
+    "name_en": "Ruins of a residence",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.975573,
+    "lng": 51.026966
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10748237505",
+    "name_en": "Ruins of a residence",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Mohammed Heritage Village",
+    "lat": 25.973583,
+    "lng": 51.025764
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861339",
+    "name_en": "saad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.198963,
+    "lng": 51.455685
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876624",
+    "name_en": "saad abdalah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.24678,
+    "lng": 51.451237
   },
   {
     "osm_type": "node",
@@ -37719,6 +44029,116 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591852933",
+    "name_en": "sadriaya 4",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.271244,
+    "lng": 51.468857
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876622",
+    "name_en": "sadriya comp3",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.27134,
+    "lng": 51.46725
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870127",
+    "name_en": "saed al nasser",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.270958,
+    "lng": 51.497547
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852823",
+    "name_en": "saed al sulaity",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22689,
+    "lng": 51.45734
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853137",
+    "name_en": "saeed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.246962,
+    "lng": 51.45181
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591844322",
+    "name_en": "salah abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.241076,
+    "lng": 51.453476
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226870322",
+    "name_en": "saleh",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.23995,
+    "lng": 51.45391
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861335",
+    "name_en": "saleh al marri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.249819,
+    "lng": 51.443283
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861331",
+    "name_en": "salem 1",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.275906,
+    "lng": 51.496933
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868924",
+    "name_en": "salem al kuwar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.2218,
+    "lng": 51.458035
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876923",
+    "name_en": "salim mohamed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22165,
+    "lng": 51.457333
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4356333460",
     "name_en": "saloon",
     "name_ar": null,
@@ -37726,6 +44146,106 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Baaya",
     "lat": 25.250834,
     "lng": 51.414917
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591832238",
+    "name_en": "sama salon",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.252432,
+    "lng": 51.44143
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831330",
+    "name_en": "sami",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.258402,
+    "lng": 51.481
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4438564091",
+    "name_en": "Sana shark trading company",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Mansoura",
+    "lat": 25.263474,
+    "lng": 51.5276
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5262424021",
+    "name_en": "saoud",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.25492,
+    "lng": 51.44383
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876822",
+    "name_en": "saoud alkuwari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220974,
+    "lng": 51.45682
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302593722",
+    "name_en": "sara al natsha",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.27226,
+    "lng": 51.48324
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5258647223",
+    "name_en": "sara alkhulaifi",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.266499,
+    "lng": 51.47904
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879524",
+    "name_en": "sarah abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.228823,
+    "lng": 51.46252
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831343",
+    "name_en": "sarah ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.224302,
+    "lng": 51.478233
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861429",
+    "name_en": "sarah sulaiman",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.263285,
+    "lng": 51.488956
   },
   {
     "osm_type": "node",
@@ -37798,6 +44318,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.478718
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591879526",
+    "name_en": "sergio alves",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.227196,
+    "lng": 51.455135
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591876621",
+    "name_en": "shabab",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.270077,
+    "lng": 51.458176
+  },
+  {
     "osm_type": "relation",
     "osm_id": "17317146",
     "name_en": "Shadows Travelling on the Sea of the Day",
@@ -37806,6 +44346,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Mohammed Heritage Village",
     "lat": 26.020485,
     "lng": 51.055393
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5589739922",
+    "name_en": "shafi almarri",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.238894,
+    "lng": 51.437206
   },
   {
     "osm_type": "node",
@@ -37819,6 +44369,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591853139",
+    "name_en": "shaikha alsulaiti",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.20135,
+    "lng": 51.46214
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861434",
+    "name_en": "shaja",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.259094,
+    "lng": 51.45817
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878022",
+    "name_en": "shaker consultant group",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Bin Mahmoud",
+    "lat": 25.277538,
+    "lng": 51.508575
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4254344813",
     "name_en": "shameem pharm hmc women home",
     "name_ar": null,
@@ -37826,6 +44406,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Madinat Khalifa South",
     "lat": 25.308569,
     "lng": 51.481503
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861428",
+    "name_en": "shayma abdalla",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.252533,
+    "lng": 51.45429
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591854333",
+    "name_en": "sheik turki",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.231415,
+    "lng": 51.453903
   },
   {
     "osm_type": "node",
@@ -37846,6 +44446,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al-Shahaniya",
     "lat": 25.349682,
     "lng": 51.259552
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591878932",
+    "name_en": "sherif",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22568,
+    "lng": 51.479774
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4557537796",
+    "name_en": "Siraj Bhai Site",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Qetaifan Island South 1",
+    "lat": 25.454037,
+    "lng": 51.4554
   },
   {
     "osm_type": "node",
@@ -37886,6 +44506,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qetaifan Island South 1",
     "lat": 25.421967,
     "lng": 51.491173
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635249119",
+    "name_en": "SNC Lavalin- Al Rayyan Village",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Bin Omran",
+    "lat": 25.296606,
+    "lng": 51.488247
   },
   {
     "osm_type": "node",
@@ -37939,6 +44569,66 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5226870122",
+    "name_en": "stanley paul faustino",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Asiri",
+    "lat": 25.265095,
+    "lng": 51.496746
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851924",
+    "name_en": "steven diar",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.25953,
+    "lng": 51.481426
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635856520",
+    "name_en": "STS CAMP",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Khor Camp",
+    "lat": 25.63005,
+    "lng": 51.450916
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868932",
+    "name_en": "sultan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.210367,
+    "lng": 51.46859
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853142",
+    "name_en": "sultan aldousari",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.250727,
+    "lng": 51.462402
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5286853526",
+    "name_en": "suma qassem",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.220793,
+    "lng": 51.46982
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8635305119",
     "name_en": "T23",
     "name_ar": "T23",
@@ -37946,6 +44636,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.369919,
     "lng": 51.54877
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861325",
+    "name_en": "taez khan",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.235353,
+    "lng": 51.44006
   },
   {
     "osm_type": "node",
@@ -37969,6 +44669,46 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635856527",
+    "name_en": "Taleb Paper pressing",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Barwa City",
+    "lat": 25.168076,
+    "lng": 51.456318
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304861333",
+    "name_en": "tamader almana",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.20403,
+    "lng": 51.462395
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831349",
+    "name_en": "tareq",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.270302,
+    "lng": 51.50525
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591844323",
+    "name_en": "tariq",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.21222,
+    "lng": 51.447414
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10706446924",
     "name_en": "Tawazun",
     "name_ar": null,
@@ -37976,6 +44716,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.28532,
     "lng": 51.529385
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852927",
+    "name_en": "teeha althani",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.246801,
+    "lng": 51.458565
   },
   {
     "osm_type": "node",
@@ -38069,6 +44819,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635852335",
+    "name_en": "To beach",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Dhakira",
+    "lat": 25.76582,
+    "lng": 51.535694
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635856724",
+    "name_en": "To Jetski site",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Dhakira",
+    "lat": 25.77215,
+    "lng": 51.546253
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831326",
+    "name_en": "tony",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.267647,
+    "lng": 51.48963
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4315692494",
     "name_en": "Top Printers",
     "name_ar": null,
@@ -38076,6 +44856,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Abu Nakhla",
     "lat": 25.189058,
     "lng": 51.426994
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591879225",
+    "name_en": "truth bldg,265",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.272152,
+    "lng": 51.507347
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591851032",
+    "name_en": "tunc olgun",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Ain Gardens",
+    "lat": 25.240005,
+    "lng": 51.45438
   },
   {
     "osm_type": "node",
@@ -38089,6 +44889,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5304869426",
+    "name_en": "um abdulaziz fatima",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.274664,
+    "lng": 51.481617
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853825",
+    "name_en": "um abdullah",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.204512,
+    "lng": 51.45471
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853130",
+    "name_en": "um khalifa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Mehairja",
+    "lat": 25.269466,
+    "lng": 51.44389
+  },
+  {
+    "osm_type": "node",
     "osm_id": "11871539689",
     "name_en": "Umm Qurayn",
     "name_ar": "ام قرين",
@@ -38096,6 +44926,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": null,
     "lat": 24.419529,
     "lng": 51.11516
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852833",
+    "name_en": "vanessa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.250662,
+    "lng": 51.442535
   },
   {
     "osm_type": "node",
@@ -38126,6 +44966,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Dukhan",
     "lat": 25.4242,
     "lng": 50.78503
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868928",
+    "name_en": "wafa",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Asiri",
+    "lat": 25.262325,
+    "lng": 51.490826
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831335",
+    "name_en": "wahid ibrahim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Nasr",
+    "lat": 25.270325,
+    "lng": 51.498817
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591861126",
+    "name_en": "wajdi buten",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.232391,
+    "lng": 51.46498
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5574129221",
+    "name_en": "walid",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.253622,
+    "lng": 51.456512
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5365555124",
+    "name_en": "wassim",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.257944,
+    "lng": 51.47739
   },
   {
     "osm_type": "node",
@@ -38169,6 +45059,66 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5591831324",
+    "name_en": "yahia ahmed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Waab",
+    "lat": 25.2655,
+    "lng": 51.4724
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302602621",
+    "name_en": "yasmin selant",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.285107,
+    "lng": 51.50427
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591852921",
+    "name_en": "ynna enass mohamad",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.22044,
+    "lng": 51.440926
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591831325",
+    "name_en": "yousef",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.2033,
+    "lng": 51.46602
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5226853828",
+    "name_en": "yousef",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Aziziya",
+    "lat": 25.2345,
+    "lng": 51.437233
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304868923",
+    "name_en": "yousef",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.232428,
+    "lng": 51.464504
+  },
+  {
+    "osm_type": "node",
     "osm_id": "3314485408",
     "name_en": "Yousef Ahmad",
     "name_ar": null,
@@ -38176,6 +45126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Katara",
     "lat": 25.360775,
     "lng": 51.5263
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5304870427",
+    "name_en": "zarina",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Fereej Al Soudan",
+    "lat": 25.269035,
+    "lng": 51.494095
   },
   {
     "osm_type": "way",
@@ -38188,6 +45148,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.355156
   },
   {
+    "osm_type": "node",
+    "osm_id": "5591853133",
+    "name_en": "zayed",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Ain Khaled",
+    "lat": 25.210932,
+    "lng": 51.471237
+  },
+  {
     "osm_type": "way",
     "osm_id": "255562132",
     "name_en": "Zekreet Fort",
@@ -38196,6 +45166,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Zekreet",
     "lat": 25.490095,
     "lng": 50.844578
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5591853140",
+    "name_en": "zenab almuhsin",
+    "name_ar": null,
+    "kind": "landmark",
+    "context": "Al Sadd",
+    "lat": 25.276865,
+    "lng": 51.498848
   },
   {
     "osm_type": "node",
@@ -38568,6 +45548,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.537437
   },
   {
+    "osm_type": "node",
+    "osm_id": "8635846927",
+    "name_en": "Al Mirqab Mall",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Fereej Al Nasr",
+    "lat": 25.27318,
+    "lng": 51.499413
+  },
+  {
     "osm_type": "way",
     "osm_id": "154259072",
     "name_en": "Al Shaheen",
@@ -38608,6 +45598,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.498257
   },
   {
+    "osm_type": "node",
+    "osm_id": "4445367493",
+    "name_en": "Al-Shaeen",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Wadi Al Sail",
+    "lat": 25.3071,
+    "lng": 51.497974
+  },
+  {
     "osm_type": "relation",
     "osm_id": "10664222",
     "name_en": "Alhazm Mall",
@@ -38626,6 +45626,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.271227,
     "lng": 51.528915
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569961591",
+    "name_en": "Asian Town Mall",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Barwa City",
+    "lat": 25.186247,
+    "lng": 51.463085
   },
   {
     "osm_type": "way",
@@ -38718,6 +45728,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.537834
   },
   {
+    "osm_type": "node",
+    "osm_id": "5302371527",
+    "name_en": "DANUBE BUILDING MATERIALS",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Abu Nakhla",
+    "lat": 25.18555,
+    "lng": 51.43157
+  },
+  {
     "osm_type": "way",
     "osm_id": "222088762",
     "name_en": "Dar Al Salam Mall",
@@ -38756,6 +45776,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Duhail",
     "lat": 25.38575,
     "lng": 51.44165
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5961021585",
+    "name_en": "Doha Festival City",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Duhail",
+    "lat": 25.387117,
+    "lng": 51.44131
   },
   {
     "osm_type": "relation",
@@ -38823,7 +45853,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Galeries Lafayette",
     "name_ar": "غاليري لافاييت",
     "kind": "mall",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.361794,
     "lng": 51.523678
   },
@@ -38836,6 +45866,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.37192,
     "lng": 51.55446
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4535457790",
+    "name_en": "Grand HyperMarket",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.395643,
+    "lng": 51.429623
   },
   {
     "osm_type": "way",
@@ -38909,6 +45949,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "323085493",
+    "name_en": "LuLu Department Store",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Barwa City",
+    "lat": 25.196348,
+    "lng": 51.508026
+  },
+  {
+    "osm_type": "way",
     "osm_id": "463697424",
     "name_en": "Mall of Qatar",
     "name_ar": "قطر مول",
@@ -38916,6 +45966,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wajba",
     "lat": 25.32666,
     "lng": 51.349876
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "483074545",
+    "name_en": "Mamoura Complex",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Nuaija",
+    "lat": 25.245718,
+    "lng": 51.530643
   },
   {
     "osm_type": "node",
@@ -38956,6 +46016,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Aljeriyan I",
     "lat": 25.308014,
     "lng": 51.4766
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6487093085",
+    "name_en": "Mykco Office 44980300",
+    "name_ar": null,
+    "kind": "mall",
+    "context": "Aljeriyan I",
+    "lat": 25.307926,
+    "lng": 51.47661
   },
   {
     "osm_type": "way",
@@ -39174,8 +46244,8 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": "المول",
     "kind": "mall",
     "context": "Nuaija",
-    "lat": 25.253033,
-    "lng": 51.537464
+    "lat": 25.252995,
+    "lng": 51.53749
   },
   {
     "osm_type": "way",
@@ -39418,6 +46488,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.49929
   },
   {
+    "osm_type": "way",
+    "osm_id": "299542421",
+    "name_en": "Al Alawi Tower",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Dafna",
+    "lat": 25.32936,
+    "lng": 51.525475
+  },
+  {
     "osm_type": "node",
     "osm_id": "4837475771",
     "name_en": "Al Asheera",
@@ -39549,6 +46629,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544791",
+    "name_en": "Al Hali Gents Tailor",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276829,
+    "lng": 51.535378
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835565770",
     "name_en": "Al Hashmiya Car Upholstery",
     "name_ar": null,
@@ -39646,6 +46736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.26739,
     "lng": 51.486347
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5100005924",
+    "name_en": "Al Kaun Telecom",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27516,
+    "lng": 51.52886
   },
   {
     "osm_type": "way",
@@ -39929,6 +47029,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6332891485",
+    "name_en": "Al Rayyan Traffic Investigation",
+    "name_ar": null,
+    "kind": "office",
+    "context": "New Al Rayyan",
+    "lat": 25.3009,
+    "lng": 51.435642
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4820548852",
     "name_en": "Al Sa-eed Services",
     "name_ar": null,
@@ -40016,6 +47126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.257698,
     "lng": 51.501236
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5084236522",
+    "name_en": "Al Shaya head office",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Nuaija",
+    "lat": 25.237242,
+    "lng": 51.524258
   },
   {
     "osm_type": "node",
@@ -40116,6 +47236,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.327406,
     "lng": 51.4603
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445412491",
+    "name_en": "Al-Dosari",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Wadi Al Sail",
+    "lat": 25.306396,
+    "lng": 51.498222
   },
   {
     "osm_type": "node",
@@ -40246,6 +47376,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Wadi Al Sail",
     "lat": 25.30347,
     "lng": 51.49937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635891823",
+    "name_en": "Alpha Fire Services WLL",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Rawdat Al Khail",
+    "lat": 25.270864,
+    "lng": 51.518196
   },
   {
     "osm_type": "node",
@@ -40438,6 +47578,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.528946
   },
   {
+    "osm_type": "way",
+    "osm_id": "770656023",
+    "name_en": "Aspire Zone HQ",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Baaya",
+    "lat": 25.26375,
+    "lng": 51.441345
+  },
+  {
     "osm_type": "node",
     "osm_id": "4827834557",
     "name_en": "AST Digital Print Center",
@@ -40476,6 +47626,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.274353,
     "lng": 51.414276
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4450400393",
+    "name_en": "Bahrain Tailors",
+    "name_ar": null,
+    "kind": "office",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.283026,
+    "lng": 51.547516
   },
   {
     "osm_type": "node",
@@ -40758,6 +47918,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.53986
   },
   {
+    "osm_type": "node",
+    "osm_id": "6127067202",
+    "name_en": "CEID",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ain Khaled",
+    "lat": 25.212265,
+    "lng": 51.44533
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11141997105",
+    "name_en": "Central Plant 1",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Old Al Rayyan",
+    "lat": 25.316008,
+    "lng": 51.441463
+  },
+  {
     "osm_type": "way",
     "osm_id": "1000516324",
     "name_en": "Centralised Customs Facility",
@@ -40978,6 +48158,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.528217
   },
   {
+    "osm_type": "relation",
+    "osm_id": "13953051",
+    "name_en": "Cyber Crime Investigation Centre",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Duhail",
+    "lat": 25.354734,
+    "lng": 51.458622
+  },
+  {
     "osm_type": "way",
     "osm_id": "488294342",
     "name_en": "Damac",
@@ -41006,6 +48196,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.287554,
     "lng": 51.540054
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5912940585",
+    "name_en": "Dar Al Salamah Training Center",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Umm Ghuwailina",
+    "lat": 25.272297,
+    "lng": 51.548157
   },
   {
     "osm_type": "node",
@@ -41069,6 +48269,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "321067859",
+    "name_en": "Department of Criminal Evidence & Information",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Manseer",
+    "lat": 25.218956,
+    "lng": 51.409
+  },
+  {
+    "osm_type": "way",
     "osm_id": "491202490",
     "name_en": "Dlala Holding",
     "name_ar": null,
@@ -41106,6 +48316,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Tarfa",
     "lat": 25.386023,
     "lng": 51.45201
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635846924",
+    "name_en": "Doha Fulm Institute",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Jelaiah",
+    "lat": 25.359648,
+    "lng": 51.498474
   },
   {
     "osm_type": "way",
@@ -41176,6 +48396,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Jelaiah",
     "lat": 25.354631,
     "lng": 51.49776
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371525",
+    "name_en": "DOPET",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Manseer",
+    "lat": 25.192513,
+    "lng": 51.43532
   },
   {
     "osm_type": "way",
@@ -41629,6 +48859,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "11141995306",
+    "name_en": "EMCO Camp 1",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Purple Island",
+    "lat": 25.718409,
+    "lng": 51.502037
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11141997205",
+    "name_en": "EMCO QF Laydown",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Education City",
+    "lat": 25.32622,
+    "lng": 51.41997
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4806019594",
     "name_en": "Empire",
     "name_ar": null,
@@ -41646,6 +48896,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.255272,
     "lng": 51.48649
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14383195660",
+    "name_en": "Epta Dimensions",
+    "name_ar": "إبتا دايمنشنز",
+    "kind": "office",
+    "context": "Abraj Quartier",
+    "lat": 25.386478,
+    "lng": 51.521927
   },
   {
     "osm_type": "node",
@@ -41898,6 +49158,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.49899
   },
   {
+    "osm_type": "relation",
+    "osm_id": "13953052",
+    "name_en": "General Directorate of Information Systems",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Duhail",
+    "lat": 25.35563,
+    "lng": 51.455425
+  },
+  {
     "osm_type": "way",
     "osm_id": "379040793",
     "name_en": "General Directorate of Passports",
@@ -41979,6 +49249,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4535270399",
+    "name_en": "Government service complex",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Education City",
+    "lat": 25.302145,
+    "lng": 51.43594
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8085881933",
     "name_en": "Greenland International Enterprises",
     "name_ar": "شركة جرينلاند الدولية",
@@ -41996,6 +49276,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Onaiza",
     "lat": 25.318941,
     "lng": 51.520824
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5197759722",
+    "name_en": "GS Co.",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Ain Gardens",
+    "lat": 25.241316,
+    "lng": 51.456905
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5866205087",
+    "name_en": "GSIC-JV OFFICE",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Khor",
+    "lat": 25.657444,
+    "lng": 51.48236
   },
   {
     "osm_type": "node",
@@ -42229,6 +49529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6050360585",
+    "name_en": "IEG company labour camp",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Barwa City",
+    "lat": 25.169838,
+    "lng": 51.46534
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835227866",
     "name_en": "Image",
     "name_ar": null,
@@ -42236,6 +49546,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.281696,
     "lng": 51.52852
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5405379223",
+    "name_en": "IMAR",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Soudan",
+    "lat": 25.273876,
+    "lng": 51.490124
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5352402021",
+    "name_en": "Immigration services industrial",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ain Khaled",
+    "lat": 25.212751,
+    "lng": 51.445652
   },
   {
     "osm_type": "node",
@@ -42336,6 +49666,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Doha Al Jadeeda",
     "lat": 25.274504,
     "lng": 51.53236
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5607375322",
+    "name_en": "International Project Development Company WLL",
+    "name_ar": null,
+    "kind": "office",
+    "context": "منطقة العمادي",
+    "lat": 25.26569,
+    "lng": 51.549553
   },
   {
     "osm_type": "node",
@@ -42578,6 +49918,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.420372
   },
   {
+    "osm_type": "node",
+    "osm_id": "5126392522",
+    "name_en": "Kyrgyz Embassy in Qatar",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Lejbailat",
+    "lat": 25.321075,
+    "lng": 51.502777
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4436016096",
+    "name_en": "Labour Department",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Rawdat Al Khail",
+    "lat": 25.267288,
+    "lng": 51.515865
+  },
+  {
     "osm_type": "way",
     "osm_id": "489605093",
     "name_en": "Landmasters",
@@ -42596,6 +49956,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "منطقة العمادي",
     "lat": 25.262548,
     "lng": 51.539642
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5172542321",
+    "name_en": "Lashaali Lathe Workshop",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Manseer",
+    "lat": 25.219418,
+    "lng": 51.43331
   },
   {
     "osm_type": "node",
@@ -42686,6 +50056,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.237593,
     "lng": 51.535892
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371526",
+    "name_en": "LOTUS TRADING",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Manseer",
+    "lat": 25.226,
+    "lng": 51.434902
   },
   {
     "osm_type": "node",
@@ -43018,6 +50398,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.50348
   },
   {
+    "osm_type": "node",
+    "osm_id": "4447657791",
+    "name_en": "Ministry of Interior",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Wadi Al Sail",
+    "lat": 25.30581,
+    "lng": 51.505527
+  },
+  {
     "osm_type": "way",
     "osm_id": "246235333",
     "name_en": "Ministry of Interior - Mesaimeer Office",
@@ -43086,6 +50476,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.290268,
     "lng": 51.54015
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "312365035",
+    "name_en": "Ministry of Municipality - Planning Affairs",
+    "name_ar": null,
+    "kind": "office",
+    "context": "West Bay",
+    "lat": 25.325996,
+    "lng": 51.53406
   },
   {
     "osm_type": "way",
@@ -43259,6 +50659,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545197",
+    "name_en": "Mumtaz Tailor",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Old Al Ghanim",
+    "lat": 25.276384,
+    "lng": 51.537506
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5364301021",
     "name_en": "Muntazah Commercial Complex",
     "name_ar": null,
@@ -43349,6 +50759,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "way",
+    "osm_id": "875588229",
+    "name_en": "National Command Centre",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Duhail",
+    "lat": 25.354267,
+    "lng": 51.455944
+  },
+  {
+    "osm_type": "way",
     "osm_id": "488491778",
     "name_en": "National Education Centre",
     "name_ar": null,
@@ -43399,6 +50819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6056108694",
+    "name_en": "Neolight Computer Services W.L.L",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Soudan",
+    "lat": 25.275898,
+    "lng": 51.490505
+  },
+  {
+    "osm_type": "node",
     "osm_id": "12174355714",
     "name_en": "Nextcare",
     "name_ar": null,
@@ -43406,6 +50836,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Ghuwailina",
     "lat": 25.272543,
     "lng": 51.544937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5172537421",
+    "name_en": "Nexus Group",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ain Khaled",
+    "lat": 25.21014,
+    "lng": 51.439495
   },
   {
     "osm_type": "node",
@@ -43446,6 +50886,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Onaiza",
     "lat": 25.318596,
     "lng": 51.52367
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5325564125",
+    "name_en": "Omni Collection (fabric,leather, wallpaper)",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Waab",
+    "lat": 25.251642,
+    "lng": 51.477547
   },
   {
     "osm_type": "node",
@@ -43546,6 +50996,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Aslata",
     "lat": 25.262388,
     "lng": 51.504253
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396221",
+    "name_en": "OWWA Philippines",
+    "name_ar": null,
+    "kind": "office",
+    "context": "West Bay",
+    "lat": 25.324057,
+    "lng": 51.536175
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544792",
+    "name_en": "Pashawer Gents Tailor",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276537,
+    "lng": 51.534927
   },
   {
     "osm_type": "way",
@@ -43746,6 +51216,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.327225,
     "lng": 51.461567
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7694451186",
+    "name_en": "Qatar airways office",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Hilal",
+    "lat": 25.26615,
+    "lng": 51.554516
   },
   {
     "osm_type": "way",
@@ -43949,6 +51429,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5175572522",
+    "name_en": "Qatar Lubricants Company",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Nuaija",
+    "lat": 25.23728,
+    "lng": 51.49968
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10596203065",
     "name_en": "Qatar Maid Service",
     "name_ar": null,
@@ -44129,6 +51619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14332447001",
+    "name_en": "QSS New Camp Al khor",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Purple Island",
+    "lat": 25.715055,
+    "lng": 51.50225
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5172495721",
     "name_en": "Quality Engineering Services shop2",
     "name_ar": null,
@@ -44136,6 +51636,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.190145,
     "lng": 51.439804
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4476216189",
+    "name_en": "Raf charity center",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Duhail",
+    "lat": 25.347345,
+    "lng": 51.468346
   },
   {
     "osm_type": "way",
@@ -44146,6 +51656,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.283802,
     "lng": 51.51556
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4566235291",
+    "name_en": "Rasgas Company Ltd",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ras Laffan",
+    "lat": 25.89602,
+    "lng": 51.536243
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4580706689",
+    "name_en": "Rasgas plant access gate",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ras Laffan",
+    "lat": 25.891922,
+    "lng": 51.534737
   },
   {
     "osm_type": "node",
@@ -44326,6 +51856,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Hilal",
     "lat": 25.258526,
     "lng": 51.551304
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4653217589",
+    "name_en": "SEC Office",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Tarfa",
+    "lat": 25.367996,
+    "lng": 51.499775
   },
   {
     "osm_type": "node",
@@ -44889,6 +52429,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14332447102",
+    "name_en": "TR Area 19 Office",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ras Laffan",
+    "lat": 25.901348,
+    "lng": 51.590015
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14332447101",
+    "name_en": "TR Area 19 Office",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Ras Laffan",
+    "lat": 25.901375,
+    "lng": 51.590008
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14366080801",
+    "name_en": "TR Como New Camp",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Jassasiya",
+    "lat": 25.941767,
+    "lng": 51.478767
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833066064",
     "name_en": "TRaders Trading & Contracting",
     "name_ar": null,
@@ -44896,6 +52466,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.281044,
     "lng": 51.411972
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "875588232",
+    "name_en": "Traffic Control Centre",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.35319,
+    "lng": 51.455868
   },
   {
     "osm_type": "node",
@@ -44906,6 +52486,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Khulaifat",
     "lat": 25.283361,
     "lng": 51.55944
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5342739022",
+    "name_en": "TRIOS advertising",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Thumama",
+    "lat": 25.21189,
+    "lng": 51.577312
   },
   {
     "osm_type": "node",
@@ -44978,6 +52568,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.480373
   },
   {
+    "osm_type": "node",
+    "osm_id": "5175572521",
+    "name_en": "United Driving School",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Ain Gardens",
+    "lat": 25.245426,
+    "lng": 51.471947
+  },
+  {
     "osm_type": "way",
     "osm_id": "490606529",
     "name_en": "United Manpower",
@@ -45019,6 +52619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14390111458",
+    "name_en": "Urban Services",
+    "name_ar": null,
+    "kind": "office",
+    "context": "The Pearl-Qatar",
+    "lat": 25.368649,
+    "lng": 51.553753
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833468122",
     "name_en": "V-Kool",
     "name_ar": null,
@@ -45056,6 +52666,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Najma",
     "lat": 25.269403,
     "lng": 51.546658
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5799944158",
+    "name_en": "Vodafone Office Store",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Fereej Al Manseer",
+    "lat": 25.193306,
+    "lng": 51.432747
   },
   {
     "osm_type": "node",
@@ -45136,6 +52756,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.237362,
     "lng": 51.49959
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453398493",
+    "name_en": "Zarka Al-Imama Tailors",
+    "name_ar": null,
+    "kind": "office",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277393,
+    "lng": 51.53141
   },
   {
     "osm_type": "node",
@@ -45705,7 +53335,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "kind": "park",
     "context": "Mina District",
     "lat": 25.2993,
-    "lng": 51.551327
+    "lng": 51.55134
   },
   {
     "osm_type": "way",
@@ -45878,6 +53508,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.54684
   },
   {
+    "osm_type": "node",
+    "osm_id": "8432005618",
+    "name_en": "Sealine Beach",
+    "name_ar": null,
+    "kind": "park",
+    "context": null,
+    "lat": 24.847197,
+    "lng": 51.50865
+  },
+  {
     "osm_type": "way",
     "osm_id": "323157026",
     "name_en": "Secondary Park",
@@ -45916,6 +53556,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Omran",
     "lat": 25.30732,
     "lng": 51.490467
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1118110158",
+    "name_en": "Umm Al Seneem Park",
+    "name_ar": null,
+    "kind": "park",
+    "context": "Ain Khaled",
+    "lat": 25.208717,
+    "lng": 51.459232
   },
   {
     "osm_type": "way",
@@ -45969,6 +53619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4464653794",
+    "name_en": "3G World",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.2852,
+    "lng": 51.5371
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837221982",
     "name_en": "4 Colour",
     "name_ar": null,
@@ -46018,6 +53678,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.449066
   },
   {
+    "osm_type": "node",
+    "osm_id": "14419212201",
+    "name_en": "6808",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Tarfa",
+    "lat": 25.37263,
+    "lng": 51.478966
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157499201",
+    "name_en": "7065",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.574856,
+    "lng": 51.478024
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14419394501",
+    "name_en": "7071",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Tarfa",
+    "lat": 25.394627,
+    "lng": 51.45862
+  },
+  {
     "osm_type": "way",
     "osm_id": "1311566688",
     "name_en": "974 Bikers",
@@ -46056,6 +53746,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.279528,
     "lng": 51.536865
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5450147721",
+    "name_en": "AAES store",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.184875,
+    "lng": 51.455467
   },
   {
     "osm_type": "node",
@@ -46549,6 +54249,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371547",
+    "name_en": "Acting Decoration & Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.18445,
+    "lng": 51.427826
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4804074134",
     "name_en": "Action",
     "name_ar": null,
@@ -46589,6 +54299,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544789",
+    "name_en": "Adel Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27523,
+    "lng": 51.53444
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842706337",
     "name_en": "Adidas Outlet",
     "name_ar": null,
@@ -46596,6 +54316,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.271532,
     "lng": 51.508266
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5759985823",
+    "name_en": "ADIDEAAA",
+    "name_ar": null,
+    "kind": "shop",
+    "context": null,
+    "lat": 24.435629,
+    "lng": 51.12752
   },
   {
     "osm_type": "node",
@@ -46619,6 +54349,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4361866598",
+    "name_en": "Advanced Fluid power wll",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.211699,
+    "lng": 51.574192
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4806019542",
     "name_en": "Adventure Rooms",
     "name_ar": null,
@@ -46639,6 +54379,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453498493",
+    "name_en": "Aeen Hair Cutting",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277727,
+    "lng": 51.53295
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833567478",
     "name_en": "AFAQ Marble & Granite Co.",
     "name_ar": null,
@@ -46656,6 +54406,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.23164,
     "lng": 51.42877
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11486772170",
+    "name_en": "Ahan Motorcycle Garage",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Bin Mahmoud",
+    "lat": 25.288069,
+    "lng": 51.513912
   },
   {
     "osm_type": "node",
@@ -46879,6 +54639,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544189",
+    "name_en": "Ahmood Gents Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277893,
+    "lng": 51.53292
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4827342184",
     "name_en": "Aiarefi Gold & Jewejery",
     "name_ar": null,
@@ -46896,6 +54666,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mina District",
     "lat": 25.298147,
     "lng": 51.551483
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4709976690",
+    "name_en": "Air India & Air India Express Office",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Rawdat Al Khail",
+    "lat": 25.269884,
+    "lng": 51.517155
   },
   {
     "osm_type": "node",
@@ -47009,6 +54789,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5070763823",
+    "name_en": "Ajnadeen Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.573776,
+    "lng": 51.483532
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818788257",
     "name_en": "Ajnadin Spa & Beauty Centre",
     "name_ar": null,
@@ -47116,6 +54906,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.232645,
     "lng": 51.436543
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5354211421",
+    "name_en": "Al AALIFA building materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.208025,
+    "lng": 51.430195
   },
   {
     "osm_type": "node",
@@ -47289,6 +55089,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544191",
+    "name_en": "Al Ahbabi Ladies and Gents Clothes",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275637,
+    "lng": 51.534428
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4825763499",
     "name_en": "Al Ahees Communication",
     "name_ar": null,
@@ -47439,6 +55249,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "11757911169",
+    "name_en": "Al Aman Mini Mart",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Abdul Aziz",
+    "lat": 25.279768,
+    "lng": 51.52674
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818548664",
     "name_en": "Al Amana Decor",
     "name_ar": null,
@@ -47466,6 +55286,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.27838,
     "lng": 51.542564
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5325330023",
+    "name_en": "Al Amara Carpentry decoration",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.207844,
+    "lng": 51.432224
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544689",
+    "name_en": "Al Ameer Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276031,
+    "lng": 51.53329
   },
   {
     "osm_type": "node",
@@ -47729,6 +55569,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4557536696",
+    "name_en": "Al Anter Saloon Muaither",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Muaither",
+    "lat": 25.279358,
+    "lng": 51.409294
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4557563489",
+    "name_en": "Al Anter Saloon New Rayyan",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "New Al Rayyan",
+    "lat": 25.296692,
+    "lng": 51.420643
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833097426",
     "name_en": "Al Aqsa Abayat",
     "name_ar": null,
@@ -47736,6 +55596,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.276764,
     "lng": 51.414005
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4441604589",
+    "name_en": "Al Aqsa Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Bin Omran",
+    "lat": 25.298893,
+    "lng": 51.499058
   },
   {
     "osm_type": "node",
@@ -47906,6 +55776,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.277838,
     "lng": 51.54307
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4569439800",
+    "name_en": "Al Athiyya New Market",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.193216,
+    "lng": 51.43262
   },
   {
     "osm_type": "node",
@@ -48309,6 +56189,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371537",
+    "name_en": "Al Bushri(tiles & sanitary)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.190252,
+    "lng": 51.440243
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842200536",
     "name_en": "Al Busthan",
     "name_ar": null,
@@ -48406,6 +56296,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.290028,
     "lng": 51.420162
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371540",
+    "name_en": "Al darwish Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.20107,
+    "lng": 51.437366
   },
   {
     "osm_type": "node",
@@ -48716,6 +56616,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.275135,
     "lng": 51.52487
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453498494",
+    "name_en": "Al Fahia Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277205,
+    "lng": 51.533108
   },
   {
     "osm_type": "node",
@@ -49116,6 +57026,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.326544,
     "lng": 51.461514
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "9653745025",
+    "name_en": "Al Ghariya Cycling",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abraj Quartier",
+    "lat": 25.386648,
+    "lng": 51.527367
   },
   {
     "osm_type": "node",
@@ -49529,6 +57449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453493591",
+    "name_en": "Al Ibtehal Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275728,
+    "lng": 51.533134
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4816595963",
     "name_en": "Al Ikhlas Food Stuff",
     "name_ar": null,
@@ -49889,6 +57819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5450147821",
+    "name_en": "Al jazeera turning lathe",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.214968,
+    "lng": 51.432545
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4825764532",
     "name_en": "Al Jazhrah",
     "name_ar": null,
@@ -50108,6 +58048,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.41175
   },
   {
+    "osm_type": "node",
+    "osm_id": "4447005289",
+    "name_en": "Al Khairath Catering",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276957,
+    "lng": 51.53433
+  },
+  {
     "osm_type": "way",
     "osm_id": "491211408",
     "name_en": "Al Khaja Furniture",
@@ -50126,6 +58076,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.23805,
     "lng": 51.434025
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447657994",
+    "name_en": "Al Khaleeji Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277376,
+    "lng": 51.535416
   },
   {
     "osm_type": "node",
@@ -50196,6 +58156,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Umm Ghuwailina",
     "lat": 25.275442,
     "lng": 51.54679
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4435504090",
+    "name_en": "al khor beach",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Purple Island",
+    "lat": 25.717598,
+    "lng": 51.593445
   },
   {
     "osm_type": "node",
@@ -50316,6 +58286,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.279165,
     "lng": 51.541653
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453028290",
+    "name_en": "Al Madadd",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.283007,
+    "lng": 51.547424
   },
   {
     "osm_type": "way",
@@ -50839,6 +58819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4655296189",
+    "name_en": "Al Masa Beauty Centre",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Hilal",
+    "lat": 25.253057,
+    "lng": 51.54566
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837111080",
     "name_en": "Al Mashair Electrical Sanitary Materials",
     "name_ar": null,
@@ -50926,6 +58916,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Thumama",
     "lat": 25.238705,
     "lng": 51.563145
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4623071592",
+    "name_en": "al meera",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Baaya",
+    "lat": 25.245392,
+    "lng": 51.4294
   },
   {
     "osm_type": "node",
@@ -51106,6 +59106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Unaiza",
     "lat": 25.331583,
     "lng": 51.511387
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4557537892",
+    "name_en": "Al Meera",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Muaither",
+    "lat": 25.275448,
+    "lng": 51.407978
   },
   {
     "osm_type": "way",
@@ -51799,6 +59809,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302399323",
+    "name_en": "Al Nasri Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.190737,
+    "lng": 51.444557
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833535344",
     "name_en": "Al Nasser Cars Co.",
     "name_ar": null,
@@ -51976,6 +59996,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.22933,
     "lng": 51.436428
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4450400394",
+    "name_en": "Al Qahtani Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.284346,
+    "lng": 51.54729
   },
   {
     "osm_type": "node",
@@ -52186,6 +60216,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.328318,
     "lng": 51.454872
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544590",
+    "name_en": "Al Rafa Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27556,
+    "lng": 51.533157
   },
   {
     "osm_type": "node",
@@ -52719,6 +60759,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302399322",
+    "name_en": "Al riyadh (repairing hyraulic hoses)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.17891,
+    "lng": 51.460873
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823877853",
     "name_en": "Al Riyadh Laundry",
     "name_ar": null,
@@ -53059,6 +61109,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5325341821",
+    "name_en": "Al Salameh Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.207502,
+    "lng": 51.431698
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835485033",
     "name_en": "Al Saleem",
     "name_ar": null,
@@ -53076,6 +61136,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.269318,
     "lng": 51.534832
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6544395992",
+    "name_en": "Al Saleh ( Electric Materials & Electric Contracting",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212381,
+    "lng": 51.57694
   },
   {
     "osm_type": "node",
@@ -53349,6 +61419,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453498496",
+    "name_en": "Al Shalawi Jewellery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285755,
+    "lng": 51.53689
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835441400",
     "name_en": "Al Sham",
     "name_ar": null,
@@ -53426,6 +61506,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.328247,
     "lng": 51.455288
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5318468221",
+    "name_en": "al sharah tents",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Ain Gardens",
+    "lat": 25.238665,
+    "lng": 51.453274
   },
   {
     "osm_type": "node",
@@ -53639,6 +61729,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544090",
+    "name_en": "Al Sulaiman Jewellers",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285711,
+    "lng": 51.536423
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837402469",
     "name_en": "Al Sulaitiarts",
     "name_ar": null,
@@ -53729,6 +61829,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5138825322",
+    "name_en": "Al Talwah for Land and Sea Tools",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.573593,
+    "lng": 51.48646
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835598298",
     "name_en": "Al Tarbush Saloon",
     "name_ar": null,
@@ -53756,6 +61866,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.369776,
     "lng": 51.55074
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371539",
+    "name_en": "Al tawfiq carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.200373,
+    "lng": 51.440517
   },
   {
     "osm_type": "node",
@@ -53886,6 +62006,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.235287,
     "lng": 51.429214
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371538",
+    "name_en": "Al wafa trading (timber&building materials)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.198977,
+    "lng": 51.438168
   },
   {
     "osm_type": "node",
@@ -54116,6 +62246,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.334867,
     "lng": 51.444046
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4450394095",
+    "name_en": "Al Wazbah Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275858,
+    "lng": 51.5342
   },
   {
     "osm_type": "way",
@@ -54389,6 +62529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453498498",
+    "name_en": "Al-Ansaar Gents Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276447,
+    "lng": 51.537422
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833589297",
     "name_en": "Al-Azizia",
     "name_ar": null,
@@ -54569,6 +62719,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453493595",
+    "name_en": "Al-Jaber Auto Spare Parts",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277103,
+    "lng": 51.53646
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837475510",
     "name_en": "Al-Jaleel Printing Materials",
     "name_ar": null,
@@ -54679,6 +62839,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4709493889",
+    "name_en": "al-mansoora souq",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.208946,
+    "lng": 51.439625
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833126107",
     "name_en": "Al-Markhiya Hajb Cutting Centre",
     "name_ar": null,
@@ -54696,6 +62866,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mehairja",
     "lat": 25.289755,
     "lng": 51.459194
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453398494",
+    "name_en": "Al-Muzzamil Sweets",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27507,
+    "lng": 51.53237
   },
   {
     "osm_type": "node",
@@ -54996,6 +63176,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Doha Al Jadeeda",
     "lat": 25.276102,
     "lng": 51.537106
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544190",
+    "name_en": "Al-Waal For Selling Steel Boxes",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275606,
+    "lng": 51.534298
   },
   {
     "osm_type": "node",
@@ -55389,6 +63579,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396228",
+    "name_en": "Alhijin Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.180582,
+    "lng": 51.45116
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837221979",
     "name_en": "Alhind",
     "name_ar": "الهند",
@@ -55416,6 +63616,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.28829,
     "lng": 51.537487
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445411689",
+    "name_en": "Ali Bin Ali Printing Press",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.279222,
+    "lng": 51.534355
   },
   {
     "osm_type": "node",
@@ -55476,6 +63686,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Airport",
     "lat": 25.250395,
     "lng": 51.55252
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5550719621",
+    "name_en": "Aljabor Vision Technology",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Mansoura",
+    "lat": 25.263134,
+    "lng": 51.53385
   },
   {
     "osm_type": "node",
@@ -55599,6 +63819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8116942321",
+    "name_en": "Almarwad",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Aziziya",
+    "lat": 25.252619,
+    "lng": 51.45336
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835358429",
     "name_en": "Almas Global Trading",
     "name_ar": null,
@@ -55676,6 +63906,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.272518,
     "lng": 51.41033
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371544",
+    "name_en": "Alpha advertising centre(signboard,vehicle branding, rollup&popup stands, atm kiosk, display stands.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.18521,
+    "lng": 51.42798
   },
   {
     "osm_type": "node",
@@ -55849,6 +64089,36 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371535",
+    "name_en": "Alu tec",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.189188,
+    "lng": 51.442036
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5318439624",
+    "name_en": "Alu tec warehouse",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.189602,
+    "lng": 51.442783
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399327",
+    "name_en": "Aluminium gulf ray",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.170542,
+    "lng": 51.46708
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5739181721",
     "name_en": "Aluminium materials",
     "name_ar": null,
@@ -55856,6 +64126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.199087,
     "lng": 51.431854
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5598189421",
+    "name_en": "Aluminium shop fabrication",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Al-Haraj",
+    "lat": 25.271044,
+    "lng": 51.539387
   },
   {
     "osm_type": "node",
@@ -56069,6 +64349,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544491",
+    "name_en": "Amiri Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275885,
+    "lng": 51.531242
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835691916",
     "name_en": "Amku Dpha",
     "name_ar": null,
@@ -56159,6 +64449,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4810003923",
+    "name_en": "Ansar Gallery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.218931,
+    "lng": 51.50222
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "490216938",
+    "name_en": "Ansar Gallery Al Rayyan",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "New Al Rayyan",
+    "lat": 25.302038,
+    "lng": 51.420612
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837232404",
     "name_en": "Ansar Mart",
     "name_ar": null,
@@ -56219,6 +64529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371528",
+    "name_en": "APOLLO enterprises (scaffolding materials store)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.182486,
+    "lng": 51.45181
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833567493",
     "name_en": "Apollo Furniture",
     "name_ar": null,
@@ -56229,6 +64549,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4484232290",
+    "name_en": "Apollo Gold W.L.L",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278988,
+    "lng": 51.536217
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823877902",
     "name_en": "Apple Beauty Center",
     "name_ar": null,
@@ -56236,6 +64566,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Sadd",
     "lat": 25.281485,
     "lng": 51.4983
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4847122121",
+    "name_en": "Apple Service Centre",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.252201,
+    "lng": 51.4785
   },
   {
     "osm_type": "node",
@@ -56256,6 +64596,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.264334,
     "lng": 51.49865
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4481589389",
+    "name_en": "Aqua Park Qatar",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.154972,
+    "lng": 51.294937
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396227",
+    "name_en": "Arab building materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.200819,
+    "lng": 51.43695
   },
   {
     "osm_type": "node",
@@ -56439,6 +64799,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5317957425",
+    "name_en": "arctic cooling campany salwa",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.232605,
+    "lng": 51.444878
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4806269891",
     "name_en": "Areej",
     "name_ar": null,
@@ -56559,6 +64929,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4447004589",
+    "name_en": "Asmar Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277987,
+    "lng": 51.534096
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842564985",
     "name_en": "Asseel",
     "name_ar": null,
@@ -56566,6 +64946,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.287914,
     "lng": 51.539185
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635305118",
+    "name_en": "ASTC hardware",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Al-Haraj",
+    "lat": 25.272196,
+    "lng": 51.53886
   },
   {
     "osm_type": "node",
@@ -56749,6 +65139,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4484180201",
+    "name_en": "Avatar Gold & Diamonds",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.278944,
+    "lng": 51.536472
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837105338",
     "name_en": "Awadh Al Saadi Trading",
     "name_ar": null,
@@ -56826,6 +65226,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.283587,
     "lng": 51.516407
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545195",
+    "name_en": "Azmeer Food Centre",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.274885,
+    "lng": 51.53239
   },
   {
     "osm_type": "node",
@@ -57089,6 +65499,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4455956589",
+    "name_en": "Bangladesh Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277882,
+    "lng": 51.531628
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835004455",
     "name_en": "Bankok Furniture",
     "name_ar": null,
@@ -57096,6 +65516,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.2664,
     "lng": 51.409775
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453493597",
+    "name_en": "Bannu Store",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276545,
+    "lng": 51.535313
   },
   {
     "osm_type": "way",
@@ -57169,6 +65599,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5311649721",
+    "name_en": "Bardawil Specialities Qatar(near east industrial st)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.18289,
+    "lng": 51.46066
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4777798100",
     "name_en": "Barhah Live Chicken",
     "name_ar": null,
@@ -57229,6 +65669,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "7706804885",
+    "name_en": "Barwa village wakra",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.21298,
+    "lng": 51.57613
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818559375",
     "name_en": "Barzan Car Showroom",
     "name_ar": null,
@@ -57269,6 +65719,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "1217878105",
+    "name_en": "Batteel Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Onaiza",
+    "lat": 25.326029,
+    "lng": 51.51765
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842564983",
     "name_en": "Bayya Al Helween",
     "name_ar": null,
@@ -57276,6 +65736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.287794,
     "lng": 51.539192
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371542",
+    "name_en": "BBMC (Baniyas Building Materials)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.202982,
+    "lng": 51.433422
   },
   {
     "osm_type": "node",
@@ -57699,6 +66169,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5290269123",
+    "name_en": "Bird Souq",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Waqif",
+    "lat": 25.28898,
+    "lng": 51.532883
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779876759",
     "name_en": "Biriyani Corner",
     "name_ar": null,
@@ -57726,6 +66206,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.268574,
     "lng": 51.428574
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14391975685",
+    "name_en": "Black Bear",
+    "name_ar": "بلاك بير",
+    "kind": "shop",
+    "context": "Qatalum Village",
+    "lat": 25.084372,
+    "lng": 51.484573
   },
   {
     "osm_type": "node",
@@ -57869,6 +66359,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5752065522",
+    "name_en": "BMW Service Center",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.220148,
+    "lng": 51.434696
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842105135",
     "name_en": "Bodie",
     "name_ar": null,
@@ -57906,6 +66406,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.260496,
     "lng": 51.49011
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10166542617",
+    "name_en": "Bolts & Tools Center Co.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.19473,
+    "lng": 51.450245
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635305121",
+    "name_en": "Bolts and tools marketing",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.195118,
+    "lng": 51.450512
   },
   {
     "osm_type": "node",
@@ -58169,6 +66689,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5513784725",
+    "name_en": "Build ware",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Asiri",
+    "lat": 25.257105,
+    "lng": 51.486458
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837097010",
     "name_en": "Buildmart",
     "name_ar": null,
@@ -58269,6 +66799,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5070751523",
+    "name_en": "Butterfly Food Stuff",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.573586,
+    "lng": 51.486374
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399422",
+    "name_en": "BUZWAIR industrial gases factories",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.195036,
+    "lng": 51.438854
+  },
+  {
+    "osm_type": "node",
     "osm_id": "13380866293",
     "name_en": "BYD",
     "name_ar": null,
@@ -58276,6 +66826,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dafna",
     "lat": 25.319637,
     "lng": 51.52751
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5155288821",
+    "name_en": "cafeteria",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.20829,
+    "lng": 51.43983
   },
   {
     "osm_type": "node",
@@ -58326,6 +66886,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.25905,
     "lng": 51.487686
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445412390",
+    "name_en": "Canon Office Imaging Solutions",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Wadi Al Sail",
+    "lat": 25.307518,
+    "lng": 51.497738
   },
   {
     "osm_type": "node",
@@ -58459,6 +67029,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371543",
+    "name_en": "Carpentry & Joinery alum, glass works",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.185026,
+    "lng": 51.427578
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371546",
+    "name_en": "carpentry shop, near italian style warehouse.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.184542,
+    "lng": 51.427876
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4804074135",
     "name_en": "Carpet Center",
     "name_ar": null,
@@ -58583,7 +67173,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Cartier",
     "name_ar": null,
     "kind": "shop",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.361546,
     "lng": 51.522373
   },
@@ -58719,6 +67309,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4449273892",
+    "name_en": "Century Textiles",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Mushaireb",
+    "lat": 25.286865,
+    "lng": 51.516685
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833589274",
     "name_en": "Ceramic World",
     "name_ar": null,
@@ -58756,6 +67356,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.292503,
     "lng": 51.420162
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371532",
+    "name_en": "Chabros International",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.189657,
+    "lng": 51.444386
   },
   {
     "osm_type": "node",
@@ -58826,6 +67436,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.278933,
     "lng": 51.413624
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635846922",
+    "name_en": "Chebs senti",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Zekreet",
+    "lat": 25.500628,
+    "lng": 50.850525
   },
   {
     "osm_type": "node",
@@ -58999,6 +67619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450394094",
+    "name_en": "Choice Corner Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275908,
+    "lng": 51.535816
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823243845",
     "name_en": "Chopin",
     "name_ar": null,
@@ -59056,6 +67686,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Khor",
     "lat": 25.674566,
     "lng": 51.500076
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4464692191",
+    "name_en": "City Electronics & Toys",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285107,
+    "lng": 51.537098
   },
   {
     "osm_type": "node",
@@ -59269,6 +67909,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "14252105321",
+    "name_en": "Complete Car Care Center / كراج كومبليت كار لتصليح السيارات",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.209988,
+    "lng": 51.427902
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818535745",
     "name_en": "Computer Cars Checking",
     "name_ar": null,
@@ -59286,6 +67936,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.269245,
     "lng": 51.535576
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5325330223",
+    "name_en": "Computer Technology",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.252804,
+    "lng": 51.479637
   },
   {
     "osm_type": "node",
@@ -59466,6 +68126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qanat Quartier",
     "lat": 25.375761,
     "lng": 51.54455
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635305219",
+    "name_en": "Crown Technologies",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Al-Haraj",
+    "lat": 25.275036,
+    "lng": 51.538357
   },
   {
     "osm_type": "node",
@@ -60009,6 +68679,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371529",
+    "name_en": "DECORMA",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.173313,
+    "lng": 51.418545
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779898806",
     "name_en": "Decotech",
     "name_ar": null,
@@ -60026,6 +68706,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.268747,
     "lng": 51.41582
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453498499",
+    "name_en": "Delhi Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276745,
+    "lng": 51.53644
   },
   {
     "osm_type": "way",
@@ -60136,6 +68826,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Souq Al-Haraj",
     "lat": 25.267244,
     "lng": 51.53813
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5312085522",
+    "name_en": "Deluxe Trading",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.181906,
+    "lng": 51.46108
   },
   {
     "osm_type": "node",
@@ -60286,6 +68986,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.294004,
     "lng": 51.420177
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5318460123",
+    "name_en": "Dimension Group (carpentey works)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.185492,
+    "lng": 51.45903
   },
   {
     "osm_type": "node",
@@ -60519,6 +69229,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445401092",
+    "name_en": "Doha Youth Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278233,
+    "lng": 51.534286
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837202592",
     "name_en": "Dolphin Auto",
     "name_ar": null,
@@ -60536,6 +69256,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.288647,
     "lng": 51.521225
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4279782797",
+    "name_en": "Domasco Volvo and Honda garage",
+    "name_ar": "توكيل هوندا وبيرسونا وفولفو",
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.212917,
+    "lng": 51.439556
   },
   {
     "osm_type": "node",
@@ -60929,6 +69659,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5320380040",
+    "name_en": "EBMC ( Engineering Building Materials Co)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.21074,
+    "lng": 51.442017
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4829174646",
     "name_en": "Ebn Al Malik Laundry",
     "name_ar": null,
@@ -61206,6 +69946,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.286415,
     "lng": 51.51382
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "11748343469",
+    "name_en": "Emerge Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.28405,
+    "lng": 51.545868
   },
   {
     "osm_type": "way",
@@ -61699,6 +70449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5329497221",
+    "name_en": "Falkland electrical",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212402,
+    "lng": 51.575214
+  },
+  {
+    "osm_type": "node",
     "osm_id": "8524123461",
     "name_en": "Falta",
     "name_ar": null,
@@ -61806,6 +70566,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.23653,
     "lng": 51.449413
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544892",
+    "name_en": "Family Vegetables",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275316,
+    "lng": 51.53123
   },
   {
     "osm_type": "node",
@@ -62278,6 +71048,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.40813
   },
   {
+    "osm_type": "node",
+    "osm_id": "4472441392",
+    "name_en": "Flower Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Ibn Dirham",
+    "lat": 25.26996,
+    "lng": 51.530777
+  },
+  {
     "osm_type": "way",
     "osm_id": "489605094",
     "name_en": "Flowers Paradise",
@@ -62326,6 +71106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Palm Island",
     "lat": 25.348944,
     "lng": 51.52673
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5342721323",
+    "name_en": "Folda Qatar aluminium and steel",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.208971,
+    "lng": 51.433838
   },
   {
     "osm_type": "node",
@@ -63178,6 +71968,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.434715
   },
   {
+    "osm_type": "node",
+    "osm_id": "5339508721",
+    "name_en": "GLE wood design",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.21137,
+    "lng": 51.577335
+  },
+  {
     "osm_type": "way",
     "osm_id": "491668579",
     "name_en": "Global & Islamic Antiques",
@@ -63259,6 +72059,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453498497",
+    "name_en": "Gold Centre",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285954,
+    "lng": 51.53662
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545189",
+    "name_en": "Gold House Jewellery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285606,
+    "lng": 51.537083
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4829352299",
     "name_en": "Gold Rose",
     "name_ar": null,
@@ -63306,6 +72126,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Wadi Al Sail",
     "lat": 25.305513,
     "lng": 51.496994
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "2335634103",
+    "name_en": "Golden Dana Trading & Foodstuff",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.57368,
+    "lng": 51.487503
   },
   {
     "osm_type": "node",
@@ -63539,6 +72369,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4461355591",
+    "name_en": "Grand Hyper Market",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.396196,
+    "lng": 51.42977
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10165933607",
     "name_en": "Grand Mall Hypermarket",
     "name_ar": null,
@@ -63576,6 +72416,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Thumama",
     "lat": 25.237688,
     "lng": 51.55433
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4446998490",
+    "name_en": "Grand Mart Department store",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27871,
+    "lng": 51.534004
   },
   {
     "osm_type": "node",
@@ -63656,6 +72506,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Najma",
     "lat": 25.268816,
     "lng": 51.543137
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371522",
+    "name_en": "Green Carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.209805,
+    "lng": 51.432693
   },
   {
     "osm_type": "node",
@@ -63859,6 +72719,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371549",
+    "name_en": "Gulf copper product",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.169767,
+    "lng": 51.46861
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837449709",
     "name_en": "Gulf Crafts",
     "name_ar": null,
@@ -63866,6 +72736,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.258808,
     "lng": 51.48727
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371524",
+    "name_en": "Gulf Energy Technology Projects(fibre glass materials)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.202349,
+    "lng": 51.42492
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371551",
+    "name_en": "Gulf Energy Warehouse(to pay first in st 13)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.160267,
+    "lng": 51.413105
   },
   {
     "osm_type": "node",
@@ -63906,6 +72796,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.285822,
     "lng": 51.515144
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4445400891",
+    "name_en": "Gulf Modern Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278503,
+    "lng": 51.53435
   },
   {
     "osm_type": "node",
@@ -64009,6 +72909,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396222",
+    "name_en": "Gulf Steel Factories",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.197111,
+    "lng": 51.44057
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4426720855",
     "name_en": "Gulf Tourist & Travel",
     "name_ar": "الخليج للسياحة والسفر",
@@ -64019,6 +72929,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445367491",
+    "name_en": "Gulf Travel Agency",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.279127,
+    "lng": 51.534363
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4836674184",
     "name_en": "Gulf Unit Trading & Contracting",
     "name_ar": null,
@@ -64026,6 +72946,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.269173,
     "lng": 51.409397
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396235",
+    "name_en": "Gulf warehousing",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.19714,
+    "lng": 51.420982
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4577357392",
+    "name_en": "Gulf Wings Treding company",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.213684,
+    "lng": 51.43644
   },
   {
     "osm_type": "way",
@@ -64069,6 +73009,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5342754722",
+    "name_en": "gypsum decoration",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.176199,
+    "lng": 51.456066
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835692156",
     "name_en": "Habari",
     "name_ar": null,
@@ -64106,6 +73056,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.277802,
     "lng": 51.5409
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5317957424",
+    "name_en": "Haifa tents",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Ain Gardens",
+    "lat": 25.238241,
+    "lng": 51.45279
   },
   {
     "osm_type": "node",
@@ -64226,6 +73186,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.279186,
     "lng": 51.407543
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4446998491",
+    "name_en": "Hamad Al Thani Trading Group",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.279041,
+    "lng": 51.534313
   },
   {
     "osm_type": "node",
@@ -64649,6 +73619,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545198",
+    "name_en": "Home Need Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276491,
+    "lng": 51.537395
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842200389",
     "name_en": "Home Sports",
     "name_ar": null,
@@ -64749,6 +73729,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4799421121",
+    "name_en": "Hot Shot",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.242853,
+    "lng": 51.569454
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4828061044",
     "name_en": "House of Tea",
     "name_ar": null,
@@ -64809,6 +73799,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302399324",
+    "name_en": "Hydrofit Qatar",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.1878,
+    "lng": 51.439465
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837319244",
     "name_en": "Hypermarket",
     "name_ar": null,
@@ -64836,6 +73836,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.271482,
     "lng": 51.508713
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4497951993",
+    "name_en": "Hyundai service center",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.192255,
+    "lng": 51.419743
   },
   {
     "osm_type": "node",
@@ -64919,6 +73929,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544790",
+    "name_en": "Ibn Al-Malak Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277506,
+    "lng": 51.531124
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779222815",
     "name_en": "Ibn Shaikh International Trading Co.",
     "name_ar": null,
@@ -64956,6 +73976,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.27417,
     "lng": 51.509724
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5196416121",
+    "name_en": "IES Co.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Al-Haraj",
+    "lat": 25.27425,
+    "lng": 51.53716
   },
   {
     "osm_type": "node",
@@ -65106,6 +74136,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Thumama",
     "lat": 25.212143,
     "lng": 51.57697
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399423",
+    "name_en": "Interlock Factory",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.19057,
+    "lng": 51.44108
   },
   {
     "osm_type": "node",
@@ -65319,6 +74359,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4445367494",
+    "name_en": "Italian Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Wadi Al Sail",
+    "lat": 25.306274,
+    "lng": 51.498283
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835358427",
     "name_en": "Italian Shoes",
     "name_ar": null,
@@ -65416,6 +74466,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Porto Arabia",
     "lat": 25.370241,
     "lng": 51.540405
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447719590",
+    "name_en": "Jadwa Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277426,
+    "lng": 51.535423
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371531",
+    "name_en": "jaida group spare parts",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.199533,
+    "lng": 51.446693
   },
   {
     "osm_type": "way",
@@ -65739,6 +74809,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4880051921",
+    "name_en": "Jet airways office",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Hilal",
+    "lat": 25.256386,
+    "lng": 51.54945
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835197153",
     "name_en": "Join Gallery",
     "name_ar": null,
@@ -65939,6 +75019,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450440491",
+    "name_en": "Joury Tours and Travel",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.28306,
+    "lng": 51.547764
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837449656",
     "name_en": "Jovoy",
     "name_ar": null,
@@ -65956,6 +75046,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Rawdat Al Khail",
     "lat": 25.274633,
     "lng": 51.521984
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5317994921",
+    "name_en": "Just Cool",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.224638,
+    "lng": 51.449387
   },
   {
     "osm_type": "node",
@@ -65979,6 +75079,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8635852323",
+    "name_en": "Kaafe Chocolatier",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Soudan",
+    "lat": 25.267282,
+    "lng": 51.478443
+  },
+  {
+    "osm_type": "node",
     "osm_id": "2338587074",
     "name_en": "Kabayan International Hypermarket",
     "name_ar": null,
@@ -65996,6 +75106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.288113,
     "lng": 51.539864
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4358631590",
+    "name_en": "kabayan super market",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Souq",
+    "lat": 25.288614,
+    "lng": 51.537727
   },
   {
     "osm_type": "node",
@@ -66156,6 +75276,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.227358,
     "lng": 51.43396
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544490",
+    "name_en": "Kayal Zorqa Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275509,
+    "lng": 51.533657
   },
   {
     "osm_type": "node",
@@ -66779,6 +75909,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396233",
+    "name_en": "Lahoob carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.16959,
+    "lng": 51.467922
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4831717251",
     "name_en": "Lahore",
     "name_ar": null,
@@ -66989,6 +76129,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5605029824",
+    "name_en": "Le Macaron Central Kitchen",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Nuaija",
+    "lat": 25.247028,
+    "lng": 51.517105
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5605031122",
+    "name_en": "Le Macaron Paris Qatar",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Asiri",
+    "lat": 25.26285,
+    "lng": 51.4936
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4820799085",
     "name_en": "Le Silla",
     "name_ar": null,
@@ -66996,6 +76156,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Porto Arabia",
     "lat": 25.370737,
     "lng": 51.54018
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371548",
+    "name_en": "Leader alum&glass",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.18441,
+    "lng": 51.427334
   },
   {
     "osm_type": "node",
@@ -67056,6 +76226,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Ain Gardens",
     "lat": 25.24457,
     "lng": 51.454403
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5325330224",
+    "name_en": "Lemax",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.250332,
+    "lng": 51.47533
   },
   {
     "osm_type": "node",
@@ -67176,6 +76356,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.284376,
     "lng": 51.53257
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635846934",
+    "name_en": "Lighting shop",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212618,
+    "lng": 51.577
   },
   {
     "osm_type": "way",
@@ -67319,6 +76509,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4557537795",
+    "name_en": "Logic Mall - Fathima Group",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Muaither",
+    "lat": 25.27883,
+    "lng": 51.40794
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4841873656",
     "name_en": "London Bakery",
     "name_ar": null,
@@ -67369,6 +76569,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4664843590",
+    "name_en": "Loret Beauty Salon & Spa",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Mehairja",
+    "lat": 25.27757,
+    "lng": 51.449917
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833551241",
     "name_en": "Lotus",
     "name_ar": null,
@@ -67389,6 +76599,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302869422",
+    "name_en": "Lotus Fitouts",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.183239,
+    "lng": 51.46023
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833358253",
     "name_en": "Lotus Spa",
     "name_ar": null,
@@ -67396,6 +76616,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.27736,
     "lng": 51.538044
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545089",
+    "name_en": "Lovelt Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275772,
+    "lng": 51.53421
   },
   {
     "osm_type": "node",
@@ -67456,16 +76686,6 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qanat Quartier",
     "lat": 25.375765,
     "lng": 51.54447
-  },
-  {
-    "osm_type": "node",
-    "osm_id": "2338587118",
-    "name_en": "Lulu",
-    "name_ar": null,
-    "kind": "shop",
-    "context": "Al Khor",
-    "lat": 25.674862,
-    "lng": 51.50244
   },
   {
     "osm_type": "node",
@@ -67556,6 +76776,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Messila",
     "lat": 25.300982,
     "lng": 51.487755
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "2338587118",
+    "name_en": "Lulu hypermarket Al Khor",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Khor",
+    "lat": 25.674862,
+    "lng": 51.50244
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10154766140",
+    "name_en": "LuLu Hypermarket Barwa City",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.197176,
+    "lng": 51.508705
   },
   {
     "osm_type": "node",
@@ -67659,6 +76899,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4502649690",
+    "name_en": "M.P. Traders Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.27713,
+    "lng": 51.540943
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835227879",
     "name_en": "Mabrook Textiles",
     "name_ar": null,
@@ -67666,6 +76916,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.281979,
     "lng": 51.528454
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399321",
+    "name_en": "MADAR Building Materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.213472,
+    "lng": 51.427666
   },
   {
     "osm_type": "node",
@@ -67819,6 +77079,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544091",
+    "name_en": "Mahmood Al Suwadi Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275843,
+    "lng": 51.531254
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833234981",
     "name_en": "Mahzoz Grocery",
     "name_ar": null,
@@ -67836,6 +77106,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.367567,
     "lng": 51.55072
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8116942218",
+    "name_en": "Majara madam",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.16636,
+    "lng": 51.28887
   },
   {
     "osm_type": "node",
@@ -68149,6 +77429,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396226",
+    "name_en": "Marble Supplier",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.19088,
+    "lng": 51.441605
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823601798",
     "name_en": "Mardan Automobiles",
     "name_ar": null,
@@ -68156,6 +77446,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Dafna",
     "lat": 25.320232,
     "lng": 51.529232
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6573599385",
+    "name_en": "Mareeb Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Bin Omran",
+    "lat": 25.299131,
+    "lng": 51.49965
   },
   {
     "osm_type": "node",
@@ -68176,6 +77476,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.290375,
     "lng": 51.420677
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8807185017",
+    "name_en": "Marhaba mobile",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Sadd",
+    "lat": 25.282207,
+    "lng": 51.49716
   },
   {
     "osm_type": "node",
@@ -68276,6 +77586,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.280426,
     "lng": 51.512886
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396224",
+    "name_en": "MARSA MARINE",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.191399,
+    "lng": 51.44574
   },
   {
     "osm_type": "node",
@@ -68829,6 +78149,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5338484226",
+    "name_en": "Metro Calibration Services",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.211155,
+    "lng": 51.574986
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4827783047",
     "name_en": "Micha Beauty Center",
     "name_ar": null,
@@ -69029,6 +78359,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5751506635",
+    "name_en": "MIRQAB MALL",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Nasr",
+    "lat": 25.273418,
+    "lng": 51.49944
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399421",
+    "name_en": "Mirror steel",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.175991,
+    "lng": 51.426407
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4820888464",
     "name_en": "Mishal Al-Khaleej Grocery",
     "name_ar": null,
@@ -69116,6 +78466,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.239042,
     "lng": 51.499165
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7746037485",
+    "name_en": "Mitsubishi Service",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Lavander Village (Main Gate)",
+    "lat": 25.350073,
+    "lng": 51.456688
   },
   {
     "osm_type": "node",
@@ -69219,6 +78579,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545191",
+    "name_en": "Model Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277346,
+    "lng": 51.531395
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447719592",
+    "name_en": "Modern Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277298,
+    "lng": 51.535397
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779908185",
     "name_en": "Modern Citizen Tailor",
     "name_ar": null,
@@ -69226,6 +78606,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Ibn Dirham",
     "lat": 25.26959,
     "lng": 51.53528
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399325",
+    "name_en": "modern cornice carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.1852,
+    "lng": 51.428146
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545194",
+    "name_en": "Modern Dayam Al Sayeef Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275246,
+    "lng": 51.53121
   },
   {
     "osm_type": "way",
@@ -69296,6 +78696,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.271362,
     "lng": 51.415432
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453543891",
+    "name_en": "Mohamed Suktan Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275991,
+    "lng": 51.537415
   },
   {
     "osm_type": "way",
@@ -69479,6 +78889,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4424671995",
+    "name_en": "Monoprix",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "The Pearl-Qatar",
+    "lat": 25.367287,
+    "lng": 51.550045
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779950419",
     "name_en": "Moonlight Supermarket",
     "name_ar": null,
@@ -69596,6 +79016,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Aziziya",
     "lat": 25.236994,
     "lng": 51.43648
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453543990",
+    "name_en": "Mubarak Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27859,
+    "lng": 51.5328
   },
   {
     "osm_type": "node",
@@ -69839,6 +79269,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6487008887",
+    "name_en": "Mykco Office 44980300, 55506021",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Aljeriyan I",
+    "lat": 25.308098,
+    "lng": 51.476585
+  },
+  {
+    "osm_type": "node",
     "osm_id": "1526472711",
     "name_en": "Naaz Store",
     "name_ar": null,
@@ -69896,6 +79336,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.323248,
     "lng": 51.45678
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5317957426",
+    "name_en": "Naief (electromechanical , equipment)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.224688,
+    "lng": 51.449787
   },
   {
     "osm_type": "node",
@@ -69999,6 +79449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453533290",
+    "name_en": "Nasser Al Kuwari Auto Electrical Co.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.2766,
+    "lng": 51.53647
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837089113",
     "name_en": "Nasser Auto Electrician",
     "name_ar": null,
@@ -70029,6 +79489,26 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5257807822",
+    "name_en": "Nasser Hamad Sultan Trading & Contracting",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.573772,
+    "lng": 51.483624
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399326",
+    "name_en": "National Building Materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.199326,
+    "lng": 51.427414
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842620942",
     "name_en": "National Car Company",
     "name_ar": null,
@@ -70056,6 +79536,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.281677,
     "lng": 51.52377
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371534",
+    "name_en": "NATIONAL FOAM & FURNISHING FACTORY",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.191072,
+    "lng": 51.44515
   },
   {
     "osm_type": "node",
@@ -70339,6 +79829,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453543890",
+    "name_en": "New Madeena Hypermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.278608,
+    "lng": 51.532566
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4836673597",
     "name_en": "New Pasten Gents Tailor & Textile",
     "name_ar": null,
@@ -70459,6 +79959,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6544406089",
+    "name_en": "New Way Trading & Co. W.L.L - Plumbing & Bldg. Materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.211105,
+    "lng": 51.576427
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779998769",
     "name_en": "New World Workshop",
     "name_ar": null,
@@ -70499,6 +80009,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396232",
+    "name_en": "NFG national fibre glass factory",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.169313,
+    "lng": 51.467365
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4780013187",
     "name_en": "Nice",
     "name_ar": null,
@@ -70516,6 +80036,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Gharrafa",
     "lat": 25.333786,
     "lng": 51.462036
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4568941899",
+    "name_en": "Nine West.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Wajba",
+    "lat": 25.327948,
+    "lng": 51.348583
   },
   {
     "osm_type": "node",
@@ -70759,6 +80289,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544990",
+    "name_en": "Nwarah Gents Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277498,
+    "lng": 51.531174
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779203944",
     "name_en": "Oasis Cars",
     "name_ar": null,
@@ -70836,6 +80376,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Waab",
     "lat": 25.253908,
     "lng": 51.481483
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5338484224",
+    "name_en": "Offshore Industrial Supplies",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.21168,
+    "lng": 51.574657
   },
   {
     "osm_type": "node",
@@ -70926,6 +80476,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.27684,
     "lng": 51.537605
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453545196",
+    "name_en": "Omar AlKhayam Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27556,
+    "lng": 51.532085
   },
   {
     "osm_type": "node",
@@ -71076,6 +80636,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.294737,
     "lng": 51.420177
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396231",
+    "name_en": "option one carpentry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.186157,
+    "lng": 51.42948
   },
   {
     "osm_type": "node",
@@ -71356,6 +80926,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.272861,
     "lng": 51.415325
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4472463294",
+    "name_en": "Palace Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "منطقة العمادي",
+    "lat": 25.259438,
+    "lng": 51.542583
   },
   {
     "osm_type": "node",
@@ -71729,6 +81309,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371536",
+    "name_en": "PET Popular electricals & tradings",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.18947,
+    "lng": 51.440754
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823844015",
     "name_en": "Petra",
     "name_ar": null,
@@ -71776,6 +81366,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.27643,
     "lng": 51.522293
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544092",
+    "name_en": "PicknPack Hypermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.276499,
+    "lng": 51.537502
   },
   {
     "osm_type": "node",
@@ -71968,6 +81568,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.44159
   },
   {
+    "osm_type": "node",
+    "osm_id": "6544396589",
+    "name_en": "Popular Electrical & Trading",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212399,
+    "lng": 51.576984
+  },
+  {
     "osm_type": "way",
     "osm_id": "771833681",
     "name_en": "Porsche",
@@ -72026,6 +81636,36 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Abdul Aziz",
     "lat": 25.275156,
     "lng": 51.52508
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6544397888",
+    "name_en": "Powertech Trading",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212374,
+    "lng": 51.57691
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4484206490",
+    "name_en": "Prakkat Jewellers",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.278933,
+    "lng": 51.53656
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5723309922",
+    "name_en": "precise trading office",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.230598,
+    "lng": 51.42522
   },
   {
     "osm_type": "node",
@@ -72099,6 +81739,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450503590",
+    "name_en": "Printshop",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.283073,
+    "lng": 51.54784
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837852612",
     "name_en": "Progressive",
     "name_ar": null,
@@ -72166,6 +81816,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Mushaireb",
     "lat": 25.282013,
     "lng": 51.528816
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453398492",
+    "name_en": "Pure Gold Jewellers L.L.C.",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.28573,
+    "lng": 51.53664
   },
   {
     "osm_type": "node",
@@ -72309,6 +81969,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4484232289",
+    "name_en": "Q.D. Hypermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barahat Al Jufairi",
+    "lat": 25.28012,
+    "lng": 51.536114
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837221963",
     "name_en": "Qamar Al-Doha Supermarket",
     "name_ar": null,
@@ -72346,6 +82016,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.28447,
     "lng": 51.532917
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6892919985",
+    "name_en": "Qatar Airways",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Nasr",
+    "lat": 25.266474,
+    "lng": 51.500282
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371530",
+    "name_en": "Qatar Airways travel",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.224234,
+    "lng": 51.433434
   },
   {
     "osm_type": "way",
@@ -72449,6 +82139,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396234",
+    "name_en": "Qatar glass industries",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.170622,
+    "lng": 51.466972
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835548693",
     "name_en": "Qatar Group",
     "name_ar": null,
@@ -72489,6 +82189,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396223",
+    "name_en": "QATAR LUMBER",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.195902,
+    "lng": 51.43855
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4806019547",
     "name_en": "Qatar Marble & Islamic Mosaic Co.",
     "name_ar": null,
@@ -72496,6 +82206,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Aslata",
     "lat": 25.254736,
     "lng": 51.513836
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8635852322",
+    "name_en": "Qatar Navigation",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.203909,
+    "lng": 51.427933
   },
   {
     "osm_type": "node",
@@ -72569,6 +82289,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371541",
+    "name_en": "Qatar Steel Technologies",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.201336,
+    "lng": 51.437817
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837319248",
     "name_en": "Qatar Typing & Services",
     "name_ar": null,
@@ -72576,6 +82306,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Al Ghanim",
     "lat": 25.280096,
     "lng": 51.54012
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4695552090",
+    "name_en": "QATAR VOLUNTERY",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Umm Lekhba",
+    "lat": 25.348764,
+    "lng": 51.47712
   },
   {
     "osm_type": "node",
@@ -72606,6 +82346,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Souq",
     "lat": 25.288475,
     "lng": 51.538334
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14417097501",
+    "name_en": "Qatari Semishagoff. Very cheap",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.280884,
+    "lng": 51.537064
   },
   {
     "osm_type": "node",
@@ -72656,6 +82406,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.24066,
     "lng": 51.525448
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396225",
+    "name_en": "Quality (engineering&services) cylinder racks,skip,cargo basket,steel structures etc",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.193226,
+    "lng": 51.436226
   },
   {
     "osm_type": "way",
@@ -72929,6 +82689,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4436016095",
+    "name_en": "Rameez Shopping Complex",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Nasr",
+    "lat": 25.271862,
+    "lng": 51.508778
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4829500885",
     "name_en": "Ramez Shopping",
     "name_ar": null,
@@ -72966,6 +82736,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Ain Gardens",
     "lat": 25.244333,
     "lng": 51.454502
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4816386321",
+    "name_en": "Ras alfan duty",
+    "name_ar": null,
+    "kind": "shop",
+    "context": null,
+    "lat": 25.90409,
+    "lng": 51.655956
   },
   {
     "osm_type": "node",
@@ -73459,6 +83239,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "10167131117",
+    "name_en": "Retail Mart Hypermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Wakrah",
+    "lat": 25.147312,
+    "lng": 51.598396
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4825764530",
     "name_en": "Retaj",
     "name_ar": null,
@@ -73579,6 +83369,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5307970823",
+    "name_en": "Ritver (Woodies) paints",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.179844,
+    "lng": 51.46006
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4804017070",
     "name_en": "Rivoli Butchery",
     "name_ar": null,
@@ -73679,6 +83479,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4464676090",
+    "name_en": "Rolex Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275198,
+    "lng": 51.535454
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4452906383",
     "name_en": "Rolls-Royce Motor Cars Doha",
     "name_ar": null,
@@ -73686,6 +83496,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Porto Arabia",
     "lat": 25.370415,
     "lng": 51.539547
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544591",
+    "name_en": "Roma Jewellery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.285254,
+    "lng": 51.537178
   },
   {
     "osm_type": "node",
@@ -73709,6 +83529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4446998492",
+    "name_en": "Roudat Al Khalij Trading",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277897,
+    "lng": 51.534187
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823912282",
     "name_en": "Royal Aluminium & Steel Showroom",
     "name_ar": null,
@@ -73716,6 +83546,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "New Al Rayyan",
     "lat": 25.300089,
     "lng": 51.419952
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5325564126",
+    "name_en": "Royal Choice (curtains,furniture, interior decorations)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.250586,
+    "lng": 51.475784
   },
   {
     "osm_type": "node",
@@ -73979,6 +83819,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453545190",
+    "name_en": "S.D. Salman Al Sayegh Jewellery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.28557,
+    "lng": 51.537067
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818787982",
     "name_en": "Sa'ad Mujalli Trading & Stores",
     "name_ar": null,
@@ -74026,6 +83876,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.272745,
     "lng": 51.407543
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "8320482818",
+    "name_en": "Sabji market wukair",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Wukair",
+    "lat": 25.102547,
+    "lng": 51.575016
   },
   {
     "osm_type": "way",
@@ -74099,6 +83959,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4447719591",
+    "name_en": "Saeed Al Kuwari Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277218,
+    "lng": 51.535393
+  },
+  {
+    "osm_type": "node",
     "osm_id": "5323436630",
     "name_en": "saeed hamad",
     "name_ar": null,
@@ -74156,6 +84026,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Manseer",
     "lat": 25.225582,
     "lng": 51.434025
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4572190090",
+    "name_en": "Safari Hypermarket Salwa Road",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.225647,
+    "lng": 51.433914
   },
   {
     "osm_type": "node",
@@ -74296,6 +84176,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.254644,
     "lng": 51.534107
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453543991",
+    "name_en": "Said Hamdan Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277586,
+    "lng": 51.531116
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "489632179",
+    "name_en": "Saida Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Mushaireb",
+    "lat": 25.286438,
+    "lng": 51.523052
   },
   {
     "osm_type": "node",
@@ -74729,6 +84629,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4450508889",
+    "name_en": "Sana Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "(Sharg Zone) - Al Hitmi / Al Rufaa",
+    "lat": 25.28312,
+    "lng": 51.548103
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835691909",
     "name_en": "Sandas Furniture",
     "name_ar": null,
@@ -74868,6 +84778,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.420097
   },
   {
+    "osm_type": "way",
+    "osm_id": "491467998",
+    "name_en": "Saudia Hypermarket Muaither",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Muaither",
+    "lat": 25.273966,
+    "lng": 51.4082
+  },
+  {
     "osm_type": "node",
     "osm_id": "4828090676",
     "name_en": "Saudia Mini Mart",
@@ -74879,6 +84799,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4569961593",
+    "name_en": "Saudia Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.22594,
+    "lng": 51.434708
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837444531",
     "name_en": "SBK Projects",
     "name_ar": null,
@@ -74886,6 +84816,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.277977,
     "lng": 51.508034
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5320387027",
+    "name_en": "SBM Speciality Building Materials",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.210463,
+    "lng": 51.44216
   },
   {
     "osm_type": "node",
@@ -74906,6 +84846,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "The Pearl-Qatar",
     "lat": 25.36746,
     "lng": 51.55067
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6144875185",
+    "name_en": "Scrap and second hand spareparts",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.193146,
+    "lng": 51.443336
   },
   {
     "osm_type": "node",
@@ -75339,6 +85289,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371550",
+    "name_en": "Shield Steel Fabricator",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.16939,
+    "lng": 51.467686
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4823869800",
     "name_en": "Shilati",
     "name_ar": null,
@@ -75658,6 +85618,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.53984
   },
   {
+    "osm_type": "node",
+    "osm_id": "5325565722",
+    "name_en": "Signtrade Salwa",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.25045,
+    "lng": 51.47554
+  },
+  {
     "osm_type": "way",
     "osm_id": "488334937",
     "name_en": "Sika",
@@ -75799,6 +85769,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4678268191",
+    "name_en": "SIRAJPM HOME",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Unaiza",
+    "lat": 25.331139,
+    "lng": 51.508644
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818892325",
     "name_en": "Sity Minutes Laundry",
     "name_ar": null,
@@ -75806,6 +85786,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Wadi Al Sail",
     "lat": 25.300934,
     "lng": 51.501247
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5317957427",
+    "name_en": "Skam (Marble,Granite,Ceramic)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.224459,
+    "lng": 51.44985
   },
   {
     "osm_type": "node",
@@ -75826,6 +85816,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Khor",
     "lat": 25.684195,
     "lng": 51.509792
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5317994922",
+    "name_en": "Skenegard trading(Water Big pipe,small accesories)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.224977,
+    "lng": 51.44958
   },
   {
     "osm_type": "node",
@@ -75859,6 +85859,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4484206491",
+    "name_en": "Sky Jewellery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.27896,
+    "lng": 51.53638
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833560813",
     "name_en": "Sky Net Mobile",
     "name_ar": null,
@@ -75866,6 +85876,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Barahat Al Jufairi",
     "lat": 25.284357,
     "lng": 51.532448
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4528839292",
+    "name_en": "Skyline Hyundai Car Repair Shop",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.196985,
+    "lng": 51.44531
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4528823790",
+    "name_en": "Skyline Hyundai Showroom",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.19164,
+    "lng": 51.435684
   },
   {
     "osm_type": "node",
@@ -75959,6 +85989,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4729913196",
+    "name_en": "Smart Power",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Sadd",
+    "lat": 25.282677,
+    "lng": 51.49742
+  },
+  {
+    "osm_type": "node",
     "osm_id": "10232273317",
     "name_en": "Smart Shopping",
     "name_ar": null,
@@ -75986,6 +86026,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Old Airport",
     "lat": 25.25082,
     "lng": 51.552868
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4484180203",
+    "name_en": "Snow White",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.27944,
+    "lng": 51.5359
   },
   {
     "osm_type": "node",
@@ -76138,6 +86188,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.530983
   },
   {
+    "osm_type": "node",
+    "osm_id": "4446983991",
+    "name_en": "Space Saloon",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277985,
+    "lng": 51.533924
+  },
+  {
     "osm_type": "way",
     "osm_id": "488340858",
     "name_en": "Space Travel",
@@ -76229,6 +86289,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371552",
+    "name_en": "Specialized cladding&neon(fabricator,installer",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.18321,
+    "lng": 51.461132
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4833050332",
     "name_en": "Speed Car Center",
     "name_ar": null,
@@ -76286,6 +86356,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither",
     "lat": 25.281202,
     "lng": 51.411953
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "10217060217",
+    "name_en": "Spice shops",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Souq Waqif",
+    "lat": 25.288948,
+    "lng": 51.533394
   },
   {
     "osm_type": "node",
@@ -76449,6 +86529,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544192",
+    "name_en": "Star Bakery & Sweets",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277092,
+    "lng": 51.536606
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4781402575",
     "name_en": "Star Food Supermarket",
     "name_ar": null,
@@ -76579,6 +86669,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "6026811185",
+    "name_en": "Start Centre",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.203175,
+    "lng": 51.42397
+  },
+  {
+    "osm_type": "node",
     "osm_id": "6974317402",
     "name_en": "Startech store, Qatar",
     "name_ar": null,
@@ -76586,6 +86686,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Ain Khaled",
     "lat": 25.225796,
     "lng": 51.477238
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302399821",
+    "name_en": "Steel Works Company",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.188042,
+    "lng": 51.44029
   },
   {
     "osm_type": "node",
@@ -76779,6 +86889,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "8379127818",
+    "name_en": "SUNSHINE",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Qetaifan Island South 1",
+    "lat": 25.42715,
+    "lng": 51.450546
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835358443",
     "name_en": "Sunshine Trading Centre",
     "name_ar": null,
@@ -76936,6 +87056,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Ain Gardens",
     "lat": 25.239058,
     "lng": 51.45616
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302371533",
+    "name_en": "SWAN DESIGN (carpentry and decoration)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Ain Khaled",
+    "lat": 25.189957,
+    "lng": 51.44515
   },
   {
     "osm_type": "node",
@@ -77199,6 +87329,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4464653797",
+    "name_en": "Taxi Land Supermarket",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Old Al Ghanim",
+    "lat": 25.28464,
+    "lng": 51.53715
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4828090685",
     "name_en": "Team Beauty Saloon",
     "name_ar": null,
@@ -77229,6 +87369,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4729922291",
+    "name_en": "Technical Glass & Aluminium",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.160982,
+    "lng": 51.392242
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837221962",
     "name_en": "Technical Scissors Company",
     "name_ar": null,
@@ -77236,6 +87386,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Bin Mahmoud",
     "lat": 25.285696,
     "lng": 51.51437
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6805205586",
+    "name_en": "Techno Blue Fujifilm",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Umm Lekhba",
+    "lat": 25.334694,
+    "lng": 51.466473
   },
   {
     "osm_type": "node",
@@ -77356,6 +87516,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Soudan",
     "lat": 25.268244,
     "lng": 51.493134
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453493596",
+    "name_en": "Thamar Al Khaleej Grocery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277071,
+    "lng": 51.53642
   },
   {
     "osm_type": "node",
@@ -77829,6 +87999,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302396229",
+    "name_en": "Top Design decor&furniture",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.186604,
+    "lng": 51.42929
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818787987",
     "name_en": "Top Gear",
     "name_ar": null,
@@ -77889,6 +88069,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5407643021",
+    "name_en": "Touch of Sweets",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Waab",
+    "lat": 25.267462,
+    "lng": 51.47127
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4818792745",
     "name_en": "Touches",
     "name_ar": null,
@@ -77946,6 +88136,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Asiri",
     "lat": 25.260546,
     "lng": 51.490192
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "7742902585",
+    "name_en": "TOYOTA LEXUS",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.213842,
+    "lng": 51.434505
   },
   {
     "osm_type": "node",
@@ -78036,6 +88236,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.270418,
     "lng": 51.408974
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5302396230",
+    "name_en": "Tropical trad&cont(ac&ref,duct)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.1857,
+    "lng": 51.428707
   },
   {
     "osm_type": "node",
@@ -78159,6 +88369,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5155288722",
+    "name_en": "two riyal tea",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Fereej Al Manseer",
+    "lat": 25.205612,
+    "lng": 51.437237
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835262800",
     "name_en": "Two Wings Services",
     "name_ar": null,
@@ -78229,6 +88449,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5323436423",
+    "name_en": "Ultimate hardware solution",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212185,
+    "lng": 51.574024
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4781302888",
     "name_en": "Ultimate Trading, Contracting & Services",
     "name_ar": null,
@@ -78276,6 +88506,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Muaither North",
     "lat": 25.253674,
     "lng": 51.410343
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4453544989",
+    "name_en": "Umm Saeed Star Butchery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275562,
+    "lng": 51.53429
   },
   {
     "osm_type": "way",
@@ -78366,6 +88606,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Hilal",
     "lat": 25.266394,
     "lng": 51.55147
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447657896",
+    "name_en": "United Four Laundry",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.276733,
+    "lng": 51.535313
   },
   {
     "osm_type": "node",
@@ -78749,6 +88999,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "7706804785",
+    "name_en": "Wakra electric shop",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Thumama",
+    "lat": 25.212418,
+    "lng": 51.577126
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4837144806",
     "name_en": "Walter Mart",
     "name_ar": null,
@@ -78879,6 +89139,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5342754721",
+    "name_en": "white cement grc decoration",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Barwa City",
+    "lat": 25.174772,
+    "lng": 51.453667
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4842557680",
     "name_en": "White Clean Laundry",
     "name_ar": null,
@@ -78976,6 +89246,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Nuaija",
     "lat": 25.237125,
     "lng": 51.498753
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "5250645123",
+    "name_en": "Widam Butchery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Simaisma",
+    "lat": 25.573124,
+    "lng": 51.48756
   },
   {
     "osm_type": "node",
@@ -79279,6 +89559,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "4453544889",
+    "name_en": "Yousef Baker Bakery",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.275492,
+    "lng": 51.534306
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4779858931",
     "name_en": "Yousef Laundry",
     "name_ar": null,
@@ -79499,6 +89789,16 @@ export const QATAR_PLACES: OsmPlace[] = [
   },
   {
     "osm_type": "node",
+    "osm_id": "5302371545",
+    "name_en": "Zamil group (building materials& alum accesories)",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Abu Nakhla",
+    "lat": 25.184927,
+    "lng": 51.42886
+  },
+  {
+    "osm_type": "node",
     "osm_id": "4835451379",
     "name_en": "Zamrada",
     "name_ar": null,
@@ -79646,6 +89946,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Fereej Al Nasr",
     "lat": 25.27364,
     "lng": 51.494514
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14284685701",
+    "name_en": "المفتاح للسفر واليساحة",
+    "name_ar": null,
+    "kind": "shop",
+    "context": "Al Sadd",
+    "lat": 25.280434,
+    "lng": 51.50227
   },
   {
     "osm_type": "node",
@@ -81178,6 +91488,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.481987
   },
   {
+    "osm_type": "node",
+    "osm_id": "6345534785",
+    "name_en": "Mohamed Exercise",
+    "name_ar": null,
+    "kind": "sport",
+    "context": "Fereej Al Soudan",
+    "lat": 25.26521,
+    "lng": 51.481743
+  },
+  {
     "osm_type": "way",
     "osm_id": "321067298",
     "name_en": "Muather Sports Club",
@@ -81266,6 +91586,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Khulaifat",
     "lat": 25.288458,
     "lng": 51.559914
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4370111989",
+    "name_en": "playground",
+    "name_ar": null,
+    "kind": "sport",
+    "context": "Barwa City",
+    "lat": 25.2035,
+    "lng": 51.500008
   },
   {
     "osm_type": "node",
@@ -81386,6 +91716,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Lekhwair",
     "lat": 25.316849,
     "lng": 51.512177
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447752889",
+    "name_en": "Qatar Sports Club",
+    "name_ar": null,
+    "kind": "sport",
+    "context": "Lekhwair",
+    "lat": 25.31916,
+    "lng": 51.512535
   },
   {
     "osm_type": "way",
@@ -81554,8 +91894,8 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_ar": null,
     "kind": "sport",
     "context": "Lavander Village (Main Gate)",
-    "lat": 25.377651,
-    "lng": 51.43621
+    "lat": 25.377672,
+    "lng": 51.4362
   },
   {
     "osm_type": "way",
@@ -81576,6 +91916,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "(Sharg Zone) - Al Khulaifat",
     "lat": 25.28882,
     "lng": 51.5664
+  },
+  {
+    "osm_type": "way",
+    "osm_id": "1436743141",
+    "name_en": "Suheim bin Hamad Stadium",
+    "name_ar": null,
+    "kind": "sport",
+    "context": "Lekhwair",
+    "lat": 25.31711,
+    "lng": 51.512394
   },
   {
     "osm_type": "node",
@@ -81653,7 +92003,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "The Diplomatic Club",
     "name_ar": "النادي الدبلوماسي",
     "kind": "sport",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.366682,
     "lng": 51.52917
   },
@@ -82203,7 +92553,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Katara",
     "name_ar": "كتارا",
     "kind": "station",
-    "context": "Katara",
+    "context": "LALAoUNIS",
     "lat": 25.362097,
     "lng": 51.52171
   },
@@ -82223,7 +92573,7 @@ export const QATAR_PLACES: OsmPlace[] = [
     "name_en": "Legtaifiya",
     "name_ar": "لقطيفية",
     "kind": "station",
-    "context": "Abraj Quartier",
+    "context": "LALAoUNIS",
     "lat": 25.370846,
     "lng": 51.52484
   },
@@ -82538,6 +92888,56 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.535362
   },
   {
+    "osm_type": "node",
+    "osm_id": "14408706701",
+    "name_en": "5165",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Education City",
+    "lat": 25.317738,
+    "lng": 51.429653
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157501201",
+    "name_en": "7065",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Simaisma",
+    "lat": 25.574875,
+    "lng": 51.478012
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157507501",
+    "name_en": "7066",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Simaisma",
+    "lat": 25.578196,
+    "lng": 51.477776
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14157509901",
+    "name_en": "7067",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Simaisma",
+    "lat": 25.581306,
+    "lng": 51.478016
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "14169531111",
+    "name_en": "7068",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Simaisma",
+    "lat": 25.584675,
+    "lng": 51.478233
+  },
+  {
     "osm_type": "way",
     "osm_id": "878955139",
     "name_en": "Ahmed bin Abdullah Al-Misnad Mosque",
@@ -82818,6 +93218,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.498306
   },
   {
+    "osm_type": "node",
+    "osm_id": "5289663923",
+    "name_en": "Helal Bin Omiya Mosque",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "(Sharg Zone) - Al Khulaifat",
+    "lat": 25.285172,
+    "lng": 51.55267
+  },
+  {
     "osm_type": "way",
     "osm_id": "246735908",
     "name_en": "Hitmi",
@@ -82846,6 +93256,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Qatalum Village",
     "lat": 25.003212,
     "lng": 51.538685
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "4447657993",
+    "name_en": "Ismayil Mosque",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Al Doha Al Jadeeda",
+    "lat": 25.277634,
+    "lng": 51.5354
   },
   {
     "osm_type": "node",
@@ -82908,6 +93328,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.47965
   },
   {
+    "osm_type": "node",
+    "osm_id": "4316007705",
+    "name_en": "Masjid",
+    "name_ar": "مسجد",
+    "kind": "worship",
+    "context": "Ain Khaled",
+    "lat": 25.222746,
+    "lng": 51.44328
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "2323439124",
+    "name_en": "Masjid",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Purple Island",
+    "lat": 25.717226,
+    "lng": 51.53988
+  },
+  {
     "osm_type": "way",
     "osm_id": "111808015",
     "name_en": "Masjid Abu Bakr Al Siddiq",
@@ -82968,6 +93408,26 @@ export const QATAR_PLACES: OsmPlace[] = [
     "lng": 51.44195
   },
   {
+    "osm_type": "node",
+    "osm_id": "4949410422",
+    "name_en": "mosque",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Muaither North",
+    "lat": 25.26564,
+    "lng": 51.422344
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "6155716386",
+    "name_en": "mosque",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Al Sadd",
+    "lat": 25.279337,
+    "lng": 51.501648
+  },
+  {
     "osm_type": "way",
     "osm_id": "875858366",
     "name_en": "Mosque",
@@ -82986,6 +93446,16 @@ export const QATAR_PLACES: OsmPlace[] = [
     "context": "Al Wakrah",
     "lat": 25.149527,
     "lng": 51.59978
+  },
+  {
+    "osm_type": "node",
+    "osm_id": "2530851775",
+    "name_en": "Mosque",
+    "name_ar": null,
+    "kind": "worship",
+    "context": "Fereej Al Soudan",
+    "lat": 25.278034,
+    "lng": 51.483692
   },
   {
     "osm_type": "way",
