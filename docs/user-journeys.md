@@ -30,10 +30,13 @@ When a journey changes, change its test in the same pull request.
 | R2 | Luxury cars inside 36 hours: greyed, reason on the card; bookable beyond | R2 |
 | R3 | A time already past: refused in the widget with words that say so | R3 |
 | R4 | Destination list appears only after typing; each place once | R4 |
-| R5 | A place nobody knows: WhatsApp link with what was typed, not a dead end | R5 |
+| R5 | A place nobody knows: the field says "We couldn't find …" and offers three ways on (mark it on the map, paste a Google Maps link, WhatsApp). Near misses are listed as *Similar places*, never as the answer | R5, with the accessibility and sideways-scroll checks |
 | R6 | A broken or hand-edited results link: back to the search, not an error page | R6 |
 | R7 | The car taken by someone else at the same time: greyed "booked at this time" | **manual** — needs two concurrent checkouts; the slot logic is unit-tested |
 | R8 | Tap or drag the map pin for a villa on an unnamed street | **manual** — map tiles are third-party; pricing from coordinates is covered by B1 |
+| R9 | "Use what I typed" keeps the name in the field and asks for the place on the map; a name with no pin is still not a destination | R9; the map tap itself is **manual** (verified 29 Nov at 375 px: the pin carries the typed name) |
+| R10 | A pasted Google Maps link becomes the destination, and results prices it from the link's point | R10 |
+| R11 | A map link that points outside Qatar is refused in words | R11 |
 
 ## Customers — everything around the funnel
 
@@ -61,6 +64,7 @@ When a journey changes, change its test in the same pull request.
 | A8 | A booking's emails: Sent / Not sent with the reason, and Resend emails | **manual** — needs an order; status logic unit-tested |
 | A9 | Push notifications with the admin closed: Add to Home Screen (iPhone), Turn on notifications, Send test notification, then a real booking | **manual** on a real phone — verified 18 Nov in Chrome through Google's push service, end to end; iOS needs a device |
 | A10 | Safety net: a failed or never-sent booking email is resent by itself; a paid cart with no booking is completed, or the office is alerted | **unit-tested** (`booking-safety-net.unit.spec.ts`) and run against the local backend 18 Nov: lost event → announced + both sent, quiet retry, success after mail server returned, idempotent completion, one alert on failure |
+| A11 | Missing places: a search that found nothing appears on the list; **Add to search** with a pasted link makes it searchable at once; **Remove** takes it back | `admin.spec.ts` A11 |
 
 ## Found by walking these journeys (12 Nov 2026)
 

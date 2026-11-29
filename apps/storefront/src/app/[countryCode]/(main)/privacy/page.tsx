@@ -43,6 +43,12 @@ export default async function PrivacyPage({ params }: Props) {
             <li>لتحصيل الدفع إن اخترت الدفع بالبطاقة.</li>
             <li>لإرسال العروض إليك عبر واتساب، فقط إذا طلبت ذلك.</li>
           </ul>
+          <h2>عمليات البحث التي لا نجد لها نتيجة</h2>
+          <p>
+            إذا بحثت عن مكان غير موجود لدينا، نحتفظ بالكلمات التي كتبتها، وبالموقع إن حدّدته على الخريطة أو لصقت رابط خرائط، لكي
+            نضيف المكان إلى البحث. لا نحتفظ معها بأي شيء يعرّف بك. وإذا لصقت رابطًا من خرائط Google، يفتح خادمنا ذلك الرابط لقراءة
+            موقعه.
+          </p>
           <h2>من نحن</h2>
           <p>{CONTACT.legalName} مرخّصة من وزارة التجارة والصناعة في دولة قطر (سجل تجاري رقم 211743).</p>
           <h2>عروض واتساب</h2>
@@ -69,6 +75,12 @@ export default async function PrivacyPage({ params }: Props) {
             <li>To take payment, if you choose to pay by card.</li>
             <li>To send you offers on WhatsApp, only if you ask for them.</li>
           </ul>
+          <h2>Searches that find nothing</h2>
+          <p>
+            If you search for a place we do not have, we keep the words you typed, and the point if you mark it on the map or
+            paste a map link, so that we can add the place to the search. Nothing that identifies you is kept with it. If you
+            paste a Google Maps link, our server opens that link to read its location.
+          </p>
           <h2>Who we are</h2>
           <p>{CONTACT.legalName} is licensed by the Ministry of Commerce and Industry of the State of Qatar (CR 211743).</p>
           <h2>WhatsApp offers</h2>

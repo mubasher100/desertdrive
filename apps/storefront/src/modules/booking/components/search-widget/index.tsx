@@ -1,8 +1,9 @@
 "use client"
 
 import { useParams, useRouter } from "next/navigation"
-import { useEffect, useId, useMemo, useState, type FormEvent } from "react"
+import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from "react"
 import LocationPicker from "@modules/booking/components/location-picker"
+import { reportPlaceMiss } from "@lib/data/places"
 import MapPicker from "@modules/booking/components/map-picker"
 import { destinationToQuery, type Destination } from "@lib/booking/destination"
 import type { SearchZone } from "@lib/data/zones"
@@ -60,6 +61,19 @@ export default function SearchWidget({
 
   const [direction, setDirection] = useState<Direction>(defaultDirection)
   const [destination, setDestination] = useState<Destination | null>(null)
+  /**
+   * A place the customer typed that the search did not have, kept while they
+   * mark it on the map (owner, 29 Nov 2026). The pin prices the trip and the
+   * typed name is what the driver reads — a name alone could not be priced.
+   */
+  const [pendingName, setPendingNameState] = useState<string | null>(null)
+  // The map is mounted once and keeps the change handler it was first given
+  // (map-picker, "Mounted once"), so that handler reads the name from here.
+  const pendingNameRef = useRef<string | null>(null)
+  const setPendingName = (name: string | null) => {
+    pendingNameRef.current = name
+    setPendingNameState(name)
+  }
   const [date, setDate] = useState("")
   const [time, setTime] = useState("")
   const [passengers, setPassengers] = useState(2)
@@ -217,15 +231,47 @@ export default function SearchWidget({
           id={`${ids}-area`}
           label={destinationLabel}
           value={destination}
-          onChange={setDestination}
+          onChange={(d) => {
+            // Typing again, or picking a real result, lets go of the kept name.
+            setPendingName(null)
+            setDestination(d)
+          }}
           zones={zones}
           invalid={!!error && !destination}
+          pendingName={pendingName}
+          onUseTyped={(name) => {
+            setPendingName(name)
+            setDestination(null)
+            // The map is the next step; bring it into view on a phone.
+            document.getElementById(`${ids}-map`)?.scrollIntoView({ block: "center" })
+          }}
         />
+
+        {pendingName && !destination && (
+          <p role="status" className="mt-2 rounded-dd bg-dd-accent-soft px-3 py-2 text-sm font-medium text-dd-ink">
+            {t("search.destination.markOnMap", { place: pendingName })}
+          </p>
+        )}
 
         {/* Both ways: searching moves the pin, and moving the pin sets the
             destination — the only way to express a villa on an unnamed
             street, which no list or autocomplete can name. */}
-        <MapPicker value={destination} onChange={setDestination} />
+        <div id={`${ids}-map`}>
+          <MapPicker
+            value={destination}
+            onChange={(d) => {
+              // A pin placed after "use what I typed" carries that name, and
+              // tells the owner where the customer says the place is.
+              const name = pendingNameRef.current
+              if (d && d.kind === "place" && name && d.place_id.startsWith("pin:")) {
+                setDestination({ ...d, address: name })
+                void reportPlaceMiss({ q: name, lat: d.lat, lng: d.lng, via: "pin" })
+                return
+              }
+              setDestination(d)
+            }}
+          />
+        </div>
       </Field>
 
       {/* Date + time ------------------------------------------------------- */}
