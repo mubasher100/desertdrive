@@ -37,6 +37,7 @@ When a journey changes, change its test in the same pull request.
 | R9 | "Use what I typed" keeps the name in the field and asks for the place on the map; a name with no pin is still not a destination | R9; the map tap itself is **manual** (verified 29 Nov at 375 px: the pin carries the typed name) |
 | R10 | A pasted Google Maps link becomes the destination, and results prices it from the link's point | R10 |
 | R11 | A map link that points outside Qatar is refused in words | R11 |
+| R12 | Under the search field, "or" and a **Paste Google Maps link here** box, always visible (owner, 29 Nov 2026). A link pasted there sets the destination and the pin; anything else is told it is not a link | R12, with the accessibility and sideways-scroll checks |
 
 ## Customers — everything around the funnel
 
