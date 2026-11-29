@@ -83,10 +83,20 @@ export const PLACE_SELECTORS = [
   'nwr["aeroway"="aerodrome"]["name"]',
 ]
 
+/**
+ * The same selectors again, for features that carry `name:en` and no `name`.
+ *
+ * `["name"]` alone silently skipped about a thousand places in Qatar, 77 of
+ * them hotels — among them Premier Inn Doha Airport, which a customer typed
+ * and could not find (29 Nov 2026). toPlace() already reads `name:en` first;
+ * it was the query that never asked for them.
+ */
+export const ENGLISH_ONLY_SELECTORS = PLACE_SELECTORS.map((sel) => sel.replace(/\["name"\]$/, '["name:en"][!"name"]'))
+
 /** One Overpass query covering every kind inside a box. */
 export function boxQuery(box: [number, number, number, number]): string {
   const [s, w, n, e] = box
-  const union = PLACE_SELECTORS.map((sel) => `${sel}(${s},${w},${n},${e});`).join("")
+  const union = [...PLACE_SELECTORS, ...ENGLISH_ONLY_SELECTORS].map((sel) => `${sel}(${s},${w},${n},${e});`).join("")
   return `[out:json][timeout:120];(${union});out center tags;`
 }
 

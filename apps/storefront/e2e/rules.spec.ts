@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test"
-import { qatarSlot, resultsUrl } from "./helpers"
+import { expectAccessible, expectNoSidewaysScroll, qatarSlot, resultsUrl } from "./helpers"
 
 /** The owner's rules, as a customer meets them (R1…, docs/user-journeys.md). */
 
@@ -45,12 +45,52 @@ test("R4 · the destination list appears only once something is typed", async ({
   expect(names.filter((n) => n === "The Pearl")).toHaveLength(1)
 })
 
-test("R5 · a place nobody knows offers WhatsApp with what was typed, not a dead end", async ({ page }) => {
+test("R5 · a place nobody knows says so and offers three ways on, not a dead end", async ({ page }) => {
   await page.goto("/en-qa")
   await page.getByRole("combobox", { name: "Where to?" }).pressSequentially("zzqx no such place", { delay: 20 })
-  const link = page.getByRole("link", { name: /WhatsApp/ }).first()
-  await expect(link).toBeVisible()
-  await expect(link).toHaveAttribute("href", /wa\.me/)
+  const notice = page.getByTestId("destination-not-found")
+  await expect(notice).toBeVisible()
+  await expect(notice).toContainText("We couldn't find “zzqx no such place”")
+  // Keep what was typed and mark it on the map · paste a Google Maps link · WhatsApp.
+  await expect(notice.getByRole("button", { name: /Use “zzqx no such place” and mark it on the map/ })).toBeVisible()
+  await expect(notice).toContainText("Google Maps link")
+  await expect(notice.getByRole("link", { name: /WhatsApp/ })).toHaveAttribute("href", /wa\.me/)
+  await expectNoSidewaysScroll(page)
+  await expectAccessible(page)
+})
+
+test("R9 · 'use what I typed' keeps the name and asks for the place on the map", async ({ page }) => {
+  await page.goto("/en-qa")
+  const box = page.getByRole("combobox", { name: "Where to?" })
+  await box.pressSequentially("zzqx guest villa", { delay: 20 })
+  await page.getByRole("button", { name: /Use “zzqx guest villa” and mark it on the map/ }).click()
+  // The name is not lost while the customer finds the spot.
+  await expect(box).toHaveValue("zzqx guest villa")
+  await expect(page.getByText("Now tap the map where “zzqx guest villa” is.")).toBeVisible()
+  // A name alone cannot be priced: without a pin there is still no destination.
+  await page.getByRole("button", { name: /See prices/ }).click()
+  await expect(page).not.toHaveURL(/\/results/)
+})
+
+test("R10 · a pasted Google Maps link becomes the destination and is priced from its point", async ({ page }) => {
+  await page.goto("/en-qa")
+  const widget = page.locator("form").first()
+  const box = widget.getByRole("combobox", { name: "Where to?" })
+  // West Bay, written into the link itself — the backend follows nothing for this one.
+  await box.fill("https://www.google.com/maps/place/Zzqx+Test+Tower/@25.3208,51.5312,17z/data=!8m2!3d25.3208!4d51.5312")
+  await expect(box).toHaveValue("Zzqx Test Tower", { timeout: 15_000 })
+  const slot = qatarSlot(48)
+  await widget.locator('input[type="date"]').first().fill(slot.date)
+  await widget.locator('input[type="time"]').first().fill(slot.time)
+  await widget.getByRole("button", { name: /See prices/ }).click()
+  await expect(page).toHaveURL(/\/results\?.*lat=25\.3208/)
+  await expect(page.getByText(/Sedan/).first()).toBeVisible()
+})
+
+test("R11 · a map link outside Qatar is refused in words", async ({ page }) => {
+  await page.goto("/en-qa")
+  await page.getByRole("combobox", { name: "Where to?" }).fill("https://www.google.com/maps?q=48.8584,2.2945")
+  await expect(page.getByText("That link points outside Qatar.")).toBeVisible({ timeout: 15_000 })
 })
 
 test("R6 · a tampered results URL with no trip goes back to the search, not a broken page", async ({ page }) => {

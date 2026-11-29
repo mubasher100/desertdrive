@@ -30,8 +30,10 @@ type FeedEntry = {
   data?: {
     title?: string
     description?: string
-    kind?: "new_booking" | "email_failed" | "paid_no_booking"
+    kind?: "new_booking" | "email_failed" | "paid_no_booking" | "missing_place"
     order_id?: string
+    /** Where the entry leads when it is not about a booking, e.g. "/missing-places". */
+    path?: string
   } | null
 }
 
@@ -188,8 +190,8 @@ export function NotificationsPanel() {
             )
             return (
               <li key={e.id}>
-                {e.data?.order_id ? (
-                  <Link to={`/bookings/${e.data.order_id}`} className="block min-h-[44px] hover:bg-ui-bg-base-hover">
+                {e.data?.order_id || e.data?.path ? (
+                  <Link to={e.data.order_id ? `/bookings/${e.data.order_id}` : e.data.path!} className="block min-h-[44px] hover:bg-ui-bg-base-hover">
                     {body}
                   </Link>
                 ) : (
@@ -224,6 +226,7 @@ function announce(e: FeedEntry, alerts: boolean, pushOn: boolean) {
       n.onclick = () => {
         window.focus()
         if (e.data?.order_id) window.location.assign(`/app/bookings/${e.data.order_id}`)
+        else if (e.data?.path) window.location.assign(`/app${e.data.path}`)
       }
     }
   } catch {

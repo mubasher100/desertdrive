@@ -8,7 +8,7 @@ import { whatsappLink } from "@lib/data/contact"
 import { inQatar, type Destination } from "@lib/booking/destination"
 import { loadPlaces, newSession, placesEnabled, resolvePlace, suggest, type PlaceSuggestion } from "@lib/booking/places"
 import type { SearchZone } from "@lib/data/zones"
-import { searchPlaces, type IndexedPlace } from "@lib/data/places"
+import { reportPlaceMiss, resolveMapLink, searchPlaces, type IndexedPlace } from "@lib/data/places"
 
 /**
  * Destination entry: type to search, or open the list and pick.
@@ -35,9 +35,14 @@ import { searchPlaces, type IndexedPlace } from "@lib/data/places"
  *
  * Every layer above the fourth is additive and fails to an empty list, so a
  * blocked script, a cold backend or a missing key leaves the field working
- * exactly as it would with none of them. If nothing matches at all, the
- * customer is offered WhatsApp with what they typed — a destination we cannot
- * price is a conversation, not an error.
+ * exactly as it would with none of them.
+ *
+ * When nothing matches (owner, 29 Nov 2026 — a customer typed "premier inn
+ * doha airport", which we did not have, and was shown a paint shop and the
+ * wrong Premier Inn), the field says so and offers three ways on: keep what
+ * was typed and mark it on the map, paste a Google Maps link, or WhatsApp.
+ * Near misses are still listed, but under "Similar places", never as the
+ * answer. The search is also reported to the owner's Missing places list.
  *
  * Either way the fare comes from coordinates resolved server-side; this field
  * never computes a price.
@@ -54,6 +59,8 @@ export default function LocationPicker({
   id,
   invalid,
   zones = [],
+  pendingName = null,
+  onUseTyped,
 }: {
   /** The current destination, or null when nothing is chosen yet. */
   value: Destination | null
@@ -66,6 +73,13 @@ export default function LocationPicker({
    * themselves — the point inside each one resolves to its own fare.
    */
   zones?: SearchZone[]
+  /**
+   * A name the customer typed and chose to keep, while they have yet to mark
+   * it on the map. Shown in the field so it does not look as if it was lost.
+   */
+  pendingName?: string | null
+  /** "Use what I typed": the parent keeps the name and labels the next map pin with it. */
+  onUseTyped?: (name: string) => void
 }) {
   const t = useTranslations()
   const language = useLanguage()
@@ -80,6 +94,14 @@ export default function LocationPicker({
   const [places, setPlaces] = useState<PlaceSuggestion[]>([])
   const [indexed, setIndexed] = useState<IndexedPlace[]>([])
   const [resolving, setResolving] = useState(false)
+  /** Which query `indexed` answers, and whether it really found it. */
+  const [searched, setSearched] = useState<{ q: string; exact: boolean } | null>(null)
+  /** A pasted map link: being read, or why it could not be. */
+  const [link, setLink] = useState<null | "reading" | "no_location" | "outside_qatar" | "failed">(null)
+  /** Searches already reported this visit, so typing the same thing twice is one report. */
+  const reportedRef = useRef(new Set<string>())
+  /** The last thing searched for and not found: a map link pasted next is probably that place. */
+  const lastMissRef = useRef<string | null>(null)
   const rootRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLInputElement>(null)
   const listRef = useRef<HTMLUListElement>(null)
@@ -90,7 +112,10 @@ export default function LocationPicker({
     value === null ? "" : value.kind === "area" ? areaName(value.area, language) : value.address
 
   // The input shows the chosen destination until the customer types again.
-  const display = open ? query : selectedLabel
+  const display = open ? query : selectedLabel || pendingName || ""
+
+  /** A map link was pasted instead of a name: it is read, not searched for. */
+  const isLink = looksLikeMapLink(query)
 
   /**
    * The list appears only once something is typed (owner, 2 Nov 2026). Tapping
@@ -102,11 +127,13 @@ export default function LocationPicker({
   const areaMatches = useMemo(() => {
     const q = normalise(query)
     if (!q) return sorted
+    if (isLink) return []
     return sorted.filter((area) => searchText(area).includes(q))
-  }, [query, sorted])
+  }, [query, sorted, isLink])
 
   const zoneMatches = useMemo(() => {
     const q = normalise(query)
+    if (isLink) return []
     const matching = q ? zones.filter((z) => normalise(`${z.name_en} ${z.name_ar} ${z.code.replace(/-/g, " ")}`).includes(q)) : zones
     // Two priced areas drawn with the same name read as a broken list; offer
     // the name once. Which one prices the trip is decided server-side from the
@@ -118,7 +145,7 @@ export default function LocationPicker({
       seen.add(key)
       return true
     })
-  }, [query, zones])
+  }, [query, zones, isLink])
 
   /**
    * One flat list so the keyboard cursor, aria-activedescendant and the option
@@ -130,12 +157,15 @@ export default function LocationPicker({
     // decided it serves and priced, so they beat any database's guess.
     const zoneNames = new Set(zoneMatches.map((z) => z.name_en.toLowerCase()))
     const areaNames = new Set(areaMatches.map((a) => a.name_en.toLowerCase()))
+    // Near misses from the index are only worth showing when nothing else
+    // matched; beside a real match they are just noise.
+    const nearOnly = searched?.exact === false && (zoneMatches.length > 0 || areaMatches.length > 0)
 
     return [
       ...zoneMatches.map((z) => ({ kind: "zone" as const, zone: z })),
       // Drop an indexed place that repeats a name already shown: the same
       // district arriving from two sources reads as a broken list.
-      ...indexed
+      ...(nearOnly ? [] : indexed)
         .filter((p) => !zoneNames.has(p.name_en.toLowerCase()) && !areaNames.has(p.name_en.toLowerCase()))
         .map((p) => ({ kind: "indexed" as const, indexed: p })),
       ...places.map((p) => ({ kind: "place" as const, place: p })),
@@ -145,7 +175,22 @@ export default function LocationPicker({
         .filter((a) => !zoneNames.has(a.name_en.toLowerCase()))
         .map((a) => ({ kind: "area" as const, area: a })),
     ]
-  }, [zoneMatches, indexed, places, areaMatches])
+  }, [zoneMatches, indexed, places, areaMatches, searched])
+
+  const typed = query.trim()
+  /**
+   * Nothing we have is what was typed. Only once the index has answered THIS
+   * query: before that it would flash "couldn't find" at every keystroke.
+   */
+  const nothingFound =
+    !isLink &&
+    typed.length >= 3 &&
+    searched?.q === typed &&
+    !resolving &&
+    places.length === 0 &&
+    zoneMatches.length === 0 &&
+    areaMatches.length === 0 &&
+    (searched.exact === false || indexed.length === 0)
 
   useEffect(() => {
     setCursor(0)
@@ -184,20 +229,94 @@ export default function LocationPicker({
   // no per-search cost, and it answers in a few milliseconds from Postgres.
   useEffect(() => {
     const q = query.trim()
-    if (q.length < 2) {
+    if (q.length < 2 || looksLikeMapLink(q)) {
       setIndexed([])
+      setSearched(null)
       return
     }
     let cancelled = false
     const timer = window.setTimeout(async () => {
       const found = await searchPlaces(q)
-      if (!cancelled) setIndexed(found)
+      if (cancelled) return
+      setIndexed(found.places)
+      setSearched({ q, exact: found.exact })
     }, 180)
     return () => {
       cancelled = true
       window.clearTimeout(timer)
     }
   }, [query])
+
+  /**
+   * Tell the owner what was not found — once the customer has stopped typing,
+   * and once per search, so the list is places and not keystrokes.
+   */
+  useEffect(() => {
+    if (!nothingFound) return
+    const q = query.trim()
+    const timer = window.setTimeout(() => {
+      lastMissRef.current = q
+      const key = normalise(q)
+      if (reportedRef.current.has(key)) return
+      reportedRef.current.add(key)
+      void reportPlaceMiss({ q })
+    }, 2500)
+    return () => window.clearTimeout(timer)
+  }, [nothingFound, query])
+
+  /**
+   * A pasted Google Maps link is read by the backend, which follows it and
+   * returns the point. The fare still comes from that point, server-side.
+   */
+  useEffect(() => {
+    if (!isLink) {
+      setLink(null)
+      return
+    }
+    let cancelled = false
+    setLink("reading")
+    const timer = window.setTimeout(async () => {
+      const r = await resolveMapLink(query)
+      if (cancelled) return
+
+      if (r.ok && inQatar(r.lat, r.lng)) {
+        // The link's own name for the place, else what they had just searched for.
+        const name = r.name ?? lastMissRef.current
+        onChange({
+          kind: "place",
+          place_id: `link:${r.lat},${r.lng}`,
+          // English: the driver reads this off the job sheet.
+          address: name ?? "Location from a map link",
+          lat: r.lat,
+          lng: r.lng,
+        })
+        // If we did not have this place, the owner now has its name AND where it is.
+        if (name) void reportPlaceMiss({ q: name, lat: r.lat, lng: r.lng, via: "link", link_name: r.name })
+        setQuery("")
+        setOpen(false)
+        setLink(null)
+        return
+      }
+
+      // The link named a place but not where it is: keep the name, ask for a pin.
+      if (!r.ok && r.reason === "no_location" && r.name && onUseTyped) {
+        onUseTyped(r.name)
+        setQuery("")
+        setOpen(false)
+        setLink(null)
+        return
+      }
+
+      setLink(r.ok ? "outside_qatar" : r.reason)
+    }, 300)
+    return () => {
+      cancelled = true
+      window.clearTimeout(timer)
+    }
+    // `onChange` / `onUseTyped` are the parent's setters; re-running on their
+    // identity would read the same link twice.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isLink, query])
 
   // Ask Google as the customer types, debounced. Failures leave `places`
   // empty, which is simply the curated list.
@@ -314,6 +433,16 @@ export default function LocationPicker({
     inputRef.current?.focus()
   }
 
+  /** "Use what I typed": the name is kept, and the map is where they say where it is. */
+  function keepTyped() {
+    const name = query.trim()
+    if (!name || !onUseTyped) return
+    lastMissRef.current = name
+    onUseTyped(name)
+    setQuery("")
+    setOpen(false)
+  }
+
   function chooseAt(index: number) {
     const opt = options[index]
     if (!opt) return
@@ -372,7 +501,7 @@ export default function LocationPicker({
         autoCorrect="off"
         autoCapitalize="none"
         spellCheck={false}
-        aria-expanded={showList}
+        aria-expanded={showList && options.length > 0}
         aria-controls={listId}
         aria-autocomplete="list"
         aria-activedescendant={showList && options[cursor] ? optionId(uid, cursor) : undefined}
@@ -396,16 +525,80 @@ export default function LocationPicker({
 
       {/* Announced to screen readers on every keystroke, not rendered visually. */}
       <p className="sr-only" role="status" aria-live="polite">
-        {showList ? t("search.destination.results", { count: options.length }) : ""}
+        {!showList
+          ? ""
+          : link === "reading"
+            ? t("search.destination.linkReading")
+            : nothingFound
+              ? t("search.destination.notFound", { place: typed })
+              : t("search.destination.results", { count: options.length })}
       </p>
+
+      {/* One floating panel: what could not be found and what to do about it,
+          then the list. The notice sits OUTSIDE the listbox — it holds a
+          button and links, which do not belong inside role="option". */}
+      <div
+        hidden={!(showList && (isLink || nothingFound || options.length > 0 || resolving))}
+        className="absolute z-50 mt-1 w-full rounded-dd border border-dd-line-strong bg-dd-surface shadow-float"
+      >
+        {isLink && (
+          <div className="px-3 py-3 text-sm text-dd-ink-soft">
+            <p className="font-medium">
+              {link === "no_location"
+                ? t("search.destination.linkNoLocation")
+                : link === "outside_qatar"
+                  ? t("search.destination.linkOutside")
+                  : link === "failed"
+                    ? t("search.destination.linkFailed")
+                    : `${t("search.destination.linkReading")}`}
+            </p>
+            {link !== null && link !== "reading" && (
+              <a
+                href={whatsappLink(t("search.destination.whatsappMessage", { place: typed }))}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 inline-flex min-h-touch items-center font-semibold text-dd-accent-text underline underline-offset-4"
+              >
+                {t("search.destination.whatsappCta")}
+              </a>
+            )}
+          </div>
+        )}
+
+        {nothingFound && (
+          <div className="px-3 py-3 text-sm text-dd-ink-soft" data-testid="destination-not-found">
+            <p className="font-medium text-dd-ink">{t("search.destination.notFound", { place: typed })}</p>
+            {onUseTyped && (
+              <button
+                type="button"
+                onClick={keepTyped}
+                className="mt-2 inline-flex min-h-touch w-full items-center justify-center rounded-dd bg-dd-accent px-3 text-center text-base font-semibold text-white"
+              >
+                {t("search.destination.useTyped", { place: typed })}
+              </button>
+            )}
+            <p className="mt-2">{t("search.destination.pasteLink")}</p>
+            <a
+              href={whatsappLink(t("search.destination.whatsappMessage", { place: typed }))}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-touch items-center font-semibold text-dd-accent-text underline underline-offset-4"
+            >
+              {t("search.destination.whatsappCta")}
+            </a>
+            {options.length > 0 && (
+              <p className="mt-1 border-t border-dd-line pt-2 text-sm font-semibold text-dd-ink">{t("search.destination.similar")}</p>
+            )}
+          </div>
+        )}
 
       <ul
         ref={listRef}
         id={listId}
         role="listbox"
         aria-label={label}
-        hidden={!showList}
-        className="absolute z-50 mt-1 max-h-72 w-full overflow-y-auto rounded-dd border border-dd-line-strong bg-dd-surface py-1 shadow-float"
+        hidden={!showList || (!options.length && !resolving)}
+        className="max-h-72 overflow-y-auto py-1"
       >
         {options.map((opt, i) => {
           const primary =
@@ -462,24 +655,19 @@ export default function LocationPicker({
             {t("common.loading")}…
           </li>
         )}
-
-        {!options.length && !resolving && (
-          <li className="px-3 py-3 text-sm text-dd-ink-soft" role="option" aria-selected="false" aria-disabled="true">
-            <span className="block font-medium">{t("search.destination.noMatch")}</span>
-            <a
-              href={whatsappLink(t("search.destination.whatsappMessage", { place: query.trim() }))}
-              target="_blank"
-              rel="noopener noreferrer"
-              onMouseDown={(e) => e.stopPropagation()}
-              className="mt-1 inline-flex min-h-touch items-center font-semibold text-dd-accent-text underline underline-offset-4"
-            >
-              {t("search.destination.whatsappCta")}
-            </a>
-          </li>
-        )}
       </ul>
+      </div>
     </div>
   )
+}
+
+/**
+ * A Google Maps or Apple Maps link, as a share sheet pastes it — sometimes with
+ * the place's name in front. The backend decides which hosts it will actually
+ * follow; this only decides whether to ask it.
+ */
+function looksLikeMapLink(text: string): boolean {
+  return /https?:\/\/\S*(?:google\.[a-z.]+\/maps|maps\.google\.|goo\.gl|g\.co\/|maps\.apple)/i.test(text)
 }
 
 const optionId = (uid: string, index: number) => `${uid}-opt-${index}`

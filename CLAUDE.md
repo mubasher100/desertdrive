@@ -252,6 +252,26 @@ This is the answer to "can customers search for any place, like on Google Maps".
 
 > **Overpass is a free, shared, frequently overloaded service.** It answers `count` queries and refuses `geometry` ones; it returns **200 with an HTML error page**, so check the content type and not just the status; it 429s if you ask more than a few times a minute; and `overpass.private.coffee` answers `curl` while timing out from Node's fetch. Hence: one union query per box (8 for the whole country, not 64), a pause between them, retries across mirrors, and a 60-second back-off on 429.
 
+### When the search does not have the place (owner, 29 Nov 2026)
+
+A customer typed "premier inn doha airport". We did not have it, and the dropdown offered Premier Paint, a car showroom and, at the top, **Premier Inn Hotel Education City**: one tap from the wrong hotel, the wrong fare and a driver at the wrong door. Four things came out of that.
+
+- **The import skipped every place named only in English.** The selectors asked for `["name"]`; that hotel carries `name:en` and no `name`. About 1,000 places in Qatar are tagged that way, 77 of them hotels. `ENGLISH_ONLY_SELECTORS` asks for them too. If a place a customer would obviously type is missing, check its tags in OSM before assuming it is unmapped.
+- **A near miss is never shown as the answer.** `lib/place-search.ts` judges every search: `exact` only if some row contains every word that matters (filler like "doha", "qatar" and "hotel" is not required). Otherwise only rows matching at least half the words survive, and `GET /store/places` returns `exact: false`. The storefront then says **"We couldn't find “X”"** and lists them under *Similar places*. A miss is served `no-store`, so a place the owner adds is found by the very next search.
+- **Three ways on, all free** (the owner ruled out a Google key the same day):
+  1. **Use “X” and mark it on the map.** The typed name is kept (`pendingName` in the search widget) and labels the next map pin. The pin prices the trip; the name is what the driver reads. A name alone cannot be priced, so there is still no destination until the pin is placed.
+  2. **Paste a Google Maps link** into the same field (Apple Maps links work too). `POST /store/map-links` follows it and returns a point, never a price.
+  3. WhatsApp, as before.
+- **Missing places** (admin, `/app/missing-places`): every search that found nothing, counted, newest first, with the point the customer marked if they marked one. The owner is told by feed and push the first time each one is searched. **Add to search** creates the place (`osm_type: "manual"`, so the weekly refresh can never touch or duplicate it) and it is searchable at once. *Add a place* does the same from nothing, which is how hotels are added by hand; *Remove* takes a manual place back.
+
+> **⚠️ A customer's pin is a suggestion, never an automatic addition.** Put straight into the public search, one careless tap would quote the next customer the wrong fare under a real hotel's name. Adding is the owner's act, after checking the point on a map.
+
+> **⚠️ Only coordinates written in a link's address are believed; the page is never read.** Checked against Google on 29 Nov 2026: a link that carries only a place id (`…/place/Name/data=!4m2!3m1!1s0x…`, which the Android app shares) returns a page whose only coordinates are a default view of wherever the request came from. For this server that is a point in the desert south of Doha. Such a link comes back as `no_location` with its name; the name is tried against our own index, and failing that the customer is asked for a pin with the name kept.
+>
+> The server is fetching a URL a stranger supplied, so `lib/map-link.ts` allows https and the map hosts only, **at every redirect hop**, follows a handful of hops by hand and reads no response body. Pinned by unit tests, including a redirect to `redis.railway.internal` that must not be followed.
+
+`POST /store/place-misses` is the second public unauthenticated write on the site. It always answers the same, the workflow re-runs the search itself before recording (which is also why a place stops being reported once it is added), only place-like text is kept (`cleanMissQuery`: no links, emails, phone numbers or key mashing), and nothing about the caller is stored. `/privacy` says all of this in a paragraph of its own; `TERMS_VERSION` is `2026-11-29`.
+
 ### Priced areas beat distance bands
 
 Bands price a ring around the airport, which answers "how far is it" and not "where is it". The Pearl is one place with one fare, but Porto Arabia and Viva Bahriya sit at different radii — so a customer picking their own villa can land in a different band from their neighbour on the next island. That is the problem zones solve (owner's ask, Sept 2026).

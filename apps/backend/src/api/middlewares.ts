@@ -5,6 +5,7 @@ import { fareZoneMiddlewares } from "./admin/fare-zones/middlewares"
 import { signImageMiddlewares } from "./store/sign-image/middlewares"
 import { bookingAdminMiddlewares } from "./admin/bookings/middlewares"
 import { pushMiddlewares } from "./admin/push/middlewares"
+import { placeMissMiddlewares } from "./store/place-misses/middlewares"
 
 export default defineMiddlewares({
   routes: [
@@ -14,5 +15,6 @@ export default defineMiddlewares({
     ...signImageMiddlewares,
     ...bookingAdminMiddlewares,
     ...pushMiddlewares,
+    ...placeMissMiddlewares,
   ],
 })
