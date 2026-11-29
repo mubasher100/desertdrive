@@ -93,6 +93,28 @@ test("R11 · a map link outside Qatar is refused in words", async ({ page }) => 
   await expect(page.getByText("That link points outside Qatar.")).toBeVisible({ timeout: 15_000 })
 })
 
+test("R12 · the 'paste Google Maps link here' box under the search sets the destination", async ({ page }) => {
+  await page.goto("/en-qa")
+  const widget = page.locator("form").first()
+  // Visible from the start, with an "or" between it and the search field.
+  const paste = widget.getByPlaceholder("Paste Google Maps link here")
+  await expect(paste).toBeVisible()
+  await expect(widget.getByText("or", { exact: true })).toBeVisible()
+  // Something that is not a link is said to be so, not searched for.
+  await paste.fill("the pearl")
+  await expect(widget.getByText(/That is not a Google Maps link/)).toBeVisible()
+  await paste.fill("https://www.google.com/maps/place/Zzqx+Paste+Tower/@25.3208,51.5312,17z/data=!8m2!3d25.3208!4d51.5312")
+  await expect(widget.getByRole("combobox", { name: "Where to?" })).toHaveValue("Zzqx Paste Tower", { timeout: 15_000 })
+  await expect(paste).toHaveValue("")
+  await expectNoSidewaysScroll(page)
+  await expectAccessible(page)
+  const slot = qatarSlot(48)
+  await widget.locator('input[type="date"]').first().fill(slot.date)
+  await widget.locator('input[type="time"]').first().fill(slot.time)
+  await widget.getByRole("button", { name: /See prices/ }).click()
+  await expect(page).toHaveURL(/\/results\?.*lat=25\.3208/)
+})
+
 test("R6 · a tampered results URL with no trip goes back to the search, not a broken page", async ({ page }) => {
   await page.goto("/en-qa/results?direction=arrival")
   await expect(page).toHaveURL(/\/en-qa$/)

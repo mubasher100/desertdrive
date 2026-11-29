@@ -98,6 +98,8 @@ export default function LocationPicker({
   const [searched, setSearched] = useState<{ q: string; exact: boolean } | null>(null)
   /** A pasted map link: being read, or why it could not be. */
   const [link, setLink] = useState<null | "reading" | "no_location" | "outside_qatar" | "failed">(null)
+  /** What is in the "paste Google Maps link here" box under the search field. */
+  const [pasted, setPasted] = useState("")
   /** Searches already reported this visit, so typing the same thing twice is one report. */
   const reportedRef = useRef(new Set<string>())
   /** The last thing searched for and not found: a map link pasted next is probably that place. */
@@ -116,6 +118,13 @@ export default function LocationPicker({
 
   /** A map link was pasted instead of a name: it is read, not searched for. */
   const isLink = looksLikeMapLink(query)
+  /**
+   * The link to read, from either box. The search field has always accepted
+   * one; the box under it exists because nothing said so until a search had
+   * already failed (owner, 29 Nov 2026).
+   */
+  const pastedIsLink = looksLikeMapLink(pasted)
+  const linkText = isLink ? query : pastedIsLink ? pasted : null
 
   /**
    * The list appears only once something is typed (owner, 2 Nov 2026). Tapping
@@ -269,14 +278,14 @@ export default function LocationPicker({
    * returns the point. The fare still comes from that point, server-side.
    */
   useEffect(() => {
-    if (!isLink) {
+    if (!linkText) {
       setLink(null)
       return
     }
     let cancelled = false
     setLink("reading")
     const timer = window.setTimeout(async () => {
-      const r = await resolveMapLink(query)
+      const r = await resolveMapLink(linkText)
       if (cancelled) return
 
       if (r.ok && inQatar(r.lat, r.lng)) {
@@ -293,6 +302,7 @@ export default function LocationPicker({
         // If we did not have this place, the owner now has its name AND where it is.
         if (name) void reportPlaceMiss({ q: name, lat: r.lat, lng: r.lng, via: "link", link_name: r.name })
         setQuery("")
+        setPasted("")
         setOpen(false)
         setLink(null)
         return
@@ -302,6 +312,7 @@ export default function LocationPicker({
       if (!r.ok && r.reason === "no_location" && r.name && onUseTyped) {
         onUseTyped(r.name)
         setQuery("")
+        setPasted("")
         setOpen(false)
         setLink(null)
         return
@@ -316,7 +327,7 @@ export default function LocationPicker({
     // `onChange` / `onUseTyped` are the parent's setters; re-running on their
     // identity would read the same link twice.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isLink, query])
+  }, [linkText])
 
   // Ask Google as the customer types, debounced. Failures leave `places`
   // empty, which is simply the curated list.
@@ -657,6 +668,47 @@ export default function LocationPicker({
         )}
       </ul>
       </div>
+
+      {/* The same thing the search field does with a link, said out loud. It
+          comes after the floating panel in the DOM, so an open list covers it
+          rather than pushing it down the form. */}
+      <div className="mt-2 flex items-center gap-3 text-sm text-dd-muted" aria-hidden="true">
+        <span className="h-px flex-1 bg-dd-line" />
+        {t("search.destination.or")}
+        <span className="h-px flex-1 bg-dd-line" />
+      </div>
+      <input
+        id={`${id}-link`}
+        type="text"
+        inputMode="url"
+        autoComplete="off"
+        autoCorrect="off"
+        autoCapitalize="none"
+        spellCheck={false}
+        aria-label={t("search.destination.linkPlaceholder")}
+        aria-describedby={`${id}-link-status`}
+        placeholder={t("search.destination.linkPlaceholder")}
+        value={pasted}
+        onChange={(e) => setPasted(e.target.value)}
+        onFocus={() => setOpen(false)}
+        className={clx(
+          "mt-2 min-h-touch w-full rounded-dd border border-dd-line-strong bg-dd-surface px-3 text-base text-dd-ink",
+          "placeholder:text-dd-muted focus:outline-none focus:ring-2 focus:ring-dd-focus focus:ring-offset-1 focus:ring-offset-dd-focus-gap"
+        )}
+      />
+      <p id={`${id}-link-status`} role="status" aria-live="polite" className={clx("text-sm text-dd-ink-soft", pasted.trim() && "mt-1")}>
+        {!pasted.trim() || isLink
+          ? ""
+          : !pastedIsLink
+            ? t("search.destination.linkNotLink")
+            : link === "no_location"
+              ? t("search.destination.linkNoLocation")
+              : link === "outside_qatar"
+                ? t("search.destination.linkOutside")
+                : link === "failed"
+                  ? t("search.destination.linkFailed")
+                  : t("search.destination.linkReading")}
+      </p>
     </div>
   )
 }
