@@ -110,6 +110,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BOOKING_TOKEN_SECRET: ${{ secrets.BOOKING_TOKEN_SECRET }}
 
+      # vendor/maplibre-gl-worker.mjs is in the list below because the English
+      # map falls back to plain tiles, silently, if that file is not served.
       # A Cloudflare deploy swaps versions atomically, so nobody sees half a
       # site — but a broken build reaches everyone at once. Walk the pages a
       # customer books through, past the cache, including a real fare; if any
@@ -121,7 +123,7 @@ jobs:
           SITE="${STOREFRONT_BASE_URL%/}"
           DAY=$(TZ=Asia/Qatar date -d '+3 days' +%F)
           ok=1
-          for path in en-qa ar-qa en-qa/contact en-qa/terms "en-qa/results?direction=arrival&area=west-bay&date=$DAY&time=12:00&passengers=2&luggage=2"; do
+          for path in en-qa ar-qa en-qa/contact en-qa/terms vendor/maplibre-gl-worker.mjs "en-qa/results?direction=arrival&area=west-bay&date=$DAY&time=12:00&passengers=2&luggage=2"; do
             sep='?'; case "$path" in *\?*) sep='&';; esac
             code=000
             for try in 1 2 3; do

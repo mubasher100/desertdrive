@@ -178,16 +178,25 @@ export default function MapPicker({
           raster(RASTER_OVERRIDE && language !== "ar" ? RASTER_OVERRIDE : OSM)
         } else {
           try {
-            const maplibre = (await import("maplibre-gl")).default
+            // maplibre-gl 6 is ESM with named exports and no default. It looks
+            // for its worker beside its own file, which once bundled is a
+            // hashed chunk with nothing beside it — so it is pointed at the
+            // copy the site serves (scripts/copy-map-worker.mjs). The version
+            // in the address keeps a cached worker from outliving an upgrade.
+            const maplibre = await import("maplibre-gl")
+            maplibre.setWorkerUrl(`/vendor/maplibre-gl-worker.mjs?v=${maplibre.getVersion()}`)
             await import("maplibre-gl/dist/maplibre-gl.css")
             await import("@maplibre/maplibre-gl-leaflet")
             if (cancelled) return
 
-            const layer = L.maplibreGL({ style: VECTOR_STYLE }).addTo(map)
-
-            // The plugin takes no attribution option, and the credit is a
-            // condition of using both OSM's data and OpenFreeMap's hosting.
-            map.attributionControl.addAttribution(VECTOR_ATTRIBUTION)
+            // The credit is a condition of using both OSM's data and
+            // OpenFreeMap's hosting. Given to the plugin as ITS attribution:
+            // since 0.1 it otherwise adds the style's own, longer wording on
+            // top of ours, and three lines of credits cover a phone's map.
+            const layer = L.maplibreGL({
+              style: VECTOR_STYLE,
+              attributionControl: { customAttribution: VECTOR_ATTRIBUTION },
+            }).addTo(map)
 
             /**
              * Latin only on the English map.
@@ -213,7 +222,6 @@ export default function MapPicker({
                 /* bilingual labels are an acceptable map */
               }
             })
-            void maplibre
           } catch {
             raster(OSM)
           }
